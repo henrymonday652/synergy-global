@@ -479,8 +479,15 @@ header a,footer a,.btn,a.buy{text-decoration:none}
 .hero-inner{position:relative;z-index:2}
 .hero canvas{z-index:1}
 @media(max-width:800px){.hero-bg{grid-template-columns:repeat(3,1fr);opacity:.45}}
+
+/* Site-wide book background (any books, not site catalogue) */
+.site-bg{position:fixed;inset:-60px;z-index:-2;display:grid;grid-template-columns:repeat(6,1fr);gap:16px;transform:rotate(-5deg) scale(1.12);opacity:.38;pointer-events:none}
+.site-bg img{width:100%;height:100%;min-height:240px;object-fit:cover;border-radius:6px}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,20,20,.88),rgba(20,20,20,.94));pointer-events:none}
+main{background:transparent!important}
+@media(max-width:800px){.site-bg{grid-template-columns:repeat(3,1fr);opacity:.3}}
 </style>
-</head>
+<script>var BG_BOOKS=['https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780142437247-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141441146-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439471-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439846-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439761-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140439128-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140268867-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140449136-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780143039990-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140397392-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439587-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140623482-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141442426-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140449266-L.jpg'];</script></head>
 <body>
 <header>
   <div class="wrap nav">
@@ -713,7 +720,7 @@ function membershipCards(){
 var VIEWS = {};
 VIEWS.home = function(){
   var s=onAirShow(); var fb=BOOKS[0];
-  return '<div class="hero"><div class="hero-bg" aria-hidden="true">'+COVERS.concat(COVERS).map(function(c){return '<img src="'+c+'" alt="">'}).join('')+'</div><canvas id="heroCanvas" aria-hidden="true"></canvas><div class="hero-shade"></div>'
+  return '<div class="hero"><div class="hero-bg" aria-hidden="true">'+BG_BOOKS.concat(BG_BOOKS).map(function(c){return '<img src="'+c+'" alt="">'}).join('')+'</div><canvas id="heroCanvas" aria-hidden="true"></canvas><div class="hero-shade"></div>'
   +'<div class="wrap hero-inner"><div>'
   +'<span class="hero-badge"><i aria-hidden="true"></i> Live Literary Radio</span>'
   +'<p class="presents">Welcome to SYNERGY Global — Book Radio</p>'
@@ -1645,5 +1652,5 @@ initSearch();
 initPlayer();
 render();
 </script>
-</body>
+<script>document.addEventListener("DOMContentLoaded",function(){var d=document.createElement("div");d.className="site-bg";d.setAttribute("aria-hidden","true");d.innerHTML=BG_BOOKS.concat(BG_BOOKS,BG_BOOKS).map(function(c){return '<img src="'+c+'" alt="">'}).join("");document.body.prepend(d)});</script></body>
 </html>
