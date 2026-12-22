@@ -662,6 +662,21 @@ a{color:#004080!important}
 .eyebrow{color:#606ae9!important}
 .player{background:#004080!important;color:#fff!important}
 input,textarea,select{background:#fff!important;color:#111!important;border:1px solid #d2d3fa!important}
+
+/* Reese-style layout blocks */
+.rz-intro{max-width:860px;margin:0 auto;text-align:center;padding:100px 24px}
+.rz-intro h2{font-size:56px;line-height:1.1}
+.rz-check{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.rz-check div{aspect-ratio:.8;overflow:hidden;position:relative}
+.rz-check img{width:100%;height:100%;object-fit:cover;display:block}
+.rz-tile{background:#3075b8}.rz-tile:before{content:'';position:absolute;width:120%;height:120%;border-radius:50%;background:#b8d5f5;left:-30%;top:-30%}
+.rz-tile.b{background:#004080}.rz-tile.c{background:#749ad4}
+.rz-split{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.rz-split .txt{padding:80px}
+.rz-split img{width:100%;height:100%;object-fit:cover;min-height:420px}
+.rz-sign{background:linear-gradient(180deg,#6b74eb,#9ea3f2,#d2d3fa)!important;text-align:center;padding:100px 24px}
+.rz-sign h2,.rz-sign p{color:#fff!important}
+@media(max-width:800px){.rz-check{grid-template-columns:repeat(2,1fr)}.rz-split{grid-template-columns:1fr}.rz-intro h2{font-size:38px}}
 </style>
 <script>var BG_BOOKS=['https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780142437247-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141441146-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439471-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439846-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439761-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140439128-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140268867-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140449136-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780143039990-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140397392-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439587-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140623482-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141442426-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140449266-L.jpg'];</script><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></head>
 <body>
@@ -927,6 +942,10 @@ VIEWS.home = function(){
   +'</div>'
   +'<button class="hero-pause" id="heroPause" aria-label="Pause or play hero animation">❚❚</button></div>'
 
++'<div class="rz-intro"><p class="eyebrow">About SYNERGY Global</p><h2>A global home for books, authors &amp; readers</h2><p>Clear, simple and welcoming — live literary radio, remarkable authors and books worth talking about, from wherever you are in the world.</p><p><a class="btn" href="#/live">Listen Live</a></p></div>'
+  +'<div class="rz-check"><img src="'+COVERS[1]+'" alt=""><div class="rz-tile"></div><img src="'+COVERS[2]+'" alt=""><div class="rz-tile b"></div><img src="'+COVERS[3]+'" alt=""><div class="rz-tile c"></div><img src="'+COVERS[4]+'" alt=""><div class="rz-tile"></div><img src="'+COVERS[5]+'" alt=""><div class="rz-tile b"></div></div>'
+  +'<div class="rz-split"><div class="txt"><p class="eyebrow">Our Story</p><h2 style="font-size:44px">Stories deserve to be heard</h2><p>SYNERGY Global brings authors onto live radio, helps readers discover their next book, and connects publishers, hosts and book clubs in one clear place.</p><p><a class="btn" href="#/about">About Us</a></p></div><img src="'+COVERS[6]+'" alt=""></div>'
+  +'<div class="rz-sign"><h2>Join the conversation</h2><p>New books, live interviews and reader favourites — straight to you.</p><p><a class="btn" href="#/membership" style="background:#fff!important;color:#606ae9!important">Become a Member</a></p></div>'
   +'<section><div class="wrap"><div class="section-head"><p class="kicker">Shows</p><h2>Programmes for every kind of reader</h2>'
   +'<p class="lead">A weekly schedule of conversations, readings and publishing insight from around the world.</p></div>'
   +'<div class="grid c3">'+SHOWS.slice(0,6).map(showCard).join("")+'</div>'
