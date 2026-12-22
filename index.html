@@ -1001,7 +1001,7 @@ function newBook3d(b,i){
 function shelfBook(b,i){
   return '<div class="shelf-book"><img src="https://covers.openlibrary.org/b/isbn/'+b.isbn+'-L.jpg" alt="Cover of '+esc(b.title)+' by '+esc(b.author)+'" loading="lazy" onerror="this.onerror=null;this.src=COVERS['+(i%9)+']">'
   +'<b>'+esc(b.title)+'</b><span class="by">by '+esc(b.author)+'</span><span class="genre">'+esc(b.genre)+'</span>'
-  +'<a class="buy" href="https://openlibrary.org/isbn/'+b.isbn+'" target="_blank" rel="noopener">View book ↗</a></div>';
+  +'<a class="buy" href="https://openlibrary.org/search?q='+encodeURIComponent(b.title+" "+b.author)+'" target="_blank" rel="noopener">View book ↗</a></div>';
 }
 VIEWS.books=function(){
   return '<div class="feat-wrap" id="books-featured"><div class="wrap"><div class="feat-head"><span class="pill">FEATURED THIS MONTH</span>'
