@@ -690,7 +690,11 @@ var SPOTIFY_SHOWS=[
  {id:"1diavnN5TxOe4xXakARAVg",name:"Gays Reading",host:"Weekly conversations with bestselling authors"},
  {id:"0346DM95c2maZDBwzorfIY",name:"CUNY TV's Book IT",host:"Interviews with today's hottest authors"},
  {id:"4dehD8ED1ZMy5tDIggBwbO",name:"The Writer's Backstory",host:"Authors beyond the pages, with Travis Davis"},
- {id:"28OfvkgyJuUEeHJZTlQLTX",name:"Books with Bridgetti",host:"Conversations with authors about their books"}
+ {id:"28OfvkgyJuUEeHJZTlQLTX",name:"Books with Bridgetti",host:"Conversations with authors about their books"},
+ {id:"0344PCR5kwFJxawsmZYDgW",name:"The Same Journey: The Author Podcast",host:"Author journeys with Heather Denton"},
+ {id:"3kOHgZHZ0CohDeIbYxu0im",name:"Must Love Books",host:"Book talk & author interviews with Krystle Hope"},
+ {id:"033eXA08dc2s6R88nfUjYj",name:"Writer Therapy Sessions",host:"Creativity & workflow for writers"},
+ {id:"6svES7UUnqaR178rmE8kji",name:"The Bookish Diaries Podcast",host:"Author interviews & bookish conversations"}
 ];
 VIEWS.live = function(){
   var s=onAirShow(), url=store.get("streamUrl","");
@@ -901,12 +905,15 @@ function initBook(){
 }
 
 var RECENT_EPISODES=[
- {title:"Story Impact Podcast — Sarah Branson",cat:"Author Conversations · Listen on Spotify",date:"Dec 18, 2026",dur:"30:00",show:1,cover:0},
- {title:"Story Impact Podcast — Robert J. Martindale",cat:"Author Conversations · Listen on Spotify",date:"Dec 17, 2026",dur:"27:00",show:1,cover:1},
- {title:"Story Impact Podcast — Elaine Kelliher",cat:"Author Conversations · Listen on Spotify",date:"Dec 11, 2026",dur:"32:00",show:1,cover:2},
- {title:"Are Thrillers Too Predictable — Or Are We Getting Harder to Impress?",cat:"Booked for Questioning · Listen on Spotify",date:"Oct 13, 2026",dur:"36:00",show:0,cover:3},
- {title:"Story Impact Podcast — Heather Haven",cat:"Author Conversations · Listen on Spotify",date:"Nov 7, 2026",dur:"32:00",show:1,cover:4},
- {title:"Story Impact Podcast — Nancy Finston",cat:"Author Conversations · Listen on Spotify",date:"Nov 13, 2026",dur:"23:50",show:1,cover:5}
+ {title:"2026 Flashback Part 1 — Caro Claire Burke, Josh Silver & Marlon James",cat:"Gays Reading · with Jason Blitman",date:"Dec 18, 2026",dur:"19:47",show:2,cover:0},
+ {title:"Sarah Branson — Pirates of New Earth",cat:"Story Impact Podcast · with Lisa Towles",date:"Dec 18, 2026",dur:"30:00",show:1,cover:1},
+ {title:"Are Thrillers Too Predictable — Or Are We Getting Harder to Impress?",cat:"Booked for Questioning · Marilena, Kaci & Jo",date:"Oct 13, 2026",dur:"36:00",show:0,cover:2},
+ {title:"Jean Kwok on Dominion, Jill Damatac on Dirty Kitchen",cat:"CUNY TV's Book IT · with Carol Anne Riddell",date:"Nov 17, 2026",dur:"Monthly",show:3,cover:3},
+ {title:"Scott Bell — From Finance to Full-Time Thriller Writer",cat:"The Writer's Backstory · with Travis Davis",date:"Nov 25, 2026",dur:"24:45",show:4,cover:4},
+ {title:"Karissa Mironas — Reveal of the Royal Puppy",cat:"Books with Bridgetti · with Bridgetti Lim Banda",date:"Oct 8, 2026",dur:"Interview",show:5,cover:5},
+ {title:"Leslie Colburn — Launching a Children's Book",cat:"The Same Journey · with Heather Denton",date:"Nov 2026",dur:"Interview",show:6,cover:6},
+ {title:"Steven Puri — Getting Into Flow as a Writer",cat:"Writer Therapy Sessions · with Tim",date:"Nov 12, 2026",dur:"7:54",show:8,cover:7},
+ {title:"Catching Up with Abigail Owen — The Things Gods Break",cat:"The Bookish Diaries Podcast",date:"2026",dur:"40:17",show:9,cover:8}
 ];
 VIEWS.episodes=function(){
   return '<div class="recent-sec"><div class="wrap">'
