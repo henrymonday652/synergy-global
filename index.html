@@ -1002,7 +1002,7 @@ function newBook3d(b,i){
   return '<div class="new-book"><div class="book3d"><div class="spine"><span>'+esc(b.title.toUpperCase())+' · SYNERGY GLOBAL</span></div>'
   +'<div class="face"><img class="art" src="'+COVERS[i%9]+'" alt=""><div class="shade"></div><div class="ct"><small>SYNERGY GLOBAL · NEW RELEASE</small><b>'+esc(b.title)+'</b><i>'+esc(b.author)+'</i></div></div><div class="pages"></div></div>'
   +'<span class="when">NEW · '+b.when+'</span><b>'+esc(b.title)+'</b><span class="by">by '+esc(b.author)+'</span>'
-  +'<a class="buy" href="https://openlibrary.org/isbn/'+b.isbn+'" target="_blank" rel="noopener">View book ↗</a></div>';
+  +'<a class="buy" href="https://www.google.com/search?tbm=bks&q='+encodeURIComponent(b.title+" "+b.author)+'" target="_blank" rel="noopener">View book ↗</a></div>';
 }
 function shelfBook(b,i){
   return '<div class="shelf-book"><img src="https://covers.openlibrary.org/b/isbn/'+b.isbn+'-L.jpg" alt="Cover of '+esc(b.title)+' by '+esc(b.author)+'" loading="lazy" onerror="this.onerror=null;this.src=COVERS['+(i%9)+']">'
