@@ -240,6 +240,21 @@ header .wrap{max-width:1300px}
 @media(max-width:1180px){.week-grid{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:760px){.week-grid{grid-template-columns:repeat(2,1fr)}.day-theme{min-height:0}}
 @media(max-width:460px){.week-grid{grid-template-columns:1fr}}
+/* Schedule cards: compact 3D */
+.week-grid{perspective:1600px}
+.day-card{position:relative;transform-style:preserve-3d;transform:rotateY(-7deg) rotateX(2deg);padding:18px 16px 14px;border-radius:12px 16px 16px 12px;box-shadow:-14px 22px 38px rgba(10,22,40,.35),inset 5px 0 14px rgba(0,0,0,.5)}
+.day-card::before{content:"";position:absolute;top:3px;bottom:3px;left:-9px;width:9px;background:linear-gradient(180deg,#1c2f4d,#081426);transform:rotateY(-38deg);transform-origin:right;border-left:2px solid var(--gold);border-radius:3px 0 0 3px}
+.day-card::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(105deg,rgba(255,255,255,.14),transparent 38%);pointer-events:none}
+.day-card:nth-child(even){transform:rotateY(6deg) rotateX(2deg)}
+.day-card:hover{transform:rotateY(0deg) rotateX(0deg) translateY(-8px) scale(1.03);box-shadow:-6px 34px 54px rgba(10,22,40,.42),0 0 0 1px var(--gold)}
+.day-card.today{transform:rotateY(0deg) translateY(-4px)}
+.day-theme{font-size:18px;min-height:44px;margin:7px 0 10px}
+.prog{padding:8px 0}
+.prog b{font-size:15px}
+.prog span{font-size:12px}
+.prog time{font-size:11.5px;margin-bottom:2px}
+.day-cta{margin-top:10px;font-size:14px}
+@media(max-width:760px){.day-card,.day-card:nth-child(even){transform:rotateY(-4deg)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
 </style>
 </head>
