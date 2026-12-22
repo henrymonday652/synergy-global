@@ -953,15 +953,15 @@ function initBook(){
 }
 
 var RECENT_EPISODES=[
+ {title:"Silent Night, Violent Night — Christmas Special",cat:"Booked for Questioning · Marilena, Kaci & Jo",date:"Dec 20, 2026",dur:"41 min",show:0,cover:2},
  {title:"2026 Flashback Part 1 — Caro Claire Burke, Josh Silver & Marlon James",cat:"Gays Reading · with Jason Blitman",date:"Dec 18, 2026",dur:"19:47",show:2,cover:0},
- {title:"Sarah Branson — Pirates of New Earth",cat:"Story Impact Podcast · with Lisa Towles",date:"Dec 18, 2026",dur:"30:00",show:1,cover:1},
- {title:"Are Thrillers Too Predictable — Or Are We Getting Harder to Impress?",cat:"Booked for Questioning · Marilena, Kaci & Jo",date:"Oct 13, 2026",dur:"36:00",show:0,cover:2},
- {title:"Jean Kwok on Dominion, Jill Damatac on Dirty Kitchen",cat:"CUNY TV's Book IT · with Carol Anne Riddell",date:"Nov 17, 2026",dur:"Monthly",show:3,cover:3},
- {title:"Scott Bell — From Finance to Full-Time Thriller Writer",cat:"The Writer's Backstory · with Travis Davis",date:"Nov 25, 2026",dur:"24:45",show:4,cover:4},
- {title:"Karissa Mironas — Reveal of the Royal Puppy",cat:"Books with Bridgetti · with Bridgetti Lim Banda",date:"Oct 8, 2026",dur:"Interview",show:5,cover:5},
- {title:"Leslie Colburn — Launching a Children's Book",cat:"The Same Journey · with Heather Denton",date:"Nov 2026",dur:"Interview",show:6,cover:6},
- {title:"Steven Puri — Getting Into Flow as a Writer",cat:"Writer Therapy Sessions · with Tim",date:"Nov 12, 2026",dur:"7:54",show:8,cover:7},
- {title:"Catching Up with Abigail Owen — The Things Gods Break",cat:"The Bookish Diaries Podcast",date:"2026",dur:"40:17",show:9,cover:8}
+ {title:"Sarah Branson — Pirates of New Earth",cat:"Story Impact Podcast · with Lisa Towles",date:"Dec 18, 2026",dur:"30 min",show:1,cover:1},
+ {title:"E.L. Pratt — Faith, Dystopia & Perfectionism",cat:"Writer Therapy Sessions · with Tim",date:"Dec 18, 2026",dur:"58 min",show:8,cover:7},
+ {title:"Mandie Hines — Arms Against the Sea",cat:"The Same Journey · with Heather Denton",date:"Dec 14, 2026",dur:"1 hr 11 min",show:6,cover:6},
+ {title:"Rodger Carlyle — Thrillers & Hidden Histories",cat:"The Writer's Backstory · with Travis Davis",date:"Dec 10, 2026",dur:"33 min",show:4,cover:4},
+ {title:"Jean Kwok on Dominion, Jill Damatac on Dirty Kitchen",cat:"CUNY TV's Book IT · with Carol Anne Riddell",date:"Nov 17, 2026",dur:"29:11",show:3,cover:3},
+ {title:"What Haunts Us? Dark Reservoir with Nzondi & Cindy O'Quinn",cat:"Books with Bridgetti · with Bridgetti Lim Banda",date:"Oct 10, 2026",dur:"53:09",show:5,cover:5},
+ {title:"Dear Diary: The Interviewee This Week Is… Me!",cat:"The Bookish Diaries Podcast",date:"Dec 16, 2025",dur:"39:01",show:9,cover:8}
 ];
 VIEWS.episodes=function(){
   return '<div class="recent-sec"><div class="wrap">'
@@ -977,12 +977,9 @@ VIEWS.episodes=function(){
     +'<button class="ep-icon" data-ep-share="'+i+'" aria-label="Share episode" title="Share">↗</button></div></div></article>'}).join("")
   +'</div>'
   +'<div class="spotify-box" id="epSpotifyBox" style="margin-top:26px"></div>'
-  +'<p class="note">Episodes are provided by Spotify. Press play in the Spotify player above — full episodes play free.</p>'
+  +'<p class="note">Episodes are provided by Spotify. Press a gold play button and that show\'s Spotify player will appear here — full episodes play free.</p>'
   +'</div></div>'
-  +'<div class="wrap page-hero" style="padding-top:44px"><p class="kicker">Episode Library</p><h1 style="font-size:clamp(30px,4vw,44px)">Search the library</h1>'
-  +'<p class="lead">Browse programme episodes with searchable transcripts.</p>'
-  +'<label for="epSearch">Search episodes</label><input id="epSearch" type="search" placeholder="Search by show, author or book…" style="max-width:560px">'
-  +'</div><section style="padding-top:36px"><div class="wrap"><div class="grid c2" id="epGrid"></div></div></section>';
+  +'';
 };
 function initEpisodes(){
   function playEp(i){
