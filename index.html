@@ -300,6 +300,31 @@ header .wrap{max-width:1300px}
 .ep-card-foot .ep-icon{width:36px;height:36px;font-size:14px}
 @media(max-width:900px){.ep-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.ep-grid{grid-template-columns:1fr}}
+/* Programming: editorial guide */
+.prog-wrap{background:var(--cream);color:#0a1628;padding:64px 0 90px}
+.prog-layout{display:grid;grid-template-columns:340px 1fr;gap:54px;align-items:start}
+.prog-side{position:sticky;top:110px}
+.prog-side .pill{display:inline-block;background:#fff;border:1px solid #e5d9b8;color:#8a6d1a;border-radius:999px;padding:7px 16px;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.18em;font-weight:700}
+.prog-side h1{font-size:clamp(40px,4.5vw,58px);line-height:1.08;margin:20px 0 16px;color:#0a1628}
+.prog-side h1 em{color:#b8912a}
+.prog-side p{color:#475569;font-size:17px;line-height:1.65}
+.prog-side .btn{margin-top:22px}
+.prog-list{display:flex;flex-direction:column}
+.prog-row{display:grid;grid-template-columns:64px 92px 1fr auto;gap:22px;align-items:center;background:#fff;border:1px solid #eadfc4;border-radius:18px;padding:20px 24px;margin-bottom:14px;transition:.25s}
+.prog-row:hover{border-color:var(--gold);transform:translateX(6px);box-shadow:0 22px 44px rgba(10,22,40,.12)}
+.prog-row.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 22px 44px rgba(10,22,40,.14)}
+.prog-num{font-family:Georgia,serif;font-style:italic;font-size:34px;color:#c9a227;text-align:center}
+.prog-thumb{width:92px;height:92px;border-radius:14px;background-size:cover;background-position:center;box-shadow:0 14px 28px rgba(10,22,40,.25)}
+.prog-main h3{font-size:23px;margin:0 0 4px;color:#0a1628}
+.prog-main .host{color:#b8912a;font-style:italic;font-size:15px}
+.prog-main p{color:#64748b;margin:8px 0 0;font-size:15px;line-height:1.55}
+.prog-listen{background:#0a1628;color:#fff;border:0;border-radius:999px;padding:13px 24px;font-family:Arial,sans-serif;font-weight:700;cursor:pointer;white-space:nowrap;transition:.2s}
+.prog-listen:hover{background:#c9a227;color:#0a1628}
+.prog-player{margin-top:26px;background:#0a1628;border-radius:20px;padding:26px;color:#fff}
+.prog-player h3{margin:0 0 6px;font-size:24px}
+.prog-player p{color:#cbd5e1;margin:0 0 18px}
+@media(max-width:980px){.prog-layout{grid-template-columns:1fr}.prog-side{position:static}}
+@media(max-width:640px){.prog-row{grid-template-columns:44px 1fr;gap:14px}.prog-thumb{display:none}.prog-num{font-size:24px}.prog-listen{grid-column:2;justify-self:start}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -789,10 +814,33 @@ function renderChat(){
 }
 
 VIEWS.shows=function(){
-  return '<div class="wrap page-hero"><p class="kicker">Shows</p><h1>Programmes for every kind of reader</h1>'
-  +'<p class="lead">Twelve flagship programmes, live and on demand. Follow a show and it will appear in your dashboard preview.</p></div>'
-  +'<section style="padding-top:36px"><div class="wrap"><div class="grid c3">'+SHOWS.map(showCard).join("")+'</div></div></section>';
+  var desc=["Book-club debates and the titles everyone is arguing about.","Author interviews on craft, publishing and the stories behind the books.","Weekly conversations with bestselling authors and cultural icons.","Monthly interviews with today's hottest authors and their latest books.","The backstory behind the book, told by the writer who lived it.","Warm conversations with authors about the books they have written.","Honest journeys of authors navigating writing and publishing.","Book lovers talking books, adaptations and debut authors.","Creativity, workflow and balance for serious writers.","Chaotic bookish conversations and fantasy-filled author interviews."];
+  return '<div class="prog-wrap"><div class="wrap"><div class="prog-layout">'
+  +'<aside class="prog-side"><span class="pill">PROGRAMMING GUIDE</span><h1>Real programmes, <em>real voices.</em></h1>'
+  +'<p>Ten book programmes streaming now from Spotify — different hosts, different authors, different conversations. Choose one and press listen; it plays right here.</p>'
+  +'<a class="btn" href="#/schedule">See the weekly schedule</a>'
+  +'<p style="margin-top:26px;font-size:14px">Audio is provided by Spotify. Full episodes are free; a Spotify Premium account removes ads.</p></aside>'
+  +'<div><div class="prog-list">'
+  +SPOTIFY_SHOWS.map(function(s,i){
+    var n=(i+1<10?"0":"")+(i+1);
+    return '<article class="prog-row" data-prog-row="'+i+'"><div class="prog-num">'+n+'</div>'
+    +'<div class="prog-thumb" style="background-image:url('+COVERS[i%COVERS.length]+')" aria-hidden="true"></div>'
+    +'<div class="prog-main"><h3>'+esc(s.name)+'</h3><span class="host">'+esc(s.host)+'</span><p>'+desc[i]+'</p></div>'
+    +'<button class="prog-listen" data-prog-play="'+i+'">▶ Listen</button></article>'}).join("")
+  +'</div>'
+  +'<div class="prog-player" id="progPlayer"><h3 id="progPlayerTitle">Now playing</h3><p>Pick a programme above and its real Spotify player will load here.</p><div class="spotify-box" id="progSpotifyBox"></div></div>'
+  +'</div></div></div></div>';
 };
+function initShows(){
+  $$("[data-prog-play]").forEach(function(b){b.onclick=function(){
+    var i=+b.dataset.progPlay;
+    $$("[data-prog-row]").forEach(function(r){r.classList.toggle("on",+r.dataset.progRow===i)});
+    $("#progPlayerTitle").textContent="Now playing — "+SPOTIFY_SHOWS[i].name;
+    $("#progSpotifyBox").innerHTML='<iframe title="'+esc(SPOTIFY_SHOWS[i].name)+' on Spotify" src="https://open.spotify.com/embed/show/'+SPOTIFY_SHOWS[i].id+'?utm_source=generator&theme=0" width="100%" height="232" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
+    $("#progPlayer").scrollIntoView({behavior:"smooth",block:"center"});
+    toast("Press play in the Spotify player — real audio, no demo");
+  }});
+}
 
 var WEEK=[
  {day:"Monday",theme:"New Chapters, New Voices",progs:[["09:00","Author Spotlight","Meet this week's featured writer"],["13:00","Literary Conversations","Craft, culture & big ideas"],["18:00","Writers' Room","Live craft session & feedback"]]},
@@ -1355,7 +1403,7 @@ function render(){
   var html, init=null;
   if(page==="home"||page===""){html=VIEWS.home();init=function(){initHero();initHeroBook();initCarousel("homeReviews");initNewsletter()}}
   else if(page==="live"){html=VIEWS.live();init=initLive}
-  else if(page==="shows"){html=VIEWS.shows()}
+  else if(page==="shows"){html=VIEWS.shows();init=initShows}
   else if(page==="schedule"){html=VIEWS.schedule();init=initSchedule}
   else if(page==="authors"){html=VIEWS.authors()}
   else if(page==="author"){html=VIEWS.author(+arg)}
