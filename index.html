@@ -140,7 +140,7 @@ footer h4{color:#fff;margin-bottom:14px}
     <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
     <a class="logo" href="#/">SYNERGY <span>Global</span><small>BOOK RADIO</small></a>
     <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#/" data-nav="home">Home</a><a href="#/live" data-nav="live">Live</a><a href="#/shows" data-nav="shows">Shows</a><a href="#/schedule" data-nav="schedule">Schedule</a><a href="#/authors" data-nav="authors">Authors</a><a href="#/books" data-nav="books">Books</a><a href="#/episodes" data-nav="episodes">Episodes</a><a href="#/events" data-nav="events">Events</a><a href="#/clubs" data-nav="clubs">Book Clubs</a><a href="#/news" data-nav="news">News</a>
+      <a href="#/" data-nav="home">Home</a><a href="#/live" data-nav="live">Live</a><a href="#/shows" data-nav="shows">Shows</a><a href="#/schedule" data-nav="schedule">Schedule</a><a href="#/authors" data-nav="authors">Authors</a><a href="#/books" data-nav="books">Books</a><a href="#/episodes" data-nav="episodes">Episodes</a><a href="#/events" data-nav="events">Events</a><a href="#/clubs" data-nav="clubs">Book Clubs</a><a href="#/news" data-nav="news">News</a><a href="#/media" data-nav="media">Media</a>
     </nav>
     <button class="icon-btn" id="searchBtn" aria-label="Search SYNERGY Global">⌕</button>
     <a class="btn small listen-btn" href="#/live">▶ Listen Live</a>
@@ -153,7 +153,7 @@ footer h4{color:#fff;margin-bottom:14px}
       <p style="margin-top:14px;max-width:340px">Where Books, Authors &amp; Readers Connect. Live literary radio, author interviews, book discovery and reading communities — worldwide.</p>
       <p class="note">Demo catalogue shown until launch titles are announced.</p></div>
     <div><h4>Listen</h4><a href="#/live">Live Radio &amp; Video</a><a href="#/shows">Shows</a><a href="#/schedule">Schedule</a><a href="#/episodes">Episodes</a></div>
-    <div><h4>Discover</h4><a href="#/books">Books</a><a href="#/authors">Authors</a><a href="#/events">Events</a><a href="#/clubs">Book Clubs</a><a href="#/news">Literary News</a></div>
+    <div><h4>Discover</h4><a href="#/books">Books</a><a href="#/authors">Authors</a><a href="#/events">Events</a><a href="#/clubs">Book Clubs</a><a href="#/news">Literary News</a><a href="#/media">Newsletter · Podcast · Editorial · Interview</a></div>
     <div><h4>Join</h4><a href="#/for-authors">For Authors</a><a href="#/for-publishers">For Publishers</a><a href="#/membership">Membership</a><a href="#/dashboard">Dashboard Preview</a><a href="#/about">About</a><a href="#/contact">Contact</a></div>
   </div>
   <div class="wrap" style="margin-top:38px;border-top:1px solid #222;padding-top:22px;font-size:13px">© <span id="year"></span> SYNERGY Global Book Radio. Demo content is labelled; real programmes, authors and books will be announced at launch.</div>
@@ -401,7 +401,9 @@ VIEWS.home = function(){
   +'<article class="card"><h3>Read together</h3><p>Join a club, follow the current book, discuss chapters and meet the author live.</p><div class="card-actions"><a class="btn small dark" href="#/clubs">Book Clubs</a></div></article>'
   +'</div></div></section>'
 
-  +'<section style="background:#0a0a0a;border-top:1px solid #222"><div class="wrap"><div class="grid c2">'
+  +mediaSection()
+
+  +'<section><div class="wrap"><div class="grid c2">'
   +'<article class="card"><p class="kicker">For Authors</p><h2 style="font-size:32px">Your book deserves to be heard</h2><p>Radio interviews, podcast appearances, book launches, author spotlights and featured placements in front of a global literary audience.</p><div class="card-actions"><a class="btn" href="#/for-authors">Submit Your Book</a></div></article>'
   +'<article class="card"><p class="kicker">For Publishers</p><h2 style="font-size:32px">Connect your books with a global literary audience</h2><p>Author interviews, sponsored programmes, featured books and literary campaigns with measurable reach.</p><div class="card-actions"><a class="btn" href="#/for-publishers">Partner With Us</a></div></article>'
   +'</div></div></section>'
@@ -409,6 +411,39 @@ VIEWS.home = function(){
   +'<section><div class="wrap"><div class="section-head"><p class="kicker">Membership</p><h2>Listen free. Go deeper as a member.</h2></div>'
   +membershipCards()+'</div></section>';
 };
+
+function mediaSection(){
+  return '<section style="background:#0a0a0a;border-top:1px solid #222"><div class="wrap">'
+  +'<div class="section-head"><p class="kicker">Newsletter · Podcast · Editorial · Interview</p>'
+  +'<h2>Read it. Hear it. Meet the voices behind the books.</h2>'
+  +'<p class="lead">Four ways to stay close to the stories — in your inbox, in your ears, on the page, and face to face with authors.</p></div>'
+  +'<div class="grid c4">'
+  +'<article class="card"><p class="kicker">✉ Newsletter</p><h3>The Synergy Letter</h3>'
+  +'<p>New books, author appearances, book club picks and programme highlights — delivered to your inbox every week.</p>'
+  +'<form id="newsletterForm" style="margin-top:16px"><label class="sr-only" for="newsletterEmail">Email address</label>'
+  +'<input id="newsletterEmail" type="email" required placeholder="Your email address" style="width:100%;padding:12px 14px;border-radius:8px;border:1px solid #444;background:#141414;color:#fff;margin-bottom:10px">'
+  +'<button class="btn small" type="submit" style="width:100%">Subscribe</button></form>'
+  +'<p class="note" id="newsletterNote" style="margin-top:10px">Newsletter launches soon — subscribing saves your email on this device until launch.</p></article>'
+  +'<article class="card"><p class="kicker">🎙 Podcast</p><h3>Listen on demand</h3>'
+  +'<p>Every interview, reading and panel kept as a podcast episode, with show notes and transcripts you can search.</p>'
+  +'<div class="card-actions"><a class="btn small dark" href="#/episodes">Browse Podcast Episodes</a></div></article>'
+  +'<article class="card"><p class="kicker">📰 Editorial</p><h3>Stories &amp; literary news</h3>'
+  +'<p>Editorial features, publishing news, festival coverage and reading lists from the SYNERGY Global newsroom.</p>'
+  +'<div class="card-actions"><a class="btn small dark" href="#/news">Read Editorial</a></div></article>'
+  +'<article class="card"><p class="kicker">🎤 Interview</p><h3>Authors, face to face</h3>'
+  +'<p>Live author interviews, book launches and conversations — watch live, join the chat, then catch up on demand.</p>'
+  +'<div class="card-actions"><a class="btn small dark" href="#/live">Watch Interviews Live</a> <a class="btn small dark" href="#/shows">Interview Shows</a></div></article>'
+  +'</div></div></section>';
+}
+function initNewsletter(){
+  var f=$("#newsletterForm"); if(!f)return;
+  f.onsubmit=function(e){e.preventDefault();
+    var email=$("#newsletterEmail").value.trim(); if(!email)return;
+    var list=store.get("newsletter",[]); if(list.indexOf(email)<0)list.push(email);
+    store.set("newsletter",list);
+    $("#newsletterNote").textContent="Thank you — you're on the list for The Synergy Letter. We'll email you at launch.";
+    toast("Subscribed to The Synergy Letter"); f.reset();};
+}
 function initHero(){
   var cv=$("#heroCanvas"); if(!cv)return;
   var ctx=cv.getContext("2d"), running=true, t=0;
@@ -1000,7 +1035,7 @@ function render(){
   var parts=hash.replace(/^#\//,"").split("/").filter(Boolean);
   var page=parts[0]||"home", arg=parts[1];
   var html, init=null;
-  if(page==="home"||page===""){html=VIEWS.home();init=function(){initHero();initCarousel("homeReviews")}}
+  if(page==="home"||page===""){html=VIEWS.home();init=function(){initHero();initCarousel("homeReviews");initNewsletter()}}
   else if(page==="live"){html=VIEWS.live();init=initLive}
   else if(page==="shows"){html=VIEWS.shows()}
   else if(page==="schedule"){html=VIEWS.schedule();init=initSchedule}
@@ -1014,13 +1049,14 @@ function render(){
   else if(page==="clubs"){html=VIEWS.clubs()}
   else if(page==="club"){html=VIEWS.club(+arg);init=function(){initClub(+arg)}}
   else if(page==="news"){html=VIEWS.news()}
+  else if(page==="media"){html='<div class="wrap page-hero"><p class="kicker">Media</p><h1>Newsletter, Podcast, Editorial &amp; Interview</h1><p class="lead">Everything SYNERGY Global publishes and broadcasts, in one place.</p></div>'+mediaSection();init=initNewsletter}
   else if(page==="for-authors"){html=VIEWS["for-authors"]();init=initForAuthors}
   else if(page==="for-publishers"){html=VIEWS["for-publishers"]();init=initForPublishers}
   else if(page==="membership"){html=VIEWS.membership()}
   else if(page==="about"){html=VIEWS.about()}
   else if(page==="contact"){html=VIEWS.contact();init=initContact}
   else if(page==="dashboard"){html=VIEWS.dashboard();init=initDashboard}
-  else{html=VIEWS.home();init=function(){initHero();initCarousel("homeReviews")};page="home"}
+  else{html=VIEWS.home();init=function(){initHero();initCarousel("homeReviews");initNewsletter()};page="home"}
   $("#app").innerHTML=html;
   bindToggles(document);
   if(init)init();
