@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SYNERGY Global — Book Radio | Where Books, Authors &amp; Readers Connect</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20width%3D%2244%22%20height%3D%2244%22%20viewBox%3D%220%200%2064%2064%22%20role%3D%22img%22%20aria-label%3D%22SYNERGY%20GLOBAL%20logo%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2230%22%20r%3D%2224%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2230%22%20rx%3D%2211%22%20ry%3D%2224%22%20fill%3D%22none%22%20stroke%3D%22%238c8c8c%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M8%2030h48M13%2017h38M13%2043h38%22%20stroke%3D%22%238c8c8c%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3Cpath%20d%3D%22M27%2020l16%2010-16%2010z%22%20fill%3D%22%23e50914%22/%3E%3Cpath%20d%3D%22M14%2058c6-3%2012-3%2018%200%206-3%2012-3%2018%200v-4c-6-3-12-3-18%200-6-3-12-3-18%200z%22%20fill%3D%22%23e50914%22/%3E%3C/svg%3E">
 <meta name="description" content="SYNERGY Global Book Radio. Listen live. Discover new books. Meet remarkable authors. Experience literature in a whole new way.">
 <meta property="og:title" content="SYNERGY Global — Book Radio">
 <meta property="og:description" content="Where Books, Authors & Readers Connect. Listen live, discover books, meet authors.">
@@ -394,13 +395,40 @@ header .wrap{max-width:1300px}
 .book3d .face .ct b{font-size:21px;line-height:1.15;display:block}
 .book3d .face .ct i{color:#f3d98b;font-size:13px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+
+/* ===== Netflix theme + SYNERGY GLOBAL logo (2026-12-22) ===== */
+:root{--black:#000;--bg:#141414;--card:#1f1f1f;--card2:#2a2a2a;--red:#e50914;--red2:#ff4d57;--white:#fff;--grey:#b3b3b3;--grey2:#8c8c8c;--border:#333;--gold:#e50914;--gold2:#ff4d57;--cream:#141414;--navy:#141414}
+body{background:#141414;color:#fff}
+header{background:rgba(0,0,0,.97);border-bottom:1px solid #262626}
+footer{background:#000}
+.player{background:rgba(0,0,0,.97);border-top:2px solid #e50914}
+.btn{background:#e50914;color:#fff;box-shadow:0 8px 24px rgba(229,9,20,.35)}
+.btn:hover{background:#f6121d}
+.btn.dark{color:#ff4d57;border-color:#e50914}
+.dropdown{background:#181818;border:1px solid #333}
+.sched,.prog-wrap{background:#141414;color:#fff}
+.sched-head h1 em,.prog-intro h1 em{color:#ff4d57}
+.sched-head p,.sched-note{color:#b3b3b3}
+.sched-pill{border-color:#e50914;color:#ff4d57;background:#1f1f1f}
+.sched-note a{color:#ff4d57}
+.feat-wrap{background:linear-gradient(180deg,#1a1a1a,#141414);color:#fff}
+.feat-head p{color:#b3b3b3}
+.new-wrap{background:radial-gradient(900px 500px at 50% -10%,#3a0a0d,#141414 65%)}
+.book3d .spine{background:linear-gradient(180deg,#2a2a2a,#000);border-left:3px solid #e50914}
+.book3d .spine span{color:#ff4d57}
+.logo{display:inline-flex;align-items:center;gap:11px}
+.logo .mark{flex:none;display:block}
+.logo .word{line-height:1}
+.logo .word b{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:23px;letter-spacing:.5px;color:#fff}
+.logo .word b i{font-style:normal;color:#e50914}
+.logo .word small{display:block;font-family:Arial,sans-serif;font-size:8.5px;letter-spacing:4.5px;color:#b3b3b3;font-weight:700;margin-top:3px}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
     <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
-    <a class="logo" href="#/">SYNERGY <span>Global</span><small>BOOK RADIO</small></a>
+    <a class="logo" href="#/"><svg class="mark" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="SYNERGY GLOBAL logo"><circle cx="32" cy="30" r="24" fill="none" stroke="#fff" stroke-width="3"/><ellipse cx="32" cy="30" rx="11" ry="24" fill="none" stroke="#8c8c8c" stroke-width="2"/><path d="M8 30h48M13 17h38M13 43h38" stroke="#8c8c8c" stroke-width="2" fill="none"/><path d="M27 20l16 10-16 10z" fill="#e50914"/><path d="M14 58c6-3 12-3 18 0 6-3 12-3 18 0v-4c-6-3-12-3-18 0-6-3-12-3-18 0z" fill="#e50914"/></svg><span class="word"><b>SYNERGY <i>GLOBAL</i></b><small>BOOK RADIO</small></span></a>
     <nav class="nav-links" id="navLinks" aria-label="Main navigation"><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">Home <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/" data-nav="home"><span class="dicon" aria-hidden="true">⌂</span><span><b>Homepage</b><small>Start here — featured books & live radio</small></span></a><a href="#/media" data-nav="media"><span class="dicon" aria-hidden="true">✉</span><span><b>Media Hub</b><small>Newsletter, Podcast, Editorial & Interview</small></span></a><a href="#/membership" data-nav="membership"><span class="dicon" aria-hidden="true">★</span><span><b>Membership</b><small>Join the SYNERGY Global community</small></span></a><a href="#/dashboard" data-nav="dashboard"><span class="dicon" aria-hidden="true">▦</span><span><b>My Dashboard</b><small>Your follows, saves & submissions</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">Live Radio <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/live" data-nav="live"><span class="dicon" aria-hidden="true">((•))</span><span><b>Listen Live</b><small>Tune in to the broadcast right now</small></span></a><a href="#/schedule" data-nav="schedule"><span class="dicon" aria-hidden="true">▤</span><span><b>Upcoming Interviews</b><small>This week's on-air schedule</small></span></a><a href="#/episodes" data-nav="episodes"><span class="dicon" aria-hidden="true">🎧</span><span><b>Recent Episodes</b><small>Catch up on past conversations</small></span></a><a href="#/shows" data-nav="shows"><span class="dicon" aria-hidden="true">🎙</span><span><b>Meet Our Hosts</b><small>The voices behind the microphone</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">Programming <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/shows" data-nav="shows"><span class="dicon" aria-hidden="true">☰</span><span><b>All Shows</b><small>Every programme on the network</small></span></a><a href="#/schedule" data-nav="schedule"><span class="dicon" aria-hidden="true">▤</span><span><b>Schedule</b><small>Seven days of literary radio</small></span></a><a href="#/episodes" data-nav="episodes"><span class="dicon" aria-hidden="true">🎙</span><span><b>Podcasts & Episodes</b><small>Listen on demand, with transcripts</small></span></a><a href="#/events" data-nav="events"><span class="dicon" aria-hidden="true">✦</span><span><b>Events</b><small>Launches, festivals & live readings</small></span></a><a href="#/clubs" data-nav="clubs"><span class="dicon" aria-hidden="true">❦</span><span><b>Book Clubs</b><small>Read and discuss together</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">Library <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/books/collection" data-nav="books"><span class="dicon" aria-hidden="true">▥</span><span><b>Book Collection</b><small>Browse every title by genre</small></span></a><a href="#/books/featured" data-nav="books"><span class="dicon" aria-hidden="true">★</span><span><b>Featured Books</b><small>The books in the spotlight now</small></span></a><a href="#/books/new" data-nav="books"><span class="dicon" aria-hidden="true">✦</span><span><b>New Releases</b><small>Recently published author books</small></span></a><a href="#/authors" data-nav="authors"><span class="dicon" aria-hidden="true">✎</span><span><b>Author Directory</b><small>Meet the writers we champion</small></span></a><a href="#/books/reviews" data-nav="books"><span class="dicon" aria-hidden="true">❦</span><span><b>Book Reviews</b><small>Reader reviews & book of the month</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">For Authors <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/for-authors" data-nav="for-authors"><span class="dicon" aria-hidden="true">✉</span><span><b>Submit Your Book</b><small>Put your book on the radio</small></span></a><a href="#/for-publishers" data-nav="for-publishers"><span class="dicon" aria-hidden="true">▦</span><span><b>For Publishers</b><small>Promote your catalogue & authors</small></span></a><a href="#/membership" data-nav="membership"><span class="dicon" aria-hidden="true">★</span><span><b>Membership</b><small>Author & publisher plans</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">About <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/about" data-nav="about"><span class="dicon" aria-hidden="true">◉</span><span><b>About SYNERGY</b><small>Our story and mission</small></span></a><a href="#/contact" data-nav="contact"><span class="dicon" aria-hidden="true">✉</span><span><b>Contact Us</b><small>Talk to the team</small></span></a><a href="#/membership" data-nav="membership"><span class="dicon" aria-hidden="true">★</span><span><b>Membership</b><small>Plans for every reader</small></span></a></div></div><div class="nav-item"><a class="nav-top" href="#/contact" data-nav="contact">Contact</a></div></nav>
     <button class="search-pill" id="searchBtn" aria-label="Search SYNERGY Global">⌕ Search</button>
     <a class="btn small listen-btn" href="#/live">▶ Listen Live</a>
@@ -409,7 +437,7 @@ header .wrap{max-width:1300px}
 <main id="app" tabindex="-1"></main>
 <footer>
   <div class="wrap footer-grid">
-    <div><a class="logo" href="#/">SYNERGY <span>Global</span></a>
+    <div><a class="logo" href="#/"><svg class="mark" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="SYNERGY GLOBAL logo"><circle cx="32" cy="30" r="24" fill="none" stroke="#fff" stroke-width="3"/><ellipse cx="32" cy="30" rx="11" ry="24" fill="none" stroke="#8c8c8c" stroke-width="2"/><path d="M8 30h48M13 17h38M13 43h38" stroke="#8c8c8c" stroke-width="2" fill="none"/><path d="M27 20l16 10-16 10z" fill="#e50914"/><path d="M14 58c6-3 12-3 18 0 6-3 12-3 18 0v-4c-6-3-12-3-18 0-6-3-12-3-18 0z" fill="#e50914"/></svg><span class="word"><b>SYNERGY <i>GLOBAL</i></b><small>BOOK RADIO</small></span></a>
       <p style="margin-top:14px;max-width:340px">Where Books, Authors &amp; Readers Connect. Live literary radio, author interviews, book discovery and reading communities — worldwide.</p>
       <p class="note">Demo catalogue shown until launch titles are announced.</p></div>
     <div><h4>Listen</h4><a href="#/live">Live Radio &amp; Video</a><a href="#/shows">Shows</a><a href="#/schedule">Schedule</a><a href="#/episodes">Episodes</a></div>
