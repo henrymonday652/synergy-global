@@ -9,7 +9,7 @@
 <meta property="og:title" content="SYNERGY Global — Book Radio">
 <meta property="og:description" content="Where Books, Authors & Readers Connect. Listen live, discover books, meet authors.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0a1628">
+<meta name="theme-color" content="#fffdf7">
 <style>
 :root{--black:#050a12;--bg:#0a1628;--card:#101f38;--card2:#16294a;--red:#c8102e;--red2:#e8b64c;--white:#fff;--grey:#cbd5e1;--grey2:#94a3b8;--border:#334155;--gold:#c9a227;--gold2:#e8b64c;--cream:#fbf7ee;--navy:#0a1628}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -102,7 +102,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(10,22,40,.97);backdrop-f
 .demo-tag{position:absolute;z-index:2;left:-8px;top:12px;background:#000;border:1px solid #666;color:#fff;font-size:10px;font-weight:800;letter-spacing:2px;padding:4px 8px}
 .book h3{font-size:20px}.book .by{color:var(--grey);margin:5px 0 8px}
 .quick{background:none;border:0;color:#fff;text-decoration:underline;text-underline-offset:4px;font-size:15px;font-weight:600}
-.reviews{background:#0a0a0a;border-top:1px solid #222;border-bottom:1px solid #222;text-align:center}
+.reviews{background:#f2f6ff;border-top:1px solid #dbe4f5;border-bottom:1px solid #222;text-align:center}
 .review-stage{max-width:820px;margin:0 auto;min-height:250px;display:flex;flex-direction:column;justify-content:center}
 .stars{color:var(--red);font-size:24px;letter-spacing:5px;margin-bottom:18px}
 .review-text{font-family:Georgia,serif;font-size:clamp(21px,3vw,30px);line-height:1.45;font-style:italic}
@@ -144,7 +144,7 @@ label{display:block;font-weight:700;margin:16px 0 7px}textarea{min-height:120px;
 .player-info{flex:1;min-width:0}.player-info b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .player-info span{color:var(--grey);font-size:13px}
 .player input[type=range]{width:110px;padding:0}
-footer{background:#050a12;border-top:1px solid #222;padding:56px 0 40px;color:var(--grey)}
+footer{background:#050a12;border-top:1px solid #dbe4f5;padding:56px 0 40px;color:var(--grey)}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px}
 footer a{display:block;margin:8px 0}footer a:hover{text-decoration:underline}
 footer h4{color:#fff;margin-bottom:14px}
@@ -396,144 +396,81 @@ header .wrap{max-width:1300px}
 .book3d .face .ct i{color:#f3d98b;font-size:13px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
 
-/* ===== Netflix theme + SYNERGY GLOBAL logo (2026-12-22) ===== */
-:root{--black:#000;--bg:#141414;--card:#1f1f1f;--card2:#2a2a2a;--red:#e50914;--red2:#ff4d57;--white:#fff;--grey:#b3b3b3;--grey2:#8c8c8c;--border:#333;--gold:#e50914;--gold2:#ff4d57;--cream:#141414;--navy:#141414}
-body{background:#141414;color:#fff}
-header{background:rgba(0,0,0,.97);border-bottom:1px solid #262626}
-footer{background:#000}
-.player{background:rgba(0,0,0,.97);border-top:2px solid #e50914}
-.btn{background:#e50914;color:#fff;box-shadow:0 8px 24px rgba(229,9,20,.35)}
-.btn:hover{background:#f6121d}
-.btn.dark{color:#ff4d57;border-color:#e50914}
-.dropdown{background:#181818;border:1px solid #333}
-.sched,.prog-wrap{background:#141414;color:#fff}
-.sched-head h1 em,.prog-intro h1 em{color:#ff4d57}
-.sched-head p,.sched-note{color:#b3b3b3}
-.sched-pill{border-color:#e50914;color:#ff4d57;background:#1f1f1f}
-.sched-note a{color:#ff4d57}
-.feat-wrap{background:linear-gradient(180deg,#1a1a1a,#141414);color:#fff}
-.feat-head p{color:#b3b3b3}
-.new-wrap{background:radial-gradient(900px 500px at 50% -10%,#3a0a0d,#141414 65%)}
-.book3d .spine{background:linear-gradient(180deg,#2a2a2a,#000);border-left:3px solid #e50914}
-.book3d .spine span{color:#ff4d57}
+
 .logo{display:inline-flex;align-items:center;gap:11px}
 .logo .mark{flex:none;display:block}
 .logo .word{line-height:1}
-.logo .word b{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:23px;letter-spacing:.5px;color:#fff}
-.logo .word b i{font-style:normal;color:#e50914}
-.logo .word small{display:block;font-family:Arial,sans-serif;font-size:8.5px;letter-spacing:4.5px;color:#b3b3b3;font-weight:700;margin-top:3px}
+.logo .word b{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:23px;letter-spacing:.5px;color:#12284f}
+.logo .word b i{font-style:normal;color:#b8860b}
+.logo .word small{display:block;font-family:Arial,sans-serif;font-size:8.5px;letter-spacing:4.5px;color:#5b6b8c;font-weight:700;margin-top:3px}
+.logo .mark circle{stroke:#12284f}
+.logo .mark path{fill:#d99a16}
 
-/* ===== Bright theme (2026-12-22) ===== */
-:root{--black:#111827;--bg:#fffaf0;--card:#ffffff;--card2:#fff3e0;--red:#e50914;--red2:#c11119;--white:#17233b;--grey:#526078;--grey2:#7a879c;--border:#eadfc8;--gold:#e50914;--gold2:#c11119;--cream:#fffaf0;--navy:#17233b}
-body{background:linear-gradient(180deg,#fffaf0,#fff6e8);color:#17233b}
-header{background:rgba(255,253,248,.97);border-bottom:1px solid #eadfc8}
-footer{background:#17233b;color:#fff}
-footer a,footer p{color:#dbe4f0}
-.player{background:rgba(255,253,248,.98);border-top:2px solid #e50914;color:#17233b}
-.btn{background:#e50914;color:#fff}
-.btn:hover{background:#c11119}
-.btn.ghost{color:#17233b;border-color:#c9b98f}
-.btn.dark{color:#c11119;border-color:#e50914}
-.card,.schedule-row{background:#fff;border:1px solid #eadfc8;box-shadow:0 10px 30px rgba(90,70,20,.08)}
-.dropdown{background:#fff;border:1px solid #eadfc8;box-shadow:0 24px 60px rgba(60,45,10,.18)}
-.dropdown a{color:#17233b}.dropdown small{color:#7a879c}
-.nav-top{color:#17233b}
-.logo .word b{color:#17233b}
-.logo .word small{color:#7a879c}
-.logo .mark circle{stroke:#17233b}
-.hero{background:radial-gradient(900px 520px at 80% -10%,#ffe3b3,#fffaf0 60%)!important;color:#17233b}
-.hero p,.lead{color:#526078}
-.sched,.prog-wrap{background:#fffaf0;color:#17233b}
-.feat-wrap{background:linear-gradient(180deg,#fffdf6,#fff3df);color:#17233b}
-.new-wrap{background:radial-gradient(900px 500px at 50% -10%,#ffe3b3,#fffaf0 65%);color:#17233b}
-.new-head p{color:#526078}
-.new-book .by{color:#c11119}
-input,select,textarea{background:#fff!important;color:#17233b!important;border:1px solid #d9c48a!important}
-
-/* ===== Royal purple + amber theme (2026-12-22) ===== */
-:root{--black:#2a1454;--bg:#fdf8ee;--card:#ffffff;--card2:#f3eafd;--red:#6d28d9;--red2:#f59e0b;--white:#2a1454;--grey:#5f5480;--grey2:#8b7fb8;--border:#e6d9fb;--gold:#6d28d9;--gold2:#f59e0b;--cream:#fdf8ee;--navy:#2a1454}
-body{background:linear-gradient(180deg,#fdf8ee,#f7efff);color:#2a1454}
-header{background:rgba(253,248,238,.97);border-bottom:1px solid #e6d9fb}
-footer{background:#2a1454;color:#fff}
-.player{background:rgba(253,248,238,.98);border-top:2px solid #f59e0b;color:#2a1454}
-.btn{background:linear-gradient(135deg,#7c3aed,#6d28d9);color:#fff;box-shadow:0 8px 24px rgba(109,40,217,.35)}
-.btn:hover{background:linear-gradient(135deg,#8b5cf6,#7c3aed)}
-.btn.ghost{color:#2a1454;border-color:#c4b5fd}
-.btn.dark{color:#6d28d9;border-color:#6d28d9}
-.card,.schedule-row{background:#fff;border:1px solid #e6d9fb;box-shadow:0 10px 30px rgba(80,40,160,.10)}
-.dropdown{background:#fff;border:1px solid #e6d9fb}
-.dropdown a{color:#2a1454}.dropdown small{color:#8b7fb8}
-.nav-top{color:#2a1454}
-.logo .word b{color:#2a1454}.logo .word b i{color:#6d28d9}
-.logo .word small{color:#8b7fb8}
-.logo .mark circle{stroke:#2a1454}
-.logo .mark path{fill:#f59e0b}
-.hero{background:radial-gradient(900px 520px at 80% -10%,#e9d5ff,#fdf8ee 60%)!important;color:#2a1454}
-.hero p,.lead{color:#5f5480}
-.sched,.prog-wrap{background:#fdf8ee;color:#2a1454}
-.feat-wrap{background:linear-gradient(180deg,#fffdf6,#f3eafd);color:#2a1454}
-.new-wrap{background:radial-gradient(900px 500px at 50% -10%,#e9d5ff,#fdf8ee 65%);color:#2a1454}
-.new-head p{color:#5f5480}
-.new-book .by{color:#6d28d9}
-.new-book .when{background:#f59e0b;color:#2a1454}
-input,select,textarea{background:#fff!important;color:#2a1454!important;border:1px solid #c4b5fd!important}
-
-/* ===== Teal + coral theme (2026-12-22) ===== */
-:root{--black:#07332f;--bg:#fffaf5;--card:#ffffff;--card2:#e6f7f4;--red:#ff6b57;--red2:#0f766e;--white:#07332f;--grey:#476b67;--grey2:#7ba39e;--border:#cdeae4;--gold:#ff6b57;--gold2:#0f766e;--cream:#fffaf5;--navy:#07332f}
-body{background:linear-gradient(180deg,#fffaf5,#eefaf7);color:#07332f}
-header{background:rgba(255,250,245,.97);border-bottom:1px solid #cdeae4}
-footer{background:#07332f;color:#fff}
-.player{background:rgba(255,250,245,.98);border-top:2px solid #ff6b57;color:#07332f}
-.btn{background:linear-gradient(135deg,#ff7a66,#ff6b57);color:#fff;box-shadow:0 8px 24px rgba(255,107,87,.35)}
-.btn:hover{background:linear-gradient(135deg,#ff8a76,#ff7a66)}
-.btn.ghost{color:#07332f;border-color:#5fb8ad}
-.btn.dark{color:#0f766e;border-color:#0f766e}
-.card,.schedule-row{background:#fff;border:1px solid #cdeae4;box-shadow:0 10px 30px rgba(10,90,80,.10)}
-.dropdown{background:#fff;border:1px solid #cdeae4}
-.dropdown a{color:#07332f}.dropdown small{color:#7ba39e}
-.nav-top{color:#07332f}
-.logo .word b{color:#07332f}.logo .word b i{color:#ff6b57}
-.logo .word small{color:#7ba39e}
-.logo .mark circle{stroke:#07332f}
-.logo .mark path{fill:#ff6b57}
-.hero{background:radial-gradient(900px 520px at 80% -10%,#bfeee6,#fffaf5 60%)!important;color:#07332f}
-.hero p,.lead{color:#476b67}
-.sched,.prog-wrap{background:#fffaf5;color:#07332f}
-.feat-wrap{background:linear-gradient(180deg,#fffdf9,#e6f7f4);color:#07332f}
-.new-wrap{background:radial-gradient(900px 500px at 50% -10%,#bfeee6,#fffaf5 65%);color:#07332f}
-.new-head p{color:#476b67}
-.new-book .by{color:#0f766e}
-.new-book .when{background:#ff6b57;color:#fff}
-input,select,textarea{background:#fff!important;color:#07332f!important;border:1px solid #5fb8ad!important}
-
-/* ===== Navy blue + gold theme (2026-12-22) ===== */
-:root{--black:#0a1f44;--bg:#fdf9ef;--card:#ffffff;--card2:#eef2fb;--red:#c9a227;--red2:#0a1f44;--white:#0a1f44;--grey:#44567c;--grey2:#7d8db1;--border:#dbe2f2;--gold:#c9a227;--gold2:#e8c95a;--cream:#fdf9ef;--navy:#0a1f44}
-body{background:linear-gradient(180deg,#fdf9ef,#f2f5fd);color:#0a1f44}
-header{background:rgba(10,31,68,.98);border-bottom:2px solid #c9a227}
-.nav-top{color:#fff}
-footer{background:#071633;color:#fff}
-.player{background:rgba(253,249,239,.98);border-top:2px solid #c9a227;color:#0a1f44}
-.btn{background:linear-gradient(135deg,#e8c95a,#c9a227);color:#0a1f44;box-shadow:0 8px 24px rgba(201,162,39,.35)}
-.btn:hover{background:linear-gradient(135deg,#f0d678,#d4af37)}
-.btn.ghost{color:#fff;border-color:#e8c95a}
-.btn.dark{color:#0a1f44;border-color:#0a1f44}
-.card,.schedule-row{background:#fff;border:1px solid #dbe2f2;box-shadow:0 10px 30px rgba(10,31,68,.10)}
-.dropdown{background:#fff;border:1px solid #dbe2f2}
-.dropdown a{color:#0a1f44}.dropdown small{color:#7d8db1}
-.logo .word b{color:#fff}.logo .word b i{color:#e8c95a}
-.logo .word small{color:#aebadd}
-.logo .mark circle{stroke:#fff}
-.logo .mark path{fill:#e8c95a}
-.hero{background:radial-gradient(900px 520px at 80% -10%,#1d3a73,#0a1f44 62%)!important;color:#fff}
-.hero p,.lead{color:#44567c}
-.hero .lead,.hero p{color:#c9d4ef}
-.sched,.prog-wrap{background:#fdf9ef;color:#0a1f44}
-.feat-wrap{background:linear-gradient(180deg,#fffdf6,#eef2fb);color:#0a1f44}
-.new-wrap{background:radial-gradient(900px 500px at 50% -10%,#dbe6fb,#fdf9ef 65%);color:#0a1f44}
-.new-head p{color:#44567c}
-.new-book .by{color:#0a1f44}
-.new-book .when{background:#c9a227;color:#0a1f44}
-input,select,textarea{background:#fff!important;color:#0a1f44!important;border:1px solid #aebadd!important}
+/* ===== Bright readable navy + gold (2026-12-22) ===== */
+:root{--black:#12284f;--bg:#fffdf7;--card:#ffffff;--card2:#f2f6ff;--red:#d92d20;--red2:#b42318;--white:#12284f;--grey:#3d4f73;--grey2:#5b6b8c;--border:#dbe4f5;--gold:#d99a16;--gold2:#9a6b08;--cream:#fffdf7;--navy:#12284f}
+html{background:#fffdf7}
+body{background:#fffdf7!important;color:#12284f!important;font-size:17px}
+main{background:#fffdf7;color:#12284f}
+main section,main .wrap,main .sched,main .prog-wrap,main .feat-wrap,main .new-wrap,main .live-wrap{background-color:transparent;color:#12284f}
+h1,h2,h3,h4{color:#12284f}
+p,li,td,th,label{color:#2c3d63}
+.lead,.card p,.book .by,.sched-head p,.sched-note,.feat-head p,.new-head p,.prog-intro p{color:#3d4f73!important}
+.kicker{color:#9a6b08!important}
+header{background:rgba(255,255,255,.98)!important;border-bottom:3px solid #d99a16!important;box-shadow:0 4px 18px rgba(18,40,79,.08)}
+.nav-links,.nav-top{color:#12284f!important;font-weight:600}
+.nav-links a:hover,.nav-links a.active,.nav-top:hover{color:#9a6b08!important}
+.icon-btn,.menu-btn{color:#12284f!important}
+.dropdown{background:#fff!important;border:1px solid #dbe4f5!important;box-shadow:0 18px 40px rgba(18,40,79,.16)}
+.dropdown a{color:#12284f!important}.dropdown small{color:#5b6b8c!important}
+.dropdown a:hover{background:#fff7e6!important}
+.hero{background:linear-gradient(135deg,#fff7e6 0%,#eef4ff 55%,#dbeafe 100%)!important;color:#12284f!important;min-height:auto}
+.hero-shade{display:none!important}
+.hero canvas{opacity:.18!important}
+.hero h1{color:#12284f!important}
+.hero h1 .gold{color:#b8860b!important}
+.hero .presents{color:#9a6b08!important;font-weight:700}
+.hero .support,.hero p{color:#2c3d63!important}
+.hero-textlink{color:#9a6b08!important;font-weight:700}
+.onair{background:#fff!important;border:1px solid #dbe4f5!important;box-shadow:0 16px 36px rgba(18,40,79,.12);color:#12284f}
+.book-caption{color:#3d4f73!important}.book-caption b{color:#12284f!important}
+.book-nav button{border-color:#12284f!important;color:#12284f!important;background:#fff!important}
+.book-nav .count{color:#5b6b8c!important}
+.btn{background:linear-gradient(135deg,#f2b93b,#d99a16)!important;color:#12284f!important;box-shadow:0 8px 22px rgba(217,154,22,.35)}
+.btn:hover{background:linear-gradient(135deg,#ffc94d,#e8aa1e)!important}
+.btn.ghost{background:#fff!important;color:#12284f!important;border:2px solid #12284f!important}
+.btn.dark{background:#12284f!important;color:#fff!important;border:2px solid #12284f!important}
+.card,.schedule-row,.ep-card,.prog,.live-panel,.live-card,.form-card,.plan,.day-card{background:#fff!important;color:#12284f!important;border:1px solid #dbe4f5!important;box-shadow:0 10px 28px rgba(18,40,79,.09)}
+.card:hover{background:#fffaf0!important}
+.card .meta{color:#b42318!important}
+.avatar{background:linear-gradient(135deg,#2563eb,#12284f)!important;color:#fff!important;border-color:#d99a16!important}
+.cover-wrap::before{background:radial-gradient(circle,#eef4ff 0 58%,rgba(217,154,22,.25) 72%,transparent 74%)!important}
+.day-card h3,.day-name,.day-theme{color:#12284f!important}
+.day-card.today{border:3px solid #d99a16!important;background:#fff7e6!important}
+.sched-pill{background:#fff7e6!important;border-color:#d99a16!important;color:#9a6b08!important}
+.sched-head h1 em,.prog-intro h1 em,.feat-head h2 em,.new-head h2 em{color:#b8860b!important}
+.prog-num{color:#b8860b!important}
+.ep-card-body,.ep-card-foot{color:#12284f!important}
+.new-book .by{color:#9a6b08!important}
+.new-book .when{background:#d92d20!important;color:#fff!important}
+.new-book a.buy{border-color:#12284f!important;color:#12284f!important;background:#fff}
+.new-book a.buy:hover{background:#12284f!important;color:#fff!important}
+.page-hero{background:linear-gradient(135deg,#fff7e6,#eef4ff)!important;color:#12284f!important}
+input,select,textarea{background:#fff!important;color:#12284f!important;border:1.5px solid #a9bce0!important;font-size:16px}
+input::placeholder,textarea::placeholder{color:#7a8bb3}
+.chat-box{background:#f8faff!important;border:1px solid #dbe4f5!important}
+.chat-msg{background:#fff!important;color:#12284f!important;border:1px solid #dbe4f5}
+table{background:#fff}th{background:#eef4ff!important;color:#12284f!important}
+.player{background:rgba(255,255,255,.98)!important;border-top:3px solid #d99a16!important;color:#12284f!important;box-shadow:0 -8px 24px rgba(18,40,79,.10)}
+.player-info,.player-info b{color:#12284f!important}
+footer{background:#12284f!important;color:#fff!important}
+footer p,footer li,footer a{color:#dbeafe!important}
+footer h3,footer h4{color:#f2b93b!important}
+footer .logo .word b{color:#fff}footer .logo .word b i{color:#f2b93b}footer .logo .word small{color:#a9bce0}
+footer .logo .mark circle{stroke:#fff}
+.badge{background:#d92d20!important;color:#fff!important}
+.badge.grey{background:#eef4ff!important;color:#12284f!important}
+a{color:#1d4ed8}
+header a,footer a,.btn,a.buy{text-decoration:none}
 </style>
 </head>
 <body>
@@ -556,7 +493,7 @@ input,select,textarea{background:#fff!important;color:#0a1f44!important;border:1
     <div><h4>Discover</h4><a href="#/books">Books</a><a href="#/authors">Authors</a><a href="#/events">Events</a><a href="#/clubs">Book Clubs</a><a href="#/news">Literary News</a><a href="#/media">Newsletter · Podcast · Editorial · Interview</a></div>
     <div><h4>Join</h4><a href="#/for-authors">For Authors</a><a href="#/for-publishers">For Publishers</a><a href="#/membership">Membership</a><a href="#/dashboard">Dashboard Preview</a><a href="#/about">About</a><a href="#/contact">Contact</a></div>
   </div>
-  <div class="wrap" style="margin-top:38px;border-top:1px solid #222;padding-top:22px;font-size:13px">© <span id="year"></span> SYNERGY Global Book Radio. Demo content is labelled; real programmes, authors and books will be announced at launch.</div>
+  <div class="wrap" style="margin-top:38px;border-top:1px solid #dbe4f5;padding-top:22px;font-size:13px">© <span id="year"></span> SYNERGY Global Book Radio. Demo content is labelled; real programmes, authors and books will be announced at launch.</div>
 </footer>
 <div class="player" role="region" aria-label="Radio player">
   <div class="wrap player-inner">
@@ -804,7 +741,7 @@ VIEWS.home = function(){
   +'<div class="grid c3">'+SHOWS.slice(0,6).map(showCard).join("")+'</div>'
   +'<p style="margin-top:28px"><a class="btn ghost" href="#/shows">All 12 Shows</a> <a class="btn ghost" href="#/schedule">Full Schedule</a></p></div></section>'
 
-  +'<section style="background:#0a0a0a;border-top:1px solid #222"><div class="wrap"><div class="section-head"><p class="kicker">Books</p>'
+  +'<section style="background:#f2f6ff;border-top:1px solid #dbe4f5"><div class="wrap"><div class="section-head"><p class="kicker">Books</p>'
   +'<h2>Books being talked about</h2><p class="lead">Discover the titles our hosts and guests are discussing. Demo catalogue shown until launch titles are announced.</p></div>'
   +booksGrid(allBooks())
   +'<p style="text-align:center;margin-top:40px"><a class="btn" href="#/books">Browse All Books</a></p></div></section>'
@@ -831,7 +768,7 @@ VIEWS.home = function(){
 };
 
 function mediaSection(){
-  return '<section style="background:#0a0a0a;border-top:1px solid #222"><div class="wrap">'
+  return '<section style="background:#f2f6ff;border-top:1px solid #dbe4f5"><div class="wrap">'
   +'<div class="section-head"><p class="kicker">Newsletter · Podcast · Editorial · Interview</p>'
   +'<h2>Read it. Hear it. Meet the voices behind the books.</h2>'
   +'<p class="lead">Four ways to stay close to the stories — in your inbox, in your ears, on the page, and face to face with authors.</p></div>'
@@ -839,7 +776,7 @@ function mediaSection(){
   +'<article class="card"><p class="kicker">✉ Newsletter</p><h3>The Synergy Letter</h3>'
   +'<p>New books, author appearances, book club picks and programme highlights — delivered to your inbox every week.</p>'
   +'<form id="newsletterForm" style="margin-top:16px"><label class="sr-only" for="newsletterEmail">Email address</label>'
-  +'<input id="newsletterEmail" type="email" required placeholder="Your email address" style="width:100%;padding:12px 14px;border-radius:8px;border:1px solid #444;background:#141414;color:#fff;margin-bottom:10px">'
+  +'<input id="newsletterEmail" type="email" required placeholder="Your email address" style="width:100%;padding:12px 14px;border-radius:8px;border:1px solid #a9bce0;background:#fff;color:#12284f;margin-bottom:10px">'
   +'<button class="btn small" type="submit" style="width:100%">Subscribe</button></form>'
   +'<p class="note" id="newsletterNote" style="margin-top:10px">Newsletter launches soon — subscribing saves your email on this device until launch.</p></article>'
   +'<article class="card"><p class="kicker">🎙 Podcast</p><h3>Listen on demand</h3>'
