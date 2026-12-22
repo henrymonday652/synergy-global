@@ -506,6 +506,11 @@ main,footer{position:relative;z-index:1}
 .site-bg{animation:bgSlide 40s ease-in-out infinite alternate;transition:opacity 1.2s ease}
 @keyframes bgSlide{from{transform:rotate(-5deg) scale(1.15) translateX(-2.5%)}to{transform:rotate(-5deg) scale(1.15) translateX(2.5%)}}
 @media(prefers-reduced-motion:reduce){.site-bg{animation:none}}
+
+/* Clear visible book background on each section */
+.site-bg{opacity:1!important}
+body::after{background:linear-gradient(180deg,rgba(10,10,10,.38),rgba(10,10,10,.55))!important}
+main h1,main h2,main h3,main p,main .eyebrow{text-shadow:0 2px 12px rgba(0,0,0,.9),0 1px 3px rgba(0,0,0,.9)}
 </style>
 <script>var BG_BOOKS=['https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780142437247-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141441146-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439471-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439846-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439761-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140439128-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140268867-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140449136-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780143039990-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140397392-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439587-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140623482-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141442426-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140449266-L.jpg'];</script></head>
 <body>
