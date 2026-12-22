@@ -284,6 +284,22 @@ header .wrap{max-width:1300px}
 .ep-icon{flex:none;width:40px;height:40px;border-radius:50%;background:#0a1628;border:1px solid #334155;color:#cbd5e1;font-size:15px;display:flex;align-items:center;justify-content:center;transition:.2s}
 .ep-icon:hover{border-color:var(--gold2);color:var(--gold2)}
 @media(max-width:760px){.ep-meta{display:none}.ep-main b{font-size:16px}}
+/* Recent Episodes as grid */
+.ep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ep-card{background:#101f38;border:1px solid #22355a;border-radius:16px;overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.ep-card:hover{border-color:var(--gold);transform:translateY(-5px);box-shadow:0 26px 50px rgba(0,0,0,.5)}
+.ep-card.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 26px 50px rgba(0,0,0,.5)}
+.ep-card-thumb{position:relative;height:170px;background-size:cover;background-position:center}
+.ep-card-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(5,10,18,.75))}
+.ep-card-thumb .ep-play{position:absolute;left:16px;bottom:14px;z-index:2;width:54px;height:54px;font-size:19px;box-shadow:0 14px 30px rgba(0,0,0,.55)}
+.ep-card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.ep-card-body b{font-family:Georgia,serif;font-size:18px;line-height:1.35;display:block}
+.ep-card-body .cat{color:var(--gold2);font-size:14px;margin-top:6px;display:block}
+.ep-card-foot{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:16px;color:#94a3b8;font-family:Arial,sans-serif;font-size:13px}
+.ep-card-foot .spacer{flex:1}
+.ep-card-foot .ep-icon{width:36px;height:36px;font-size:14px}
+@media(max-width:900px){.ep-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.ep-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -896,13 +912,15 @@ VIEWS.episodes=function(){
   return '<div class="recent-sec"><div class="wrap">'
   +'<h1>▤ Recent Episodes</h1>'
   +'<p class="lead">Real author conversations, streaming now from Spotify. Press play — no demo audio, these episodes really play.</p>'
+  +'<div class="ep-grid">'
   +RECENT_EPISODES.map(function(e,i){
-    return '<div class="ep-row" data-ep-row="'+i+'"><span class="ep-thumb" style="background-image:url('+COVERS[e.cover]+')" aria-hidden="true"></span>'
-    +'<button class="ep-play" data-ep-play="'+i+'" aria-label="Play '+esc(e.title)+' on Spotify">▶</button>'
-    +'<div class="ep-main"><b>'+esc(e.title)+'</b><span>'+esc(e.cat)+'</span></div>'
-    +'<div class="ep-meta"><span>▤ '+esc(e.date)+'</span><span>◷ '+esc(e.dur)+'</span></div>'
+    return '<article class="ep-card" data-ep-row="'+i+'">'
+    +'<div class="ep-card-thumb" style="background-image:url('+COVERS[e.cover]+')"><button class="ep-play" data-ep-play="'+i+'" aria-label="Play '+esc(e.title)+' on Spotify">▶</button></div>'
+    +'<div class="ep-card-body"><b>'+esc(e.title)+'</b><span class="cat">'+esc(e.cat)+'</span>'
+    +'<div class="ep-card-foot"><span>▤ '+esc(e.date)+'</span><span>◷ '+esc(e.dur)+'</span><span class="spacer"></span>'
     +'<a class="ep-icon" href="https://open.spotify.com/show/'+SPOTIFY_SHOWS[e.show].id+'" target="_blank" rel="noopener" aria-label="Open in Spotify" title="Open in Spotify">⤓</a>'
-    +'<button class="ep-icon" data-ep-share="'+i+'" aria-label="Share episode" title="Share">↗</button></div>'}).join("")
+    +'<button class="ep-icon" data-ep-share="'+i+'" aria-label="Share episode" title="Share">↗</button></div></div></article>'}).join("")
+  +'</div>'
   +'<div class="spotify-box" id="epSpotifyBox" style="margin-top:26px"></div>'
   +'<p class="note">Episodes are provided by Spotify. Press play in the Spotify player above — full episodes play free.</p>'
   +'</div></div>'
