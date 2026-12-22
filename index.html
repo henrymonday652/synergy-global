@@ -387,6 +387,12 @@ header .wrap{max-width:1300px}
 .new-book a.buy:hover{background:var(--gold);color:#0a1628}
 @media(max-width:1000px){.new-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.new-grid{grid-template-columns:1fr}}
+.book3d .face .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.book3d .face .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,22,40,.18),rgba(10,22,40,.72))}
+.book3d .face .ct{position:absolute;left:16px;right:16px;bottom:16px;color:#fff;font-family:Georgia,serif}
+.book3d .face .ct small{display:block;font-family:Arial,sans-serif;font-size:9px;letter-spacing:.2em;color:var(--gold2);font-weight:700;margin-bottom:6px}
+.book3d .face .ct b{font-size:21px;line-height:1.15;display:block}
+.book3d .face .ct i{color:#f3d98b;font-size:13px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -994,7 +1000,7 @@ var NEW_BOOKS=[
 ];
 function newBook3d(b,i){
   return '<div class="new-book"><div class="book3d"><div class="spine"><span>'+esc(b.title.toUpperCase())+' · SYNERGY GLOBAL</span></div>'
-  +'<div class="face"><img src="https://covers.openlibrary.org/b/isbn/'+b.isbn+'-L.jpg" alt="Cover of '+esc(b.title)+' by '+esc(b.author)+'" loading="lazy" onerror="this.onerror=null;this.src=COVERS['+(i%9)+']"></div><div class="pages"></div></div>'
+  +'<div class="face"><img class="art" src="'+COVERS[i%9]+'" alt=""><div class="shade"></div><div class="ct"><small>SYNERGY GLOBAL · NEW RELEASE</small><b>'+esc(b.title)+'</b><i>'+esc(b.author)+'</i></div></div><div class="pages"></div></div>'
   +'<span class="when">NEW · '+b.when+'</span><b>'+esc(b.title)+'</b><span class="by">by '+esc(b.author)+'</span>'
   +'<a class="buy" href="https://openlibrary.org/isbn/'+b.isbn+'" target="_blank" rel="noopener">View book ↗</a></div>';
 }
@@ -1008,12 +1014,12 @@ VIEWS.books=function(){
   +'<h1>On the <em>SYNERGY shelf</em></h1><p>Real books our readers and hosts have been talking about — pulled from the bookshop shelf, arranged our way. Hover to pull one out.</p></div>'
   +'<div class="shelf"><div class="shelf-row">'+FEATURED_BOOKS.slice(0,4).map(shelfBook).join("")+'</div><div class="shelf-board"></div>'
   +'<div class="shelf-row">'+FEATURED_BOOKS.slice(4).map(function(b,i){return shelfBook(b,i+4)}).join("")+'</div><div class="shelf-board"></div></div>'
-  +'<p class="note" style="text-align:center;color:#64748b">Covers and details via Open Library. “View book” opens the title’s page there.</p>'
+  +'<p class="note" style="text-align:center;color:#64748b">Book details via Open Library. Cover artwork: SYNERGY Global. “View book” opens the title’s page there.</p>'
   +'</div></div>'
   +'<div class="new-wrap" id="books-new"><div class="wrap"><div class="new-head"><span class="pill">JUST PUBLISHED</span>'
   +'<h1>New <em>releases</em></h1><p>Fresh from the presses — real November and December 2026 titles, standing on the SYNERGY table in 3D. Hover to turn one toward you.</p></div>'
   +'<div class="new-grid">'+NEW_BOOKS.map(newBook3d).join("")+'</div>'
-  +'<p class="note" style="text-align:center;color:#94a3b8;margin-top:44px">Covers and details via Open Library.</p>'
+  +'<p class="note" style="text-align:center;color:#94a3b8;margin-top:44px">Book details via Open Library. Cover artwork: SYNERGY Global.</p>'
   +'</div></div>'
   +'<div class="wrap page-hero" id="books-collection" style="padding-top:44px"><p class="kicker">Book Collection</p><h1 style="font-size:clamp(30px,4vw,44px)">More from the collection</h1>'
   +'<p class="lead">Our launch catalogue is being prepared with authors and publishers. Until then, browse the preview titles below.</p></div>'
