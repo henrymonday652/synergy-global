@@ -282,7 +282,7 @@ function bookCard(b,i){
    +'<div class="cover" style="background-image:url('+COVERS[i]+')" role="img" aria-label="Painted demo cover of '+esc(b.title)+'">'
    +'<div><p class="genre">'+esc(b.genre)+'</p></div>'
    +'<div><p class="ctitle">'+esc(b.title)+'</p><p class="cauthor" style="margin-top:12px">'+esc(AUTHORS[b.author].name)+'</p></div></div></a>'
-   +'<span class="demo-tag">DEMO</span></div>'
+   +'</div>'
    +'<h3>'+esc(b.title)+'</h3><p class="by">By '+esc(AUTHORS[b.author].name)+'</p>'
    +'<a class="quick" href="#/book/'+i+'">👁 Quick View</a></article>';
 }
@@ -564,7 +564,7 @@ VIEWS.book=function(i){
   +'<section style="padding-top:16px"><div class="wrap detail">'
   +'<div><div class="cover-wrap" style="width:295px"><div class="cover" style="background-image:url('+COVERS[i]+')" role="img" aria-label="Painted demo cover of '+esc(b.title)+'">'
   +'<div><p class="genre">'+esc(b.genre)+'</p></div><div><p class="ctitle">'+esc(b.title)+'</p><p class="cauthor" style="margin-top:12px">'+esc(a.name)+'</p></div></div>'
-  +'<span class="demo-tag">DEMO</span></div></div>'
+  +'</div></div>'
   +'<div><span class="badge demo">Demo Book</span><h1 style="font-size:clamp(36px,5vw,56px);font-weight:900;margin:16px 0 8px">'+esc(b.title)+'</h1>'
   +'<p class="lead">By <a href="#/author/'+b.author+'" style="text-decoration:underline">'+esc(a.name)+'</a> · '+esc(b.genre)+'</p>'
   +'<p style="font-size:18px;margin:24px 0;max-width:640px">'+esc(b.synopsis)+'</p>'
