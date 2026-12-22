@@ -155,7 +155,26 @@ footer h4{color:#fff;margin-bottom:14px}
 .toast{position:fixed;left:50%;bottom:112px;transform:translateX(-50%);z-index:120;background:#fff;color:#000;font-weight:700;padding:13px 24px;border-radius:6px;box-shadow:0 12px 34px rgba(0,0,0,.6)}
 .toast[hidden]{display:none}
 .transcript{background:#0d0d0d;border:1px solid #2b2b2b;border-radius:8px;padding:24px;color:#ddd;white-space:pre-wrap;font-family:Georgia,serif}
-@media(max-width:980px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#000;flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid #333}.nav-links.open{display:flex}.menu-btn{display:block}.grid.c4{grid-template-columns:repeat(2,1fr)}.grid.c3{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.detail{grid-template-columns:1fr}.detail .cover{margin:0 auto}}
+/* Dropdown navigation */
+.nav-links{overflow:visible}
+.nav-item{position:relative}
+.nav-top{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;color:#e2e8f0;white-space:nowrap;transition:.2s;background:none;border:0;font-family:Georgia,serif;font-size:16px;cursor:pointer}
+.nav-top .chev{font-size:11px;color:#94a3b8;transition:transform .25s}
+.nav-item:hover .nav-top,.nav-item:focus-within .nav-top,.nav-item.open .nav-top{background:#1b2c4d;color:#fff}
+.nav-item:hover .chev,.nav-item.open .chev{transform:rotate(180deg);color:var(--gold2)}
+.nav-top.active{background:#1b2c4d;color:#fff;box-shadow:inset 0 0 0 1px #334155}
+.dropdown{position:absolute;top:calc(100% + 14px);left:50%;transform:translate(-50%,8px);width:340px;background:#0d1a30;border:1px solid #2b3d5f;border-radius:18px;padding:14px;box-shadow:0 34px 70px rgba(0,0,0,.65);opacity:0;visibility:hidden;transition:.22s;z-index:90}
+.dropdown::before{content:"";position:absolute;top:-15px;left:0;right:0;height:15px}
+.nav-item:hover .dropdown,.nav-item:focus-within .dropdown,.nav-item.open .dropdown{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.dropdown a{display:flex;gap:14px;align-items:center;padding:12px 12px;border-radius:12px;transition:.15s}
+.dropdown a:hover,.dropdown a:focus{background:#16294a}
+.dropdown .dicon{flex:none;width:42px;height:42px;border-radius:11px;background:#1b2c4d;border:1px solid #334155;display:flex;align-items:center;justify-content:center;font-size:18px;color:var(--gold2)}
+.dropdown b{display:block;font-family:Georgia,serif;font-size:17px;color:#fff;font-weight:700}
+.dropdown small{display:block;color:#94a3b8;font-size:13.5px;margin-top:1px}
+.search-pill{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid #475569;color:#cbd5e1;border-radius:999px;padding:9px 16px;font-family:Georgia,serif;font-size:15px;transition:.2s}
+.search-pill:hover{border-color:var(--gold2);color:#fff}
+@media(max-width:1100px){.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#0a1628;flex-direction:column;align-items:stretch;padding:16px 20px 24px;gap:4px;border-bottom:1px solid #334155;max-height:calc(100vh - 68px);overflow:auto}.nav-links.open{display:flex}.menu-btn{display:block}.nav-top{width:100%;justify-content:space-between;padding:13px 16px;font-size:18px}.dropdown{position:static;transform:none;width:100%;opacity:1;visibility:visible;display:none;box-shadow:none;border:0;background:#0d1a30;margin:2px 0 8px}.nav-item.open .dropdown{display:block}.nav-item:hover .dropdown{transform:none}}
+@media(max-width:980px){.nav-links-old{display:none;position:absolute;top:68px;left:0;right:0;background:#000;flex-direction:column;padding:20px;gap:16px;border-bottom:1px solid #333}.nav-links.open{display:flex}.menu-btn{display:block}.grid.c4{grid-template-columns:repeat(2,1fr)}.grid.c3{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.detail{grid-template-columns:1fr}.detail .cover{margin:0 auto}}
 @media(max-width:640px){.books-grid{grid-template-columns:repeat(2,1fr);gap:42px 18px}.cover-wrap{width:167px}.cover{width:167px;height:239px;padding:16px 14px}.cover .ctitle{font-size:20px}.cover-wrap::before{width:260px;height:260px}.grid.c3,.grid.c2{grid-template-columns:1fr}.schedule-row{grid-template-columns:82px 1fr}.schedule-row .btn{grid-column:2;justify-self:start}.player input[type=range]{display:none}.listen-btn{display:none}section{padding:48px 0}.hero{min-height:82vh}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
 </style>
@@ -165,10 +184,8 @@ footer h4{color:#fff;margin-bottom:14px}
   <div class="wrap nav">
     <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
     <a class="logo" href="#/">SYNERGY <span>Global</span><small>BOOK RADIO</small></a>
-    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#/" data-nav="home">Home</a><a href="#/live" data-nav="live">Live</a><a href="#/shows" data-nav="shows">Shows</a><a href="#/schedule" data-nav="schedule">Schedule</a><a href="#/authors" data-nav="authors">Authors</a><a href="#/books" data-nav="books">Books</a><a href="#/episodes" data-nav="episodes">Episodes</a><a href="#/events" data-nav="events">Events</a><a href="#/clubs" data-nav="clubs">Book Clubs</a><a href="#/news" data-nav="news">News</a><a href="#/media" data-nav="media">Media</a>
-    </nav>
-    <button class="icon-btn" id="searchBtn" aria-label="Search SYNERGY Global">⌕</button>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation"><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">Home <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/" data-nav="home"><span class="dicon" aria-hidden="true">⌂</span><span><b>Homepage</b><small>Start here — featured books & live radio</small></span></a><a href="#/media" data-nav="media"><span class="dicon" aria-hidden="true">✉</span><span><b>Media Hub</b><small>Newsletter, Podcast, Editorial & Interview</small></span></a><a href="#/membership" data-nav="membership"><span class="dicon" aria-hidden="true">★</span><span><b>Membership</b><small>Join the SYNERGY Global community</small></span></a><a href="#/dashboard" data-nav="dashboard"><span class="dicon" aria-hidden="true">▦</span><span><b>My Dashboard</b><small>Your follows, saves & submissions</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">Live Radio <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/live" data-nav="live"><span class="dicon" aria-hidden="true">((•))</span><span><b>Listen Live</b><small>Tune in to the broadcast right now</small></span></a><a href="#/schedule" data-nav="schedule"><span class="dicon" aria-hidden="true">▤</span><span><b>Upcoming Interviews</b><small>This week's on-air schedule</small></span></a><a href="#/episodes" data-nav="episodes"><span class="dicon" aria-hidden="true">🎧</span><span><b>Recent Episodes</b><small>Catch up on past conversations</small></span></a><a href="#/shows" data-nav="shows"><span class="dicon" aria-hidden="true">🎙</span><span><b>Meet Our Hosts</b><small>The voices behind the microphone</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">Programming <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/shows" data-nav="shows"><span class="dicon" aria-hidden="true">☰</span><span><b>All Shows</b><small>Every programme on the network</small></span></a><a href="#/schedule" data-nav="schedule"><span class="dicon" aria-hidden="true">▤</span><span><b>Schedule</b><small>Seven days of literary radio</small></span></a><a href="#/episodes" data-nav="episodes"><span class="dicon" aria-hidden="true">🎙</span><span><b>Podcasts & Episodes</b><small>Listen on demand, with transcripts</small></span></a><a href="#/events" data-nav="events"><span class="dicon" aria-hidden="true">✦</span><span><b>Events</b><small>Launches, festivals & live readings</small></span></a><a href="#/clubs" data-nav="clubs"><span class="dicon" aria-hidden="true">❦</span><span><b>Book Clubs</b><small>Read and discuss together</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">Library <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/books" data-nav="books"><span class="dicon" aria-hidden="true">▥</span><span><b>Books</b><small>Discover featured titles</small></span></a><a href="#/authors" data-nav="authors"><span class="dicon" aria-hidden="true">✎</span><span><b>Authors</b><small>Meet the writers we champion</small></span></a><a href="#/news" data-nav="news"><span class="dicon" aria-hidden="true">📰</span><span><b>Editorial & News</b><small>Stories from the literary world</small></span></a><a href="#/clubs" data-nav="clubs"><span class="dicon" aria-hidden="true">❦</span><span><b>Book Clubs</b><small>This month’s shared reads</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">For Authors <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/for-authors" data-nav="for-authors"><span class="dicon" aria-hidden="true">✉</span><span><b>Submit Your Book</b><small>Put your book on the radio</small></span></a><a href="#/for-publishers" data-nav="for-publishers"><span class="dicon" aria-hidden="true">▦</span><span><b>For Publishers</b><small>Promote your catalogue & authors</small></span></a><a href="#/membership" data-nav="membership"><span class="dicon" aria-hidden="true">★</span><span><b>Membership</b><small>Author & publisher plans</small></span></a></div></div><div class="nav-item"><button class="nav-top" aria-haspopup="true" aria-expanded="false">About <span class="chev" aria-hidden="true">⌄</span></button><div class="dropdown"><a href="#/about" data-nav="about"><span class="dicon" aria-hidden="true">◉</span><span><b>About SYNERGY</b><small>Our story and mission</small></span></a><a href="#/contact" data-nav="contact"><span class="dicon" aria-hidden="true">✉</span><span><b>Contact Us</b><small>Talk to the team</small></span></a><a href="#/membership" data-nav="membership"><span class="dicon" aria-hidden="true">★</span><span><b>Membership</b><small>Plans for every reader</small></span></a></div></div><div class="nav-item"><a class="nav-top" href="#/contact" data-nav="contact">Contact</a></div></nav>
+    <button class="search-pill" id="searchBtn" aria-label="Search SYNERGY Global">⌕ Search</button>
     <a class="btn small listen-btn" href="#/live">▶ Listen Live</a>
   </div>
 </header>
@@ -1124,11 +1141,22 @@ function render(){
   bindToggles(document);
   if(init)init();
   $$("#navLinks a").forEach(function(a){a.classList.toggle("active",a.dataset.nav===page)});
+  $$("#navLinks .nav-item").forEach(function(it){var hit=it.querySelector('a[data-nav="'+page+'"]');var top=it.querySelector(".nav-top");if(top)top.classList.toggle("active",!!hit)});
   $("#navLinks").classList.remove("open");
   $("#menuBtn").setAttribute("aria-expanded","false");
   window.scrollTo(0,0);
   updatePlayer();
 }
+$$("#navLinks .nav-item > button.nav-top").forEach(function(btn){
+  btn.addEventListener("click",function(e){
+    var item=btn.parentElement, was=item.classList.contains("open");
+    $$("#navLinks .nav-item.open").forEach(function(o){o.classList.remove("open");var b=o.querySelector("button.nav-top");if(b)b.setAttribute("aria-expanded","false")});
+    if(!was){item.classList.add("open");btn.setAttribute("aria-expanded","true")}
+    e.stopPropagation();
+  });
+});
+document.addEventListener("click",function(e){if(!e.target.closest("#navLinks"))$$("#navLinks .nav-item.open").forEach(function(o){o.classList.remove("open")})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")$$("#navLinks .nav-item.open").forEach(function(o){o.classList.remove("open")})});
 $("#menuBtn").onclick=function(){
   var nav=$("#navLinks"),open=nav.classList.toggle("open");
   this.setAttribute("aria-expanded",open)};
