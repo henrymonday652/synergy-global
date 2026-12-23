@@ -687,6 +687,29 @@ input,textarea,select{background:#fff!important;color:#111!important;border:1px 
 .grid{gap:28px}
 .card h3{font-size:24px}
 img{border-radius:0!important}
+
+/* MASTER PROMPT Stage1: exact palette */
+:root{--navy:#101d32;--deep:#0b1728;--slate:#26364b;--gold:#c69b48;--gold2:#d5ac45;--ivory:#f5f0e6;--body:#344054;--muted:#8490a0}
+html,body{background:var(--ivory)!important;color:var(--body)!important;font-family:Inter,Arial,sans-serif!important}
+main,section{background:var(--ivory)!important}
+header{background:var(--deep)!important}header a{color:#fff!important}
+footer{background:var(--deep)!important}footer a,footer p{color:#f5f0e6!important}
+.dropdown{background:#fff!important}.dropdown a,.dropdown b{color:var(--body)!important}
+.hero{background:var(--navy)!important}.hero h1{color:#fff!important;font-family:'Playfair Display',serif!important}
+.hero h1 .gold{color:var(--gold2)!important;font-style:italic}
+.hero p,.hero span{color:#e8e2d4!important}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif!important;color:var(--navy)!important}
+.hero h1,.rz-sign h2{color:#fff!important}
+p,span,li,small{color:var(--body)!important}.hero p{color:#e8e2d4!important}
+.btn,button{background:var(--gold2)!important;color:#101d32!important;border-radius:999px!important;font-weight:700}
+.btn.ghost{background:transparent!important;color:#fff!important;border:1px solid var(--gold)!important}
+main .btn.ghost{color:var(--navy)!important}
+.card,.ep-card,.prog-row,.sched-card,.new-card,.review-card{background:#fff!important;border:1px solid #e5ddcb!important;border-radius:8px!important;box-shadow:0 8px 24px rgba(16,29,50,.08)!important}
+.kicker,.eyebrow{color:var(--gold)!important;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+.player{background:var(--deep)!important;color:#fff!important}
+.rz-check{display:none!important}.rz-sign{background:var(--navy)!important}
+a{color:var(--navy)!important}header a{color:#fff!important}
+input,textarea,select{background:#fff!important;color:var(--body)!important;border:1px solid #d8d0bd!important}
 </style>
 <script>var BG_BOOKS=['https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780142437247-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141441146-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439471-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439846-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439761-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140439128-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140268867-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140449136-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780143039990-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140397392-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439556-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141439587-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140623482-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780141442426-L.jpg', 'https://covers.openlibrary.org/b/isbn/9780140449266-L.jpg'];</script><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></head>
 <body>
@@ -924,11 +947,11 @@ VIEWS.home = function(){
   return '<div class="hero"><div class="hero-bg" aria-hidden="true">'+BG_BOOKS.concat(BG_BOOKS).map(function(c){return '<img src="'+c+'" alt="">'}).join('')+'</div><canvas id="heroCanvas" aria-hidden="true"></canvas><div class="hero-shade"></div>'
   +'<div class="wrap hero-inner"><div>'
   +'<span class="hero-badge"><i aria-hidden="true"></i> Live Literary Radio</span>'
-  +'<p class="presents">Welcome to SYNERGY Global — Book Radio</p>'
-  +'<h1>Where books, authors &amp; readers <span class="gold">connect — live.</span></h1>'
-  +'<p class="support">Listen live. Discover new books. Meet remarkable authors. Experience literature in a whole new way, from wherever you are in the world.</p>'
+  +'<p class="presents">YOUR GLOBAL LITERARY RADIO NETWORK</p>'
+  +'<h1>BOOK RADIO<br><span class="gold">Where Authors, Stories &amp; Readers Connect.</span></h1>'
+  +'<p class="support">Listen live. Discover remarkable books. Meet inspiring authors. Experience literature through conversations and stories that connect the world.</p>'
   +'<div class="hero-actions"><a class="btn" href="#/live">▶&nbsp; Listen Live</a>'
-  +'<a class="btn ghost" href="#/books">Discover Books&nbsp; →</a>'
+  +'<a class="btn ghost" href="#/books">EXPLORE SHOWS</a>'
   +'<a class="hero-textlink" href="#/for-authors">Submit your book</a></div>'
   +'<div class="onair"><span class="live-dot" aria-hidden="true"></span><div style="flex:1;min-width:220px">'
   +'<p class="meta" style="color:var(--gold2);font-family:Arial,sans-serif;font-weight:800;letter-spacing:2px;font-size:12px">ON AIR NOW</p>'
@@ -1799,6 +1822,11 @@ function bindToggles(root){
     toast(b.dataset.interest+" interest registered — saved on this device")}});
 }
 
+
+VIEWS.interviews=function(){return '<div class="wrap page-hero"><p class="kicker">Interviews</p><h1>Author Conversations</h1><p class="lead">Featured interviews from SYNERGY programmes and real external podcast conversations. External content is labelled with its provider.</p></div><section><div class="wrap"><div class="grid c3">'+RECENT_EPISODES.slice(0,6).map(function(e){return '<article class="card"><p class="kicker">External · Spotify</p><h3>'+esc(e.title)+'</h3><p>'+esc(e.show)+'</p><p>'+esc(e.date)+' · '+esc(e.dur)+'</p><a class="btn small" href="#/episodes">Listen</a></article>'}).join('')+'</div></div></section>'};
+VIEWS.editorial=function(){return '<div class="wrap page-hero"><p class="kicker">Editorial</p><h1>From the Editorial Desk</h1><p class="lead">Stories, perspectives and conversations shaping the world of books and literature.</p></div><section><div class="wrap"><div class="grid c3">'+['Literary News','Book Reviews','Author Spotlights','Publishing Insights','Reading Culture','Writing & Creativity'].map(function(c){return '<article class="card"><p class="kicker">'+c+'</p><h3>'+c+'</h3><p>Editorial publishing opens with launch contributors. No fabricated articles are shown.</p><a class="btn small" href="#/news">Explore</a></article>'}).join('')+'</div></div></section>'};
+VIEWS.magazine=function(){return '<div class="wrap page-hero"><p class="kicker">Magazine</p><h1>Book Radio Magazine</h1><p class="lead">Discover stories, ideas, authors and perspectives from across the literary world.</p></div><section><div class="wrap"><article class="card" style="text-align:center;padding:48px"><p class="kicker">Current Issue</p><h2>First issue in preparation</h2><p>No magazine issue or PDF has been published yet. When the first issue is uploaded, its cover, contents and reading link will appear here.</p><a class="btn" href="#/newsletter">Get Notified</a></article></div></section>'};
+VIEWS.newsletter=function(){return '<div class="wrap page-hero"><p class="kicker">Newsletter</p><h1>The Book Radio Letter</h1><p class="lead">A world of stories, delivered to your inbox.</p></div>'+mediaSection()};
 /* Router */
 function render(){
   var hash=location.hash||"#/";
@@ -1818,6 +1846,10 @@ function render(){
   else if(page==="events"){html=VIEWS.events()}
   else if(page==="clubs"){html=VIEWS.clubs()}
   else if(page==="club"){html=VIEWS.club(+arg);init=function(){initClub(+arg)}}
+  else if(page==="interviews"){html=VIEWS.interviews()}
+  else if(page==="editorial"){html=VIEWS.editorial()}
+  else if(page==="magazine"){html=VIEWS.magazine()}
+  else if(page==="newsletter"){html=VIEWS.newsletter();init=initNewsletter}
   else if(page==="news"){html=VIEWS.news()}
   else if(page==="media"){html='<div class="wrap page-hero"><p class="kicker">Media</p><h1>Newsletter, Podcast, Editorial &amp; Interview</h1><p class="lead">Everything SYNERGY Global publishes and broadcasts, in one place.</p></div>'+mediaSection();init=initNewsletter}
   else if(page==="for-authors"){html=VIEWS["for-authors"]();init=initForAuthors}
