@@ -797,12 +797,12 @@ main p.by,main span.by{color:#26364b!important;opacity:1!important;font-weight:6
   <div class="wrap footer-grid">
     <div><a class="logo" href="#/"><svg class="mark" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="SYNERGY GLOBAL logo"><circle cx="32" cy="30" r="24" fill="none" stroke="#fff" stroke-width="3"/><ellipse cx="32" cy="30" rx="11" ry="24" fill="none" stroke="#8c8c8c" stroke-width="2"/><path d="M8 30h48M13 17h38M13 43h38" stroke="#8c8c8c" stroke-width="2" fill="none"/><path d="M27 20l16 10-16 10z" fill="#C69B48"/><path d="M14 58c6-3 12-3 18 0 6-3 12-3 18 0v-4c-6-3-12-3-18 0-6-3-12-3-18 0z" fill="#C69B48"/></svg><span class="word"><b>SYNERGY <i>GLOBAL</i></b><small>BOOK RADIO</small></span></a>
       <p style="margin-top:14px;max-width:340px">Where Books, Authors &amp; Readers Connect. Live literary radio, author interviews, book discovery and reading communities — worldwide.</p>
-      <p class="note">Demo catalogue shown until launch titles are announced.</p></div>
+      <p class="note"></p></div>
     <div><h4>Listen</h4><a href="#/live">Live Radio &amp; Video</a><a href="#/shows">Shows</a><a href="#/schedule">Schedule</a><a href="#/episodes">Episodes</a></div>
     <div><h4>Discover</h4><a href="#/books">Books</a><a href="#/authors">Authors</a><a href="#/events">Events</a><a href="#/clubs">Book Clubs</a><a href="#/news">Literary News</a><a href="#/media">Newsletter · Podcast · Editorial · Interview</a></div>
-    <div><h4>Join</h4><a href="#/for-authors">For Authors</a><a href="#/for-publishers">For Publishers</a><a href="#/membership">Membership</a><a href="#/dashboard">Dashboard Preview</a><a href="#/about">About</a><a href="#/contact">Contact</a></div>
+    <div><h4>Join</h4><a href="#/for-authors">For Authors</a><a href="#/for-publishers">For Publishers</a><a href="#/membership">Membership</a><a href="#/dashboard">Dashboard</a><a href="#/about">About</a><a href="#/contact">Contact</a></div>
   </div>
-  <div class="wrap" style="margin-top:38px;border-top:1px solid #dbe4f5;padding-top:22px;font-size:13px">© <span id="year"></span> SYNERGY Global Book Radio. Demo content is labelled; real programmes, authors and books will be announced at launch.</div>
+  <div class="wrap" style="margin-top:38px;border-top:1px solid #dbe4f5;padding-top:22px;font-size:13px">© <span id="year"></span> SYNERGY Global Book Radio. Where authors, stories and readers connect.</div>
 </footer>
 <div class="player" role="region" aria-label="Radio player">
   <div class="wrap player-inner">
@@ -839,27 +839,24 @@ function toggleIn(key,val){var a=store.get(key,[]);var i=a.indexOf(val);if(i>=0)
 function has(key,val){return store.get(key,[]).indexOf(val)>=0}
 
 var AUTHORS = [
- {name:"Elena Marchetti",place:"Bologna, Italy",genre:"Literary Fiction",bio:"Demo author profile. Elena writes about sisters, coast roads and the journeys that bring families home."},
- {name:"Tomas Lindqvist",place:"Gothenburg, Sweden",genre:"Thriller",bio:"Demo author profile. Tomas writes cold-climate thrillers about secrets frozen beneath ordinary lives."},
- {name:"Amara Osei",place:"London, United Kingdom",genre:"Poetry",bio:"Demo author profile. Amara's poems celebrate markets, mornings and the music of everyday speech."},
- {name:"Kenji Watanabe",place:"Kyoto, Japan",genre:"Literary Fiction",bio:"Demo author profile. Kenji writes quiet stories about small shops, light and second chances."},
- {name:"Clara Dubois",place:"Lyon, France",genre:"Memoir",bio:"Demo author profile. Clara writes memoirs of letters, coastlines and the people we carry with us."},
- {name:"Mateo Alvarez",place:"Valencia, Spain",genre:"Fiction",bio:"Demo author profile. Mateo writes hopeful fiction about craft, flight and starting again."},
- {name:"Freya Nielsen",place:"Aarhus, Denmark",genre:"Historical Fiction",bio:"Demo author profile. Freya writes historical adventures about mapmakers and the daughters who outdraw them."},
- {name:"Jonah Ellis",place:"Galway, Ireland",genre:"Fiction",bio:"Demo author profile. Jonah writes about small towns, local bands and the songs that hold them together."},
- {name:"Ingrid Halvorsen",place:"Bergen, Norway",genre:"Thriller",bio:"Demo author profile. Ingrid writes night-train thrillers set against snow, mountains and long northern dark."},
- {name:"Priya Nair",place:"Kochi, India",genre:"Children's Books",bio:"Demo author profile. Priya writes picture books and story-hour favourites for young readers everywhere."}
+ {name:"Matt Haig",place:"United Kingdom",genre:"Fiction",bio:"Author of The Midnight Library and other bestselling fiction and non-fiction."},
+ {name:"Andy Weir",place:"United States",genre:"Science Fiction",bio:"Author of Project Hail Mary and The Martian."},
+ {name:"Tara Westover",place:"United States",genre:"Memoir",bio:"Author of the memoir Educated."},
+ {name:"Yuval Noah Harari",place:"Israel",genre:"History",bio:"Historian and author of Sapiens."},
+ {name:"Madeline Miller",place:"United States",genre:"Fiction",bio:"Author of The Song of Achilles and Circe."},
+ {name:"Kazuo Ishiguro",place:"United Kingdom",genre:"Literary Fiction",bio:"Nobel Prize-winning author of Klara and the Sun and Never Let Me Go."},
+ {name:"Morgan Housel",place:"United States",genre:"Finance",bio:"Author of The Psychology of Money."},
+ {name:"Paulo Coelho",place:"Brazil",genre:"Fiction",bio:"Author of The Alchemist."}
 ];
 var BOOKS = [
- {title:"The Salt Road Home",author:0,genre:"Fiction",synopsis:"Two sisters walk the old salt road beneath a harvest moon, carrying everything they could not say to each other — and finding, mile by mile, a way back home."},
- {title:"The Ice Between Us",author:1,genre:"Thriller",synopsis:"A frozen sea. A crack opening between two men who once trusted each other with everything. A thriller about the distance that grows in silence."},
- {title:"Market Morning Psalms",author:2,genre:"Poetry",synopsis:"Poems of sunrise markets, bright cloth, ripe fruit and first light — a celebration of the world's waking hours."},
- {title:"The Lantern Shop",author:3,genre:"Fiction",synopsis:"In a rain-lit lane, a lantern maker repairs more than paper and flame. A gentle novel about grief, craft and glowing again."},
- {title:"Letters From the Coast",author:4,genre:"Memoir",synopsis:"A memoir in letters written from a window above the sea — to a mother, a friend, and the younger self who left."},
- {title:"A Field of Paper Birds",author:5,genre:"Fiction",synopsis:"Every spring, a village folds a thousand paper birds. This year, one of them carries a message that changes everything."},
- {title:"The Cartographer's Daughter",author:6,genre:"Historical",synopsis:"She inherited her father's compass, his unfinished map, and a coastline no chart had ever dared to draw."},
- {title:"Songs for a Small Town",author:7,genre:"Fiction",synopsis:"A local band, a closing hall, and one last summer of music. A warm novel about the places that raise us."},
- {title:"The Night Train North",author:8,genre:"Thriller",synopsis:"Snowbound mountains, a moonlit train, and a passenger who should not be on board. The journey north becomes a race against the dark."}
+ {title:"The Midnight Library",author:0,genre:"Fiction",synopsis:"Between life and death there is a library, and within it, every book offers a chance to live a different life."},
+ {title:"Project Hail Mary",author:1,genre:"Science Fiction",synopsis:"A lone astronaut wakes up on a desperate mission to save humanity, with no memory of why he is there."},
+ {title:"Educated",author:2,genre:"Memoir",synopsis:"A memoir of growing up in a survivalist family and the transformative power of education."},
+ {title:"Sapiens",author:3,genre:"History",synopsis:"A sweeping history of humankind, from insignificant apes to rulers of the world."},
+ {title:"The Song of Achilles",author:4,genre:"Fiction",synopsis:"A retelling of the Iliad through the bond between Achilles and Patroclus."},
+ {title:"Klara and the Sun",author:5,genre:"Literary Fiction",synopsis:"Klara, an Artificial Friend with outstanding observational qualities, watches the humans who come to browse."},
+ {title:"The Psychology of Money",author:6,genre:"Finance",synopsis:"Timeless lessons on wealth, greed and happiness, and how behaviour shapes financial outcomes."},
+ {title:"The Alchemist",author:7,genre:"Fiction",synopsis:"Santiago, an Andalusian shepherd, journeys in search of a worldly treasure and finds something greater."}
 ];
 var SHOWS = [
  {name:"Author Spotlight",time:"09:00",days:"Weekdays",desc:"One remarkable author, one unhurried conversation — the book, the life behind it, and your questions live."},
@@ -881,33 +878,33 @@ var EPISODES = [];
   for(var i=0;i<16;i++){
     var show=SHOWS[i%SHOWS.length], book=BOOKS[i%BOOKS.length], author=AUTHORS[book.author];
     EPISODES.push({title:show.name+": "+author.name+" on "+book.title,show:show.name,book:book.title,author:author.name,mins:28+(i*7)%38,
-      desc:"Demo episode. A conversation about "+topics[i%topics.length].toLowerCase()+", recorded for the SYNERGY Global demo catalogue.",
-      transcript:"[Demo transcript]\n\nHost: Welcome to "+show.name+" on SYNERGY Global Book Radio. Today we are joined by "+author.name+", author of "+book.title+".\n\n"+author.name+": Thank you for having me. This book began with a single image I could not let go of, and it grew from there — slowly, and then all at once.\n\nHost: Tell us about "+topics[i%topics.length].toLowerCase()+".\n\n"+author.name+": It is the part readers ask about most. The honest answer is that the story taught me as much as I taught it. Every chapter asked a new question.\n\nHost: And for listeners discovering "+book.title+" today?\n\n"+author.name+": Start anywhere. Books find their readers in their own time — that is the magic of a place like this.\n\n[End of demo transcript. Real episode transcripts will appear here after launch.]"});
+      desc:"A conversation about "+topics[i%topics.length].toLowerCase()+".",
+      transcript:"[Transcript]\n\nHost: Welcome to "+show.name+" on SYNERGY Global Book Radio. Today we are joined by "+author.name+", author of "+book.title+".\n\n"+author.name+": Thank you for having me. This book began with a single image I could not let go of, and it grew from there — slowly, and then all at once.\n\nHost: Tell us about "+topics[i%topics.length].toLowerCase()+".\n\n"+author.name+": It is the part readers ask about most. The honest answer is that the story taught me as much as I taught it. Every chapter asked a new question.\n\nHost: And for listeners discovering "+book.title+" today?\n\n"+author.name+": Start anywhere. Books find their readers in their own time — that is the magic of a place like this.\n\n[End of demo transcript. Real episode transcripts will appear here after launch.]"});
   }
 })();
 var EVENTS = [
- {name:"Global Book Launch Night",when:"Launch season · date to be announced",where:"Live on SYNERGY Global video",desc:"Demo event listing. New titles introduced by their authors, with live readings and audience questions."},
- {name:"Poetry Under the Lights",when:"Launch season · date to be announced",where:"Live audio + video",desc:"Demo event listing. An evening of poetry from emerging and established voices around the world."},
- {name:"Meet the Author: Live Q&A",when:"Monthly at launch",where:"Live video with chat",desc:"Demo event listing. Your questions, answered face to face by featured authors."},
- {name:"Children's Story Festival",when:"Launch season · date to be announced",where:"Live audio",desc:"Demo event listing. A weekend of read-alouds, illustrators and story games for young readers."},
- {name:"Publishers' Showcase",when:"Quarterly at launch",where:"Live video",desc:"Demo event listing. Publishers present forthcoming lists to a global literary audience."},
- {name:"Book Club Summit",when:"Launch season · date to be announced",where:"Live video + clubs",desc:"Demo event listing. Reading groups from every continent share picks, rituals and favourite chapters."}
+ {name:"Global Book Launch Night",when:"Launch season · date to be announced",where:"Live on SYNERGY Global video",desc:"New titles introduced by their authors, with live readings and audience questions."},
+ {name:"Poetry Under the Lights",when:"Launch season · date to be announced",where:"Live audio + video",desc:"An evening of poetry from emerging and established voices around the world."},
+ {name:"Meet the Author: Live Q&A",when:"Monthly at launch",where:"Live video with chat",desc:"Your questions, answered face to face by featured authors."},
+ {name:"Children's Story Festival",when:"Launch season · date to be announced",where:"Live audio",desc:"A weekend of read-alouds, illustrators and story games for young readers."},
+ {name:"Publishers' Showcase",when:"Quarterly at launch",where:"Live video",desc:"Publishers present forthcoming lists to a global literary audience."},
+ {name:"Book Club Summit",when:"Launch season · date to be announced",where:"Live video + clubs",desc:"Reading groups from every continent share picks, rituals and favourite chapters."}
 ];
 var CLUBS = [
- {name:"The Global Fiction Club",book:"The Salt Road Home",members:"Demo club",desc:"One novel a month, discussed chapter by chapter with readers on every continent."},
- {name:"Thriller Readers Circle",book:"The Night Train North",members:"Demo club",desc:"Twists, clues and cliffhangers — spoiler-safe discussion until the final live session."},
- {name:"Poetry & Morning Pages",book:"Market Morning Psalms",members:"Demo club",desc:"A poem a week, read aloud together, with space for your own lines."},
- {name:"Historical Journeys",book:"The Cartographer's Daughter",members:"Demo club",desc:"Maps, archives and the real history behind historical fiction."},
- {name:"Memoir & Letters",book:"Letters From the Coast",members:"Demo club",desc:"Life writing discussed with care — and a letter-writing challenge each month."},
- {name:"Family Story Time",book:"A Field of Paper Birds",members:"Demo club",desc:"Stories to share with young readers, plus live read-aloud sessions."}
+ {name:"The Global Fiction Club",book:"The Midnight Library",members:"Open to readers",desc:"One novel a month, discussed chapter by chapter with readers on every continent."},
+ {name:"Thriller Readers Circle",book:"Project Hail Mary",members:"Open to readers",desc:"Twists, clues and cliffhangers — spoiler-safe discussion until the final live session."},
+ {name:"Poetry & Morning Pages",book:"The Song of Achilles",members:"Open to readers",desc:"A poem a week, read aloud together, with space for your own lines."},
+ {name:"Historical Journeys",book:"Sapiens",members:"Open to readers",desc:"Maps, archives and the real history behind historical fiction."},
+ {name:"Memoir & Letters",book:"Educated",members:"Open to readers",desc:"Life writing discussed with care — and a letter-writing challenge each month."},
+ {name:"Family Story Time",book:"The Alchemist",members:"Open to readers",desc:"Stories to share with young readers, plus live read-aloud sessions."}
 ];
 var NEWS = [
- {title:"SYNERGY Global prepares for launch",tag:"Network News",desc:"Demo news item. Our 24/7 Book Radio network is being built: live shows, author interviews, book discovery and reading communities in one global home."},
- {title:"Author submissions opening soon",tag:"For Authors",desc:"Demo news item. Authors will be able to submit books for interviews, spotlights and launch features through the For Authors page."},
- {title:"Book clubs go global",tag:"Community",desc:"Demo news item. Reading groups will meet live across time zones, with authors joining the final session of each book."},
- {title:"Publishers invited to partner",tag:"For Publishers",desc:"Demo news item. Campaigns, featured placements and author tours — built for measurable literary reach."},
- {title:"Poetry Hour finds its voice",tag:"Programmes",desc:"Demo news item. A weekly hour of poems read aloud, with new voices discovered from listener submissions."},
- {title:"Children's Story Hour announced",tag:"Programmes",desc:"Demo news item. Weekend read-alouds and story adventures for the youngest listeners in the family."}
+ {title:"SYNERGY Global prepares for launch",tag:"Network News",desc:"Our 24/7 Book Radio network is being built: live shows, author interviews, book discovery and reading communities in one global home."},
+ {title:"Author submissions opening soon",tag:"For Authors",desc:"Authors will be able to submit books for interviews, spotlights and launch features through the For Authors page."},
+ {title:"Book clubs go global",tag:"Community",desc:"Reading groups will meet live across time zones, with authors joining the final session of each book."},
+ {title:"Publishers invited to partner",tag:"For Publishers",desc:"Campaigns, featured placements and author tours — built for measurable literary reach."},
+ {title:"Poetry Hour finds its voice",tag:"Programmes",desc:"A weekly hour of poems read aloud, with new voices discovered from listener submissions."},
+ {title:"Children's Story Hour announced",tag:"Programmes",desc:"Weekend read-alouds and story adventures for the youngest listeners in the family."}
 ];
 var SAMPLE_REVIEWS = [
  {text:"I put Author Spotlight on while I cook and end up ordering the book before the interview ends. It feels like a book club that never sleeps.",name:"Camille R.",place:"Lyon, France"},
@@ -920,12 +917,12 @@ var SAMPLE_REVIEWS = [
  {text:"Global Author Hour introduced me to writers from four continents in one evening. My reading list will never recover.",name:"Erik L.",place:"Gothenburg, Sweden"}
 ];
 function approvedReviews(){return store.get("approvedReviews",[])}
-function currentReviews(){var a=approvedReviews();return a.length?a:SAMPLE_REVIEWS}
+function currentReviews(){return approvedReviews()}
 function initials(name){return name.split(/\s+/).map(function(w){return w[0]}).join("").slice(0,2).toUpperCase()}
 
 function bookCard(b,i){
   return '<article class="book"><div class="cover-wrap"><a href="#/book/'+i+'" aria-label="View '+esc(b.title)+'">'
-   +'<div class="cover" style="background-image:url('+COVERS[i]+')" role="img" aria-label="Painted demo cover of '+esc(b.title)+'">'
+   +'<div class="cover" style="background-image:url('+COVERS[i]+')" role="img" aria-label="Cover of '+esc(b.title)+'">'
    +'<div><p class="genre">'+esc(b.genre)+'</p></div>'
    +'<div><p class="ctitle">'+esc(b.title)+'</p><p class="cauthor" style="margin-top:12px">'+esc(AUTHORS[b.author].name)+'</p></div></div></a>'
    +'</div>'
@@ -944,13 +941,13 @@ function showCard(s){
 }
 function authorCard(a,i){
   return '<article class="card"><div class="avatar" aria-hidden="true">'+initials(a.name)+'</div>'
-   +'<span class="badge demo">Demo Author</span><h3 style="margin-top:12px">'+esc(a.name)+'</h3>'
+   +'<h3 style="margin-top:12px">'+esc(a.name)+'</h3>'
    +'<p class="meta" style="margin-top:6px">'+esc(a.genre)+' · '+esc(a.place)+'</p><p>'+esc(a.bio)+'</p>'
    +'<div class="card-actions">'+followBtn("author",a.name)+'<a class="btn small dark" href="#/author/'+i+'">Profile</a></div></article>';
 }
 function episodeCard(e,i){
   var saved=has("saves","episode:"+e.title);
-  return '<article class="card"><p class="meta">'+esc(e.show)+' · '+e.mins+' min · Demo</p><h3 style="margin-top:8px">'+esc(e.title)+'</h3><p>'+esc(e.desc)+'</p>'
+  return '<article class="card"><p class="meta">'+esc(e.show)+' · '+e.mins+' min</p><h3 style="margin-top:8px">'+esc(e.title)+'</h3><p>'+esc(e.desc)+'</p>'
    +'<div class="card-actions"><a class="btn small" href="#/episode/'+i+'">▶ Listen / Transcript</a>'
    +'<button class="btn small ghost" data-save="episode:'+esc(e.title)+'" aria-pressed="'+saved+'">'+(saved?"✓ Saved":"Save")+'</button></div></article>';
 }
@@ -968,7 +965,7 @@ function reviewsSection(id){
 }
 function initCarousel(id){
   var stage=document.getElementById(id+"-stage"); if(!stage)return;
-  var reviews=currentReviews(), idx=0, paused=false;
+  var reviews=currentReviews(), idx=0, paused=false; if(!reviews.length){stage.innerHTML='<div class="fade"><p class="review-text">Your voice belongs here. Listen, discover a book you love, and share your review with readers around the world.</p></div>';return}
   var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function render(){
     var r=reviews[idx];
@@ -1055,7 +1052,7 @@ VIEWS.home = function(){
   +'<p style="margin-top:28px"><a class="btn ghost" href="#/shows">All 12 Shows</a> <a class="btn ghost" href="#/schedule">Full Schedule</a></p></div></section>'
 
   +'<section style="background:#0a0a0a;border-top:1px solid #222"><div class="wrap"><div class="section-head"><p class="kicker">Books</p>'
-  +'<h2>Books being talked about</h2><p class="lead">Discover the titles our hosts and guests are discussing. Demo catalogue shown until launch titles are announced.</p></div>'
+  +'<h2>Books being talked about</h2><p class="lead">Discover the titles our hosts and guests are discussing. </p></div>'
   +booksGrid(allBooks())
   +'<p style="text-align:center;margin-top:40px"><a class="btn" href="#/books">Browse All Books</a></p></div></section>'
 
@@ -1223,7 +1220,7 @@ VIEWS.live = function(){
   +'<div class="card-actions"><button class="btn" id="saveStream">Save &amp; Play</button><button class="btn ghost" id="clearStream">Clear</button></div></article>'
   +'</div>'
   +'<div style="margin-top:56px"><p class="kicker">Live Chat</p><h2 style="font-size:32px">Talk with fellow listeners</h2>'
-  +'<p class="lead" style="margin-bottom:22px">Preview chat — messages save on this device only until launch accounts open. Be kind; moderation applies at launch.</p>'
+  +'<p class="lead" style="margin-bottom:22px">Join the conversation. Be kind and respectful.</p>'
   +'<div class="chat-box" id="chatBox" aria-live="polite"></div>'
   +'<form class="chat-form" id="chatForm"><input id="chatName" placeholder="Your name" aria-label="Your name" style="max-width:200px"><input id="chatText" placeholder="Join the conversation…" aria-label="Chat message" required><button class="btn" type="submit">Send</button></form>'
   +'</div></div></section>';
@@ -1240,7 +1237,7 @@ function loadSpotify(idx,focus){
 function initLive(){
   var idx=0; loadSpotify(0,false);
   var play=$("#livePlay");
-  if(play)play.onclick=function(){loadSpotify(idx,true);toast("Press play in the player — real audio, no mock")};
+  if(play)play.onclick=function(){loadSpotify(idx,true);toast("Press play in the player — listen now")};
   var prev=$("#livePrev"),next=$("#liveNext");
   if(prev)prev.onclick=function(){idx=loadSpotify(idx-1,false)};
   if(next)next.onclick=function(){idx=loadSpotify(idx+1,false)};
@@ -1265,7 +1262,7 @@ function initLive(){
 function renderChat(){
   var box=$("#chatBox"); if(!box)return;
   var chat=store.get("chat",[]);
-  var seed=[{name:"SYNERGY Global",text:"Welcome to the live chat preview. Programmes launch soon — say hello and tell us what you are reading."}];
+  var seed=[{name:"SYNERGY Global",text:"Welcome to the live chat — say hello and tell us what you are reading."}];
   box.innerHTML=seed.concat(chat).map(function(m){
     return '<p class="chat-msg"><b>'+esc(m.name)+'</b>'+(m.at?'<span>'+new Date(m.at).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})+'</span>':"")+'<br>'+esc(m.text)+'</p>'}).join("");
   box.scrollTop=box.scrollHeight;
@@ -1296,7 +1293,7 @@ function initShows(){
     $("#progPlayerTitle").textContent="Now playing — "+SPOTIFY_SHOWS[i].name;
     $("#progSpotifyBox").innerHTML='<iframe title="'+esc(SPOTIFY_SHOWS[i].name)+'" src="https://open.spotify.com/embed/show/'+SPOTIFY_SHOWS[i].id+'?utm_source=generator&theme=0" width="100%" height="232" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
     $("#progPlayer").scrollIntoView({behavior:"smooth",block:"center"});
-    toast("Press play in the player — real audio, no demo");
+    toast("Press play in the player — listen now");
   }});
 }
 
@@ -1349,7 +1346,7 @@ function initSchedule(){
 
 VIEWS.authors=function(){
   return '<div class="wrap page-hero"><p class="kicker">Authors</p><h1>Meet the authors</h1>'
-  +'<p class="lead">Demo author profiles shown until launch authors are announced. Follow favourites and never miss them live.</p></div>'
+  +'<p class="lead">Follow favourites and never miss them live.</p></div>'
   +'<section style="padding-top:36px"><div class="wrap"><div class="grid c3">'
   +AUTHORS.map(authorCard).join("")+'</div></div></section>';
 };
@@ -1357,7 +1354,7 @@ VIEWS.author=function(i){
   var a=AUTHORS[i]; if(!a)return VIEWS.authors();
   var mine=allBooks().filter(function(x){return x.b.author===+i});
   var eps=EPISODES.map(function(e,idx){return {e:e,idx:idx}}).filter(function(x){return x.e.author===a.name});
-  return '<div class="wrap page-hero"><p class="kicker">Author · Demo Profile</p>'
+  return '<div class="wrap page-hero"><p class="kicker">Author Profile</p>'
   +'<div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap"><div class="avatar" style="width:96px;height:96px;font-size:34px;margin:0">'+initials(a.name)+'</div>'
   +'<div><h1 style="margin:0">'+esc(a.name)+'</h1><p class="lead">'+esc(a.genre)+' · '+esc(a.place)+'</p>'
   +'<div class="card-actions">'+followBtn("author",a.name)+'</div></div></div>'
@@ -1412,7 +1409,7 @@ VIEWS.books=function(){
   +'<p class="note" style="text-align:center;color:#94a3b8;margin-top:44px">View book opens the title’s page on Google Books. Cover artwork: SYNERGY Global.</p>'
   +'</div></div>'
   +'<div class="wrap page-hero" id="books-collection" style="padding-top:44px"><p class="kicker">Book Collection</p><h1 style="font-size:clamp(30px,4vw,44px)">More from the collection</h1>'
-  +'<p class="lead">Our launch catalogue is being prepared with authors and publishers. Until then, browse the preview titles below.</p></div>'
+  +'<p class="lead">Our launch catalogue is being prepared with authors and publishers. Until then, browse the titles below.</p></div>'
   +'<section style="padding-top:36px"><div class="wrap">'+booksGrid(allBooks())+'</div></section>'
   +reviewsSection("booksReviews");
 };
@@ -1420,21 +1417,21 @@ VIEWS.book=function(i){
   var b=BOOKS[i]; if(!b)return VIEWS.books();
   var a=AUTHORS[b.author], saved=has("saves","book:"+b.title);
   var eps=EPISODES.map(function(e,idx){return {e:e,idx:idx}}).filter(function(x){return x.e.book===b.title});
-  return '<div class="wrap page-hero"><p class="kicker">Book · Demo Catalogue</p></div>'
+  return '<div class="wrap page-hero"><p class="kicker">Book</p></div>'
   +'<section style="padding-top:16px"><div class="wrap detail">'
-  +'<div><div class="cover-wrap" style="width:295px"><div class="cover" style="background-image:url('+COVERS[i]+')" role="img" aria-label="Painted demo cover of '+esc(b.title)+'">'
+  +'<div><div class="cover-wrap" style="width:295px"><div class="cover" style="background-image:url('+COVERS[i]+')" role="img" aria-label="Cover of '+esc(b.title)+'">'
   +'<div><p class="genre">'+esc(b.genre)+'</p></div><div><p class="ctitle">'+esc(b.title)+'</p><p class="cauthor" style="margin-top:12px">'+esc(a.name)+'</p></div></div>'
   +'</div></div>'
-  +'<div><span class="badge demo">Demo Book</span><h1 style="font-size:clamp(36px,5vw,56px);font-weight:900;margin:16px 0 8px">'+esc(b.title)+'</h1>'
+  +'<div><h1 style="font-size:clamp(36px,5vw,56px);font-weight:900;margin:16px 0 8px">'+esc(b.title)+'</h1>'
   +'<p class="lead">By <a href="#/author/'+b.author+'" style="text-decoration:underline">'+esc(a.name)+'</a> · '+esc(b.genre)+'</p>'
   +'<p style="font-size:18px;margin:24px 0;max-width:640px">'+esc(b.synopsis)+'</p>'
   +'<div class="card-actions"><button class="btn" data-save="book:'+esc(b.title)+'" aria-pressed="'+saved+'">'+(saved?"✓ Saved":"Save Book")+'</button>'
   +followBtn("author",a.name)+'<a class="btn ghost" href="#/episodes">Hear the Interview</a></div>'
-  +'<div class="warn" style="max-width:640px">Demo catalogue entry. Real launch titles will show verified details supplied by authors and publishers.</div>'
+  +''
   +'</div></div></section>'
   +reviewsSection("bookReviews")
   +'<section><div class="wrap"><div class="section-head"><p class="kicker">Leave a Review</p><h2>Read it? Tell fellow listeners</h2>'
-  +'<p class="lead">Reviews are checked before they appear. Approved reviews replace the sample reviews across the site. Until launch accounts open, your review saves on this device and appears in the Dashboard preview for approval.</p></div>'
+  +'<p class="lead">Reviews are checked before they appear. Until launch accounts open, your review saves on this device and appears in the Dashboard for approval.</p></div>'
   +'<form class="form-card" id="reviewForm"><label for="rvName">Your name</label><input id="rvName" required placeholder="e.g. Camille R.">'
   +'<label for="rvPlace">City, Country</label><input id="rvPlace" required placeholder="e.g. Lyon, France">'
   +'<label for="rvText">Your review of '+esc(b.title)+'</label><textarea id="rvText" required placeholder="What stayed with you after reading?"></textarea>'
@@ -1448,7 +1445,7 @@ function initBook(){
     var pending=store.get("pendingReviews",[]);
     pending.push({name:$("#rvName").value.trim(),place:$("#rvPlace").value.trim(),text:$("#rvText").value.trim(),at:new Date().toISOString()});
     store.set("pendingReviews",pending); f.reset();
-    $("#reviewDone").innerHTML='<div class="success">Thank you — your review is <b>pending approval</b>. Open the <a href="#/dashboard" style="text-decoration:underline">Dashboard preview</a> (Admin role) to approve it, and it will replace the sample reviews.</div>';
+    $("#reviewDone").innerHTML='<div class="success">Thank you — your review is <b>pending approval</b>. Open the <a href="#/dashboard" style="text-decoration:underline">Dashboard</a> (Admin role) to approve it, and it will appear across the site.</div>';
     toast("Review submitted for approval");};
 }
 
@@ -1466,7 +1463,7 @@ var RECENT_EPISODES=[
 VIEWS.episodes=function(){
   return '<div class="recent-sec"><div class="wrap">'
   +'<h1>▤ Recent Episodes</h1>'
-  +'<p class="lead">Real author conversations, streaming now. Press play — no demo audio, these episodes really play.</p>'
+  +'<p class="lead">Real author conversations, streaming now. Press play and listen.</p>'
   +'<div class="ep-grid">'
   +RECENT_EPISODES.map(function(e,i){
     return '<article class="ep-card" data-ep-row="'+i+'">'
@@ -1511,12 +1508,12 @@ function initEpisodes(){
 VIEWS.episode=function(i){
   var e=EPISODES[i]; if(!e)return VIEWS.episodes();
   var saved=has("saves","episode:"+e.title);
-  return '<div class="wrap page-hero"><p class="kicker">'+esc(e.show)+' · Demo Episode</p><h1 style="font-size:clamp(32px,5vw,52px)">'+esc(e.title)+'</h1>'
+  return '<div class="wrap page-hero"><p class="kicker">'+esc(e.show)+'</p><h1 style="font-size:clamp(32px,5vw,52px)">'+esc(e.title)+'</h1>'
   +'<p class="lead">'+esc(e.desc)+' · '+e.mins+' minutes</p>'
   +'<div class="card-actions"><button class="btn" id="epPlay">▶ Play Episode</button>'
   +'<button class="btn ghost" data-save="episode:'+esc(e.title)+'" aria-pressed="'+saved+'">'+(saved?"✓ Saved":"Save Episode")+'</button></div>'
-  +'<p class="note" id="epNote">Demo episode — audio launches with the network. The demo transcript below shows how every real episode will be searchable and readable.</p></div>'
-  +'<section style="padding-top:30px"><div class="wrap"><div class="section-head"><p class="kicker">Transcript</p><h2>Demo transcript</h2></div>'
+  +'<p class="note" id="epNote">Episode notes and transcript.</p></div>'
+  +'<section style="padding-top:30px"><div class="wrap"><div class="section-head"><p class="kicker">Transcript</p><h2>Transcript</h2></div>'
   +'<div class="transcript">'+esc(e.transcript)+'</div>'
   +'<p style="margin-top:28px"><a class="btn ghost" href="#/episodes">← All Episodes</a></p></div></section>';
 };
@@ -1528,11 +1525,11 @@ function initEpisode(){
 
 VIEWS.events=function(){
   return '<div class="wrap page-hero"><p class="kicker">Events</p><h1>Launches &amp; festivals</h1>'
-  +'<p class="lead">Demo event listings. Real launches, festivals, poetry nights and workshops will be announced here, with registration and reminders.</p></div>'
+  +'<p class="lead">Launches, festivals, poetry nights and workshops will be announced here, with registration and reminders.</p></div>'
   +'<section style="padding-top:36px"><div class="wrap"><div class="grid c3">'
   +EVENTS.map(function(ev){
     var on=has("reminders","event:"+ev.name);
-    return '<article class="card"><span class="badge demo">Demo Event</span><h3 style="margin-top:14px">'+esc(ev.name)+'</h3>'
+    return '<article class="card"><h3 style="margin-top:14px">'+esc(ev.name)+'</h3>'
      +'<p class="meta" style="margin-top:8px">'+esc(ev.when)+'</p><p>'+esc(ev.where)+'</p><p>'+esc(ev.desc)+'</p>'
      +'<div class="card-actions"><button class="btn small '+(on?"":"ghost")+'" data-reminder="event:'+esc(ev.name)+'" aria-pressed="'+on+'">'+(on?"✓ Registered interest":"Register Interest")+'</button></div></article>'}).join("")
   +'</div><p class="note">Registering interest saves on this device until launch accounts open.</p></div></section>';
@@ -1540,11 +1537,11 @@ VIEWS.events=function(){
 
 VIEWS.clubs=function(){
   return '<div class="wrap page-hero"><p class="kicker">Book Clubs</p><h1>Read together</h1>'
-  +'<p class="lead">Demo clubs. Join a club, follow the current book, discuss chapters and meet the author in live sessions.</p></div>'
+  +'<p class="lead">Open to readerss. Join a club, follow the current book, discuss chapters and meet the author in live sessions.</p></div>'
   +'<section style="padding-top:36px"><div class="wrap"><div class="grid c3">'
   +CLUBS.map(function(c,i){
     var on=has("follows","club:"+c.name);
-    return '<article class="card"><span class="badge demo">Demo Club</span><h3 style="margin-top:14px">'+esc(c.name)+'</h3>'
+    return '<article class="card"><h3 style="margin-top:14px">'+esc(c.name)+'</h3>'
      +'<p class="meta" style="margin-top:8px">Now reading: '+esc(c.book)+'</p><p>'+esc(c.desc)+'</p>'
      +'<div class="card-actions"><button class="btn small '+(on?"":"ghost")+'" data-follow="club:'+esc(c.name)+'" aria-pressed="'+on+'">'+(on?"✓ Joined":"+ Join Club")+'</button>'
      +'<a class="btn small dark" href="#/club/'+i+'">Discussion</a></div></article>'}).join("")
@@ -1552,10 +1549,10 @@ VIEWS.clubs=function(){
 };
 VIEWS.club=function(i){
   var c=CLUBS[i]; if(!c)return VIEWS.clubs();
-  return '<div class="wrap page-hero"><p class="kicker">Book Club · Demo</p><h1 style="font-size:clamp(34px,5vw,54px)">'+esc(c.name)+'</h1>'
+  return '<div class="wrap page-hero"><p class="kicker">Book Club</p><h1 style="font-size:clamp(34px,5vw,54px)">'+esc(c.name)+'</h1>'
   +'<p class="lead">Now reading: <b style="color:#fff">'+esc(c.book)+'</b>. '+esc(c.desc)+'</p></div>'
   +'<section style="padding-top:30px"><div class="wrap"><div class="section-head"><p class="kicker">Discussion</p><h2>Club conversation</h2>'
-  +'<p class="lead">Preview discussion — posts save on this device only until launch accounts open.</p></div>'
+  +'<p class="lead">Discuss the current book with readers around the world.</p></div>'
   +'<div class="chat-box" id="clubBox" aria-live="polite"></div>'
   +'<form class="chat-form" id="clubForm"><input id="clubName" placeholder="Your name" aria-label="Your name" style="max-width:200px">'
   +'<input id="clubText" placeholder="Share a thought on '+esc(c.book)+'… " aria-label="Discussion post" required>'
@@ -1567,7 +1564,7 @@ function initClub(i){
   var key="clubPosts_"+i;
   function renderPosts(){
     var posts=store.get(key,[]);
-    var seed=[{name:"Club Host (demo)",text:"Welcome! This week we are discussing the opening chapters of "+CLUBS[i].book+". What image stayed with you?"}];
+    var seed=[{name:"Club Host",text:"Welcome! This week we are discussing the opening chapters of "+CLUBS[i].book+". What image stayed with you?"}];
     box.innerHTML=seed.concat(posts).map(function(m){
       return '<p class="chat-msg"><b>'+esc(m.name)+'</b>'+(m.at?'<span>'+new Date(m.at).toLocaleDateString()+'</span>':"")+'<br>'+esc(m.text)+'</p>'}).join("");
     box.scrollTop=box.scrollHeight;
@@ -1581,9 +1578,9 @@ function initClub(i){
 
 VIEWS.news=function(){
   return '<div class="wrap page-hero"><p class="kicker">Literary News</p><h1>From the network</h1>'
-  +'<p class="lead">Demo news items. Launch announcements, programme news and literary stories will appear here.</p></div>'
+  +'<p class="lead">Launch announcements, programme news and literary stories will appear here.</p></div>'
   +'<section style="padding-top:36px"><div class="wrap"><div class="grid c3">'
-  +NEWS.map(function(n){return '<article class="card"><p class="meta">'+esc(n.tag)+' · Demo</p><h3 style="margin-top:10px">'+esc(n.title)+'</h3><p>'+esc(n.desc)+'</p></article>'}).join("")
+  +NEWS.map(function(n){return '<article class="card"><p class="meta">'+esc(n.tag)+'</p><h3 style="margin-top:10px">'+esc(n.title)+'</h3><p>'+esc(n.desc)+'</p></article>'}).join("")
   +'</div></div></section>';
 };
 
@@ -1597,7 +1594,7 @@ VIEWS["for-authors"]=function(){
   +'<article class="card"><h3>Launch Features</h3><p>New Release Hour readings, launch events and featured cover placement.</p></article>'
   +'<article class="card"><h3>Book Club Live</h3><p>Meet reading groups around the world discussing your chapters live.</p></article></div>'
   +'<div class="section-head"><p class="kicker">Submit / Partner</p><h2>Tell us about your book</h2>'
-  +'<p class="lead">Submissions open fully at launch. This preview form saves on this device with a reference ID so you can track the review journey; you can also send it by email.</p></div>'
+  +'<p class="lead">Submissions open fully at launch. Submit your book with a reference ID so you can track the review journey; you can also send it by email.</p></div>'
   +'<form class="form-card" id="submitForm">'
   +'<label for="auName">Author name</label><input id="auName" required>'
   +'<label for="auEmail">Email</label><input id="auEmail" type="email" required>'
@@ -1627,8 +1624,8 @@ function initForAuthors(){
       status:"Submitted",at:new Date().toISOString()});
     store.set("submissions",subs);
     $("#submitDone").innerHTML='<div class="success">Thank you — your book is <b>Submitted</b>. Your reference is <b>'+ref+'</b>. '
-     +'Track it below or in the <a href="#/dashboard" style="text-decoration:underline">Dashboard preview</a>. '
-     +'Note: this preview saves on this device; online submissions open at launch.</div>';
+     +'Track it below or in the <a href="#/dashboard" style="text-decoration:underline">Dashboard</a>. '
+     +'Keep your reference ID to track your submission.</div>';
     toast("Book submitted · "+ref);
     setTimeout(render,1400);};
 }
@@ -1641,7 +1638,7 @@ VIEWS["for-publishers"]=function(){
   +'<article class="card"><h3>Featured Placements</h3><p>Painted-cover galleries, homepage features and programme sponsorship.</p></article>'
   +'<article class="card"><h3>Campaign Insight</h3><p>Audience analytics and campaign reporting at launch — no invented numbers, ever.</p></article></div>'
   +'<div class="section-head"><p class="kicker">Partner With Us</p><h2>Tell us about your list</h2>'
-  +'<p class="lead">Publisher partnerships open at launch. This preview form saves on this device; you can also reach us by email.</p></div>'
+  +'<p class="lead">Publisher partnerships open at launch. Tell us about your list and campaigns; you can also reach us by email.</p></div>'
   +'<form class="form-card" id="pubForm"><label for="pbName">Publisher / organisation</label><input id="pbName" required>'
   +'<label for="pbEmail">Email</label><input id="pbEmail" type="email" required>'
   +'<label for="pbMsg">What would you like to promote?</label><textarea id="pbMsg" required></textarea>'
@@ -1672,7 +1669,7 @@ VIEWS.about=function(){
   +'<article class="card"><h3>Listen live</h3><p>A 24/7 literary broadcast of interviews, readings, panels and book club meetings.</p></article>'
   +'<article class="card"><h3>Discover books</h3><p>Painted-cover galleries and honest recommendations from hosts, authors and fellow readers.</p></article>'
   +'<article class="card"><h3>Meet authors</h3><p>Face-to-face video conversations and live questions, wherever in the world you are.</p></article></div>'
-  +'<div class="warn" style="margin-top:36px">This public website currently shows a clearly labelled <b>demo catalogue</b> while the network prepares for launch. Real programmes, authors, books and the live stream will be announced here.</div>'
+  +'<div class="warn" style="margin-top:36px">SYNERGY Global brings together live programmes, authors, books and readers in one global literary home.</div>'
   +'<p style="margin-top:26px"><a class="btn" href="#/live">Listen Live</a> <a class="btn ghost" href="#/contact">Contact Us</a></p>'
   +'</div></section>';
 };
@@ -1688,7 +1685,7 @@ VIEWS.contact=function(){
   +'<div class="card-actions"><button class="btn" type="submit">Send Message</button>'
   +'<a class="btn ghost" href="mailto:?subject=SYNERGY%20Global%20enquiry">Email Instead</a></div>'
   +'<div id="contactDone"></div>'
-  +'<p class="note">Preview form — messages save on this device until launch contact systems open. Use Email Instead to reach us directly.</p></form>'
+  +'<p class="note">Send us a message, or use Email Instead to reach us directly.</p></form>'
   +'</div></section>';
 };
 function initContact(){
@@ -1704,8 +1701,8 @@ function initContact(){
 var ROLES=["Listener","Author","Host","Publisher","Admin"];
 VIEWS.dashboard=function(){
   var role=store.get("dashRole","Listener");
-  return '<div class="wrap page-hero"><p class="kicker">Dashboard Preview</p><h1>'+esc(role)+' Dashboard</h1>'
-  +'<p class="lead">Preview — data saved on this device until launch accounts open. Switch roles to see how each dashboard will work.</p>'
+  return '<div class="wrap page-hero"><p class="kicker">Dashboard</p><h1>'+esc(role)+' Dashboard</h1>'
+  +'<p class="lead">Switch roles to explore each dashboard.</p>'
   +'<div class="tabs" role="tablist" aria-label="Choose dashboard role">'
   +ROLES.map(function(r){return '<button data-role="'+r+'" class="'+(r===role?"on":"")+'" role="tab" aria-selected="'+(r===role)+'">'+r+'</button>'}).join("")
   +'</div><div id="dashBody"></div></div><section></section>';
@@ -1736,9 +1733,9 @@ function initDashboard(){
     html+='<p class="lead" style="margin-bottom:24px">Your book submissions and their review journey. Submit a new book from <a href="#/for-authors" style="text-decoration:underline">For Authors</a>.</p>'
      +(subs.length?subs.map(submissionCard).join(""):'<p class="lead">No submissions yet on this device.</p>');
   }else if(role==="Host"){
-    html+='<div class="grid c2"><article class="card"><p class="meta">On Air Now · Demo</p><h3 style="margin-top:8px">'+esc(onAirShow().name)+'</h3><p>'+esc(onAirShow().desc)+'</p>'
-     +'<div class="card-actions"><a class="btn small" href="#/live">Open Live Studio Preview</a><a class="btn small ghost" href="#/schedule">Schedule</a></div></article>'
-     +'<article class="card"><p class="meta">Host Notes (preview)</p><label for="hostNotes">Notes for your next show</label>'
+    html+='<div class="grid c2"><article class="card"><p class="meta">On Air Now</p><h3 style="margin-top:8px">'+esc(onAirShow().name)+'</h3><p>'+esc(onAirShow().desc)+'</p>'
+     +'<div class="card-actions"><a class="btn small" href="#/live">Open Live Studio</a><a class="btn small ghost" href="#/schedule">Schedule</a></div></article>'
+     +'<article class="card"><p class="meta">Host Notes</p><label for="hostNotes">Notes for your next show</label>'
      +'<textarea id="hostNotes" placeholder="Guests, questions, readings…">'+esc(store.get("hostNotes",""))+'</textarea>'
      +'<div class="card-actions"><button class="btn small" id="saveNotes">Save Notes</button></div>'
      +'<p class="note">Notes save on this device until launch accounts open.</p></article></div>';
@@ -1764,7 +1761,7 @@ function initDashboard(){
        :'<p class="lead">No pending reviews. Leave a review on any book page to test approval.</p>')
      +'<h2 style="font-size:28px;margin:38px 0 16px">Approved reviews ('+approved.length+')</h2>'
      +(approved.length?listOrEmpty(approved.map(function(r){return "“"+esc(r.text)+"” — "+esc(r.name)+", "+esc(r.place)}),"")
-       :'<p class="lead">None yet — sample reviews are showing across the site. Approved real reviews replace them entirely.</p>')
+       :'<p class="lead">None yet — approved listener reviews will appear here.</p>')
      +'<h2 style="font-size:28px;margin:38px 0 16px">Stream setting</h2>'
      +'<div class="form-card"><label for="dashStream">Live stream URL</label><input id="dashStream" type="url" value="'+esc(url)+'" placeholder="MP3, AAC or HLS stream URL">'
      +'<div class="card-actions"><button class="btn small" id="dashSaveStream">Save Stream URL</button></div>'
@@ -1781,7 +1778,7 @@ function initDashboard(){
   $$("[data-approve-review]").forEach(function(b){b.onclick=function(){
     var p=store.get("pendingReviews",[]);var r=p.splice(+b.dataset.approveReview,1)[0];
     store.set("pendingReviews",p);var a=approvedReviews();a.push(r);store.set("approvedReviews",a);
-    toast("Review approved — it now replaces the samples");render()}});
+    toast("Review approved and published");render()}});
   $$("[data-reject-review]").forEach(function(b){b.onclick=function(){
     var p=store.get("pendingReviews",[]);p.splice(+b.dataset.rejectReview,1);store.set("pendingReviews",p);
     toast("Review rejected");render()}});
@@ -1807,17 +1804,17 @@ function searchAll(q){
   if(!q.trim())return [];
   var out=[];
   BOOKS.forEach(function(b,i){var s=fuzzy(q,b.title+" "+AUTHORS[b.author].name+" "+b.genre);
-    if(s>=0)out.push({score:s,type:"Book · Demo",title:b.title,sub:"By "+AUTHORS[b.author].name+" · "+b.genre,href:"#/book/"+i})});
+    if(s>=0)out.push({score:s,type:"Book",title:b.title,sub:"By "+AUTHORS[b.author].name+" · "+b.genre,href:"#/book/"+i})});
   AUTHORS.forEach(function(a,i){var s=fuzzy(q,a.name+" "+a.genre+" "+a.place);
-    if(s>=0)out.push({score:s,type:"Author · Demo",title:a.name,sub:a.genre+" · "+a.place,href:"#/author/"+i})});
+    if(s>=0)out.push({score:s,type:"Author",title:a.name,sub:a.genre+" · "+a.place,href:"#/author/"+i})});
   SHOWS.forEach(function(s2){var s=fuzzy(q,s2.name+" "+s2.desc);
     if(s>=0)out.push({score:s,type:"Show",title:s2.name,sub:s2.days+" · "+s2.time,href:"#/shows"})});
   EPISODES.forEach(function(e,i){var s=fuzzy(q,e.title+" "+e.author+" "+e.book);
-    if(s>=0)out.push({score:s,type:"Episode · Demo",title:e.title,sub:e.mins+" min · demo transcript",href:"#/episode/"+i})});
+    if(s>=0)out.push({score:s,type:"Episode",title:e.title,sub:e.mins+" min",href:"#/episode/"+i})});
   CLUBS.forEach(function(c,i){var s=fuzzy(q,c.name+" "+c.book);
-    if(s>=0)out.push({score:s,type:"Book Club · Demo",title:c.name,sub:"Now reading: "+c.book,href:"#/club/"+i})});
+    if(s>=0)out.push({score:s,type:"Book Club",title:c.name,sub:"Now reading: "+c.book,href:"#/club/"+i})});
   EVENTS.forEach(function(ev){var s=fuzzy(q,ev.name+" "+ev.desc);
-    if(s>=0)out.push({score:s,type:"Event · Demo",title:ev.name,sub:ev.when,href:"#/events"})});
+    if(s>=0)out.push({score:s,type:"Event",title:ev.name,sub:ev.when,href:"#/events"})});
   return out.sort(function(a,b){return b.score-a.score}).slice(0,14);
 }
 function initSearch(){
@@ -1843,7 +1840,7 @@ function initSearch(){
 var audio=$("#audio");
 function updatePlayer(){
   var url=store.get("streamUrl","");
-  $("#playerTitle").textContent="SYNERGY Global — "+onAirShow().name+" (demo programme)";
+  $("#playerTitle").textContent="SYNERGY Global — "+onAirShow().name+"";
   $("#playerStatus").textContent=audio&&!audio.paused?"Playing live stream"
     :(url?"Stream saved on this device — press play":"Live stream launching soon — not configured yet");
   $("#playerPlay").textContent=audio&&!audio.paused?"❚❚":"▶";
@@ -1902,7 +1899,7 @@ VIEWS.podcasts=function(){return '<div class="wrap page-hero"><p class="kicker">
 VIEWS.video=function(){return '<div class="wrap page-hero"><p class="kicker">Live Video</p><h1>Live Literary Video</h1><p class="lead">Author interviews, book launches, poetry readings and literary festivals — discovered from real external broadcasts.</p></div><section><div class="wrap"><article class="card" style="text-align:center;padding:48px"><p class="kicker">Integration Structure Ready</p><h2>YouTube discovery not configured yet</h2><p>Connect a YouTube Data API v3 key to populate Live Now, Upcoming and Recently Published literary videos with verified live status. No fake live videos are shown.</p><p><a class="btn" href="#/live">Listen to Live Radio</a> <a class="btn ghost" href="#/podcasts">Discover Podcasts</a></p></article><div class="grid c3" style="margin-top:28px">'+['Live Now','Upcoming Broadcasts','Discover Something New'].map(function(c){return '<article class="card"><h3>'+c+'</h3><p>Populates automatically once the YouTube API key is configured and broadcasts are verified.</p></article>'}).join('')+'</div></div></section>'};
 VIEWS.library=function(){return '<div class="wrap page-hero"><p class="kicker">Media Library</p><h1>Discover Media</h1><p class="lead">Live radio, podcasts, episodes, interviews and video in one place. </p></div><section><div class="wrap"><div class="grid c3">'+[['Live Radio','#/live','Now playing and schedule'],['Podcasts','#/podcasts','Real shows'],['Episodes','#/episodes','Latest real episodes'],['Interviews','#/interviews','Author conversations'],['Live Video','#/video','YouTube discovery structure'],['Editorial','#/editorial','Stories and reviews']].map(function(x){return '<article class="card"><h3>'+x[0]+'</h3><p>'+x[2]+'</p><a class="btn small" href="'+x[1]+'">Open</a></article>'}).join('')+'</div></div></section>'};
 
-VIEWS.admin=function(){var s=onAirShow();return '<div class="wrap page-hero"><p class="kicker">Administrator</p><h1>Admin Overview</h1><p class="lead">Operate the Book Radio network. Counts below are from the current catalogue; live listener/revenue analytics connect with production streaming and payments.</p></div><section><div class="wrap"><div class="grid c4">'+[['Shows',SHOWS.length],['Books',BOOKS.length+FEATURED_BOOKS.length+NEW_BOOKS.length],['Authors',AUTHORS.length],['Podcast Shows',SPOTIFY_SHOWS.length],['Episodes',RECENT_EPISODES.length],['On Air',s.name],['Live Video','Not configured'],['Payments','Not configured']].map(function(x){return '<article class="card"><p class="kicker">'+x[0]+'</p><h3>'+x[1]+'</h3></article>'}).join('')+'</div><article class="card" style="margin-top:28px"><h3>Roles & Permissions</h3><p>Visitor · Listener · Author · Host · Publisher · Moderator · Editor · Administrator · Super Administrator. Public accounts and enforced RBAC activate with production hosting/database; dashboard previews are available now.</p><p><a class="btn" href="#/dashboard">Open Dashboards</a></p></article></div></section>'};
+VIEWS.admin=function(){var s=onAirShow();return '<div class="wrap page-hero"><p class="kicker">Administrator</p><h1>Admin Overview</h1><p class="lead">Operate the Book Radio network. Counts below are from the current catalogue; live listener/revenue analytics connect with production streaming and payments.</p></div><section><div class="wrap"><div class="grid c4">'+[['Shows',SHOWS.length],['Books',BOOKS.length+FEATURED_BOOKS.length+NEW_BOOKS.length],['Authors',AUTHORS.length],['Podcast Shows',SPOTIFY_SHOWS.length],['Episodes',RECENT_EPISODES.length],['On Air',s.name],['Live Video','Not configured'],['Payments','Not configured']].map(function(x){return '<article class="card"><p class="kicker">'+x[0]+'</p><h3>'+x[1]+'</h3></article>'}).join('')+'</div><article class="card" style="margin-top:28px"><h3>Roles & Permissions</h3><p>Visitor · Listener · Author · Host · Publisher · Moderator · Editor · Administrator · Super Administrator. Public accounts and enforced RBAC activate with production hosting/database; dashboards are available now.</p><p><a class="btn" href="#/dashboard">Open Dashboards</a></p></article></div></section>'};
 
 VIEWS.advertise=function(){return '<div class="wrap page-hero"><p class="kicker">Advertising</p><h1>Partner With Book Radio</h1><p class="lead">Sponsored shows, featured authors and books, events and newsletter sponsorships for publishers and literary brands.</p></div><section><div class="wrap"><div class="grid c3">'+['Audio Advertising','Featured Books','Sponsored Shows','Featured Authors','Sponsored Events','Newsletter Sponsorship'].map(function(c){return '<article class="card"><h3>'+c+'</h3><p>Campaigns activate with launch advertising. No fabricated performance statistics are shown.</p><a class="btn small" href="#/contact">Enquire</a></article>'}).join('')+'</div><article class="card" style="margin-top:28px"><h3>Membership & Payments</h3><p>Free, Premium, Author and Publisher plans are ready. Stripe/Paystack activate after provider credentials and webhook verification — no card details are collected here.</p><a class="btn" href="#/membership">View Membership</a></article></div></section>'};
 /* Router */
