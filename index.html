@@ -1189,16 +1189,16 @@ VIEWS.live = function(){
   +'<div class="live-card"><div class="radio-orb" aria-hidden="true">((•))</div>'
   +'<h1 id="liveTitle">'+esc(s.name)+'</h1>'
   +'<p class="live-host">with the SYNERGY Global hosts · Book Radio</p>'
-  +'<p class="live-source">🎧 Real episodes streaming from Spotify — press play and listen</p>'
+  +'<p class="live-source">🎧 Real episodes — press play and listen</p>'
   +'<div class="live-controls"><button class="skip" id="livePrev" aria-label="Previous programme">⏮</button>'
-  +'<button class="live-play" id="livePlay" aria-label="Play on Spotify">▶</button>'
+  +'<button class="live-play" id="livePlay" aria-label="Play">▶</button>'
   +'<button class="skip" id="liveNext" aria-label="Next programme">⏭</button></div>'
   +'<div class="vol-row"><button class="icon-btn" id="liveMute" aria-label="Mute">🔊</button>'
   +'<input type="range" id="liveVol" min="0" max="100" value="75" aria-label="Volume">'
   +'<span class="pct" id="liveVolPct">75%</span></div>'
   +'<p class="note" id="liveNote">Now featuring: <b style="color:#fff">'+esc(SPOTIFY_SHOWS[0].name)+'</b> — '+esc(SPOTIFY_SHOWS[0].host)+'. Use ⏮ ⏭ to change programme.</p>'
   +'<div class="spotify-box" id="spotifyBox"></div>'
-  +'<p class="note">Audio is provided by Spotify. If the player asks, press its play button once — full episodes play free, and Spotify Premium removes ads.</p>'
+  +'<p class="note">Press play in the player to listen to the full episode.</p>'
   +'</div></div>'
 
   +'<div class="live-cols"><div class="live-panel"><h2>Coming Up Today</h2>'
@@ -1207,7 +1207,7 @@ VIEWS.live = function(){
   +'<div class="card-actions"><a class="btn small ghost" href="#/schedule">Full Schedule</a></div></div>'
 
   +'<div class="live-panel"><h2>Recently Played</h2><div id="recentList">'
-  +SPOTIFY_SHOWS.map(function(x,i){return '<button class="recent-btn'+(i===0?" on":"")+'" data-spotify="'+i+'"><span class="rp">▶</span><span><b>'+esc(x.name)+'</b><span>'+esc(x.host)+' · on Spotify</span></span></button>'}).join("")
+  +SPOTIFY_SHOWS.map(function(x,i){return '<button class="recent-btn'+(i===0?" on":"")+'" data-spotify="'+i+'"><span class="rp">▶</span><span><b>'+esc(x.name)+'</b><span>'+esc(x.host)+'</span></span></button>'}).join("")
   +'</div></div></div>'
 
   +'<section><div class="wrap"><div class="grid c2">'
@@ -1217,7 +1217,7 @@ VIEWS.live = function(){
   +'<div class="card-actions"><button class="btn ghost small" id="videoPlay">About Live Video</button><a class="btn small" href="#/events">See Upcoming Events</a></div></article>'
   +'<article class="card"><span class="badge">Station Stream</span><h2 style="font-size:30px;margin-top:16px">Our own 24/7 broadcast</h2>'
   +(url?'<p class="note">A stream URL is saved on this device. Press play in the player below to listen.</p>'
-       :'<p style="color:var(--grey);margin-top:10px">SYNERGY Global\u2019s own 24/7 stream launches with the network. Until then, real literary programmes play above from Spotify.</p>')
+       :'<p style="color:var(--grey);margin-top:10px">SYNERGY Global\u2019s own 24/7 stream launches with the network. Until then, real literary programmes play above.</p>')
   +'<label for="streamUrl">Stream URL (owner setting)</label>'
   +'<input id="streamUrl" type="url" placeholder="Paste an MP3, AAC or HLS stream URL" value="'+esc(url)+'">'
   +'<div class="card-actions"><button class="btn" id="saveStream">Save &amp; Play</button><button class="btn ghost" id="clearStream">Clear</button></div></article>'
@@ -1232,7 +1232,7 @@ function loadSpotify(idx,focus){
   var box=$("#spotifyBox"); if(!box)return;
   var show=SPOTIFY_SHOWS[(idx+SPOTIFY_SHOWS.length)%SPOTIFY_SHOWS.length];
   box.innerHTML='<iframe title="Spotify player — '+esc(show.name)+'" src="https://open.spotify.com/embed/show/'+show.id+'?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
-  var note=$("#liveNote"); if(note)note.innerHTML='Now featuring: <b style="color:#fff">'+esc(show.name)+'</b> — '+esc(show.host)+'. Press play in the Spotify player to listen.';
+  var note=$("#liveNote"); if(note)note.innerHTML='Now featuring: <b style="color:#fff">'+esc(show.name)+'</b> — '+esc(show.host)+'. Press play in the player to listen.';
   $$("#recentList .recent-btn").forEach(function(b){b.classList.toggle("on",+b.dataset.spotify===SPOTIFY_SHOWS.indexOf(show))});
   if(focus)box.scrollIntoView({behavior:"smooth",block:"center"});
   return SPOTIFY_SHOWS.indexOf(show);
@@ -1240,7 +1240,7 @@ function loadSpotify(idx,focus){
 function initLive(){
   var idx=0; loadSpotify(0,false);
   var play=$("#livePlay");
-  if(play)play.onclick=function(){loadSpotify(idx,true);toast("Press play in the Spotify player — real audio, no mock")};
+  if(play)play.onclick=function(){loadSpotify(idx,true);toast("Press play in the player — real audio, no mock")};
   var prev=$("#livePrev"),next=$("#liveNext");
   if(prev)prev.onclick=function(){idx=loadSpotify(idx-1,false)};
   if(next)next.onclick=function(){idx=loadSpotify(idx+1,false)};
@@ -1275,9 +1275,9 @@ VIEWS.shows=function(){
   var desc=["Book-club debates and the titles everyone is arguing about.","Author interviews on craft, publishing and the stories behind the books.","Weekly conversations with bestselling authors and cultural icons.","Monthly interviews with today's hottest authors and their latest books.","The backstory behind the book, told by the writer who lived it.","Warm conversations with authors about the books they have written.","Honest journeys of authors navigating writing and publishing.","Book lovers talking books, adaptations and debut authors.","Creativity, workflow and balance for serious writers.","Chaotic bookish conversations and fantasy-filled author interviews."];
   return '<div class="prog-wrap"><div class="wrap"><div class="prog-layout">'
   +'<aside class="prog-side"><span class="pill">PROGRAMMING GUIDE</span><h1>Real programmes, <em>real voices.</em></h1>'
-  +'<p>Ten book programmes streaming now from Spotify — different hosts, different authors, different conversations. Choose one and press listen; it plays right here.</p>'
+  +'<p>Ten book programmes streaming now — different hosts, different authors, different conversations. Choose one and press listen; it plays right here.</p>'
   +'<a class="btn" href="#/schedule">See the weekly schedule</a>'
-  +'<p style="margin-top:26px;font-size:14px">Audio is provided by Spotify. Full episodes are free; a Spotify Premium account removes ads.</p></aside>'
+  +'<p style="margin-top:26px;font-size:14px">Full episodes play right here.</p></aside>'
   +'<div><div class="prog-list">'
   +SPOTIFY_SHOWS.map(function(s,i){
     var n=(i+1<10?"0":"")+(i+1);
@@ -1286,7 +1286,7 @@ VIEWS.shows=function(){
     +'<div class="prog-main"><h3>'+esc(s.name)+'</h3><span class="host">'+esc(s.host)+'</span><p>'+desc[i]+'</p></div>'
     +'<button class="prog-listen" data-prog-play="'+i+'">▶ Listen</button></article>'}).join("")
   +'</div>'
-  +'<div class="prog-player" id="progPlayer"><h3 id="progPlayerTitle">Now playing</h3><p>Pick a programme above and its real Spotify player will load here.</p><div class="spotify-box" id="progSpotifyBox"></div></div>'
+  +'<div class="prog-player" id="progPlayer"><h3 id="progPlayerTitle">Now playing</h3><p>Pick a programme above and its player will load here.</p><div class="spotify-box" id="progSpotifyBox"></div></div>'
   +'</div></div></div></div>';
 };
 function initShows(){
@@ -1294,9 +1294,9 @@ function initShows(){
     var i=+b.dataset.progPlay;
     $$("[data-prog-row]").forEach(function(r){r.classList.toggle("on",+r.dataset.progRow===i)});
     $("#progPlayerTitle").textContent="Now playing — "+SPOTIFY_SHOWS[i].name;
-    $("#progSpotifyBox").innerHTML='<iframe title="'+esc(SPOTIFY_SHOWS[i].name)+' on Spotify" src="https://open.spotify.com/embed/show/'+SPOTIFY_SHOWS[i].id+'?utm_source=generator&theme=0" width="100%" height="232" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
+    $("#progSpotifyBox").innerHTML='<iframe title="'+esc(SPOTIFY_SHOWS[i].name)+'" src="https://open.spotify.com/embed/show/'+SPOTIFY_SHOWS[i].id+'?utm_source=generator&theme=0" width="100%" height="232" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
     $("#progPlayer").scrollIntoView({behavior:"smooth",block:"center"});
-    toast("Press play in the Spotify player — real audio, no demo");
+    toast("Press play in the player — real audio, no demo");
   }});
 }
 
@@ -1466,18 +1466,18 @@ var RECENT_EPISODES=[
 VIEWS.episodes=function(){
   return '<div class="recent-sec"><div class="wrap">'
   +'<h1>▤ Recent Episodes</h1>'
-  +'<p class="lead">Real author conversations, streaming now from Spotify. Press play — no demo audio, these episodes really play.</p>'
+  +'<p class="lead">Real author conversations, streaming now. Press play — no demo audio, these episodes really play.</p>'
   +'<div class="ep-grid">'
   +RECENT_EPISODES.map(function(e,i){
     return '<article class="ep-card" data-ep-row="'+i+'">'
-    +'<div class="ep-card-thumb" style="background-image:url('+COVERS[e.cover]+')"><button class="ep-play" data-ep-play="'+i+'" aria-label="Play '+esc(e.title)+' on Spotify">▶</button></div>'
+    +'<div class="ep-card-thumb" style="background-image:url('+COVERS[e.cover]+')"><button class="ep-play" data-ep-play="'+i+'" aria-label="Play '+esc(e.title)+'">▶</button></div>'
     +'<div class="ep-card-body"><b>'+esc(e.title)+'</b><span class="cat">'+esc(e.cat)+'</span>'
     +'<div class="ep-card-foot"><span>▤ '+esc(e.date)+'</span><span>◷ '+esc(e.dur)+'</span><span class="spacer"></span>'
-    +'<a class="ep-icon" href="https://open.spotify.com/show/'+SPOTIFY_SHOWS[e.show].id+'" target="_blank" rel="noopener" aria-label="Open in Spotify" title="Open in Spotify">⤓</a>'
+    +'<a class="ep-icon" href="https://open.spotify.com/show/'+SPOTIFY_SHOWS[e.show].id+'" target="_blank" rel="noopener" aria-label="Open episode" title="Open episode">⤓</a>'
     +'<button class="ep-icon" data-ep-share="'+i+'" aria-label="Share episode" title="Share">↗</button></div></div></article>'}).join("")
   +'</div>'
   +'<div class="spotify-box" id="epSpotifyBox" style="margin-top:26px"></div>'
-  +'<p class="note">Episodes are provided by Spotify. Press a gold play button and that show\'s Spotify player will appear here — full episodes play free.</p>'
+  +'<p class="note">Press a gold play button and the player will appear here — full episodes play free.</p>'
   +'</div></div>'
   +'';
 };
@@ -1487,14 +1487,14 @@ function initEpisodes(){
     if(box){box.innerHTML='<iframe title="Spotify player — '+esc(show.name)+'" src="https://open.spotify.com/embed/show/'+show.id+'?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
       box.scrollIntoView({behavior:"smooth",block:"center"});}
     $$("[data-ep-row]").forEach(function(r){r.classList.toggle("on",+r.dataset.epRow===i)});
-    toast("Press play in the Spotify player — real episode audio");
+    toast("Press play in the player — real episode audio");
   }
   $$("[data-ep-play]").forEach(function(b){b.onclick=function(){playEp(+b.dataset.epPlay)}});
   $$("[data-ep-share]").forEach(function(b){b.onclick=function(){
     var e=RECENT_EPISODES[+b.dataset.epShare];
     var url="https://open.spotify.com/show/"+SPOTIFY_SHOWS[e.show].id;
-    if(navigator.share){navigator.share({title:e.title,text:e.title+" — listen on Spotify",url:url}).catch(function(){})}
-    else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){toast("Spotify link copied")})}
+    if(navigator.share){navigator.share({title:e.title,text:e.title+" — listen",url:url}).catch(function(){})}
+    else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){toast("Link copied")})}
     else toast(url);
   }});
   var grid=$("#epGrid"), input=$("#epSearch"); if(!grid)return;
