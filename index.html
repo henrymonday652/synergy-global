@@ -807,7 +807,7 @@ main p.by,main span.by{color:#26364b!important;opacity:1!important;font-weight:6
 <div class="player" role="region" aria-label="Radio player">
   <div class="wrap player-inner">
     <button class="player-play" id="playerPlay" aria-label="Play or pause live radio">▶</button>
-    <div class="player-info"><b id="playerTitle">SYNERGY Global — Book Radio</b><span id="playerStatus">Poetry Hour — watch the performance</span></div>
+    <div class="player-info"><b id="playerTitle">SYNERGY Global — Book Radio</b><span id="playerStatus">Poetry Hour — press play</span></div>
     <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <label class="sr" for="volume" style="margin:0">Volume</label>
     <input type="range" id="volume" min="0" max="1" step="0.05" value="0.8" aria-label="Volume">
@@ -1899,7 +1899,7 @@ function updatePlayer(){
   var url=store.get("streamUrl","");
   $("#playerTitle").textContent="SYNERGY Global — "+onAirShow().name+"";
   $("#playerStatus").textContent=audio&&!audio.paused?"Playing live stream"
-    :(url?"Stream saved on this device — press play":"Poetry Hour — watch the performance");
+    :(url?"Stream saved on this device — press play":"Poetry Hour — press play");
   $("#playerPlay").textContent=audio&&!audio.paused?"❚❚":"▶";
   $("#playerPlay").setAttribute("aria-label",audio&&!audio.paused?"Pause live radio":"Play live radio");
 }
@@ -1913,9 +1913,11 @@ function stopStream(){audio.pause();audio.removeAttribute("src");audio.load();up
 function initPlayer(){
   $("#playerPlay").onclick=function(){
     var url=store.get("streamUrl","");
+    var yt=document.getElementById("poetryPlayer");
+    if(yt){yt.remove();$("#playerPlay").textContent="▶";$("#playerStatus").textContent="Poetry Hour — press play";return}
     if(!audio.paused){audio.pause();updatePlayer();return}
     if(url)playStream(url);
-    else{toast("Poetry Hour — watch the performance");location.hash="#/live"}};
+    else{var d=document.createElement("div");d.id="poetryPlayer";d.style.cssText="position:fixed;right:16px;bottom:96px;width:min(420px,92vw);aspect-ratio:16/9;z-index:1200;border:3px solid #C69B48;border-radius:14px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);background:#000";d.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/GBXqrXhOgE8?autoplay=1" title="Poetry Hour performance" style="width:100%;height:100%;border:0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';document.body.appendChild(d);$("#playerPlay").textContent="⏸";$("#playerStatus").textContent="Poetry Hour — now playing";toast("Poetry Hour — now playing")}};
   $("#volume").addEventListener("input",function(){audio.volume=parseFloat(this.value)});
   audio.addEventListener("play",updatePlayer);
   audio.addEventListener("pause",updatePlayer);
