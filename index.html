@@ -846,7 +846,26 @@ var AUTHORS = [
  {name:"Madeline Miller",place:"United States",genre:"Fiction",bio:"Author of The Song of Achilles and Circe."},
  {name:"Kazuo Ishiguro",place:"United Kingdom",genre:"Literary Fiction",bio:"Nobel Prize-winning author of Klara and the Sun and Never Let Me Go."},
  {name:"Morgan Housel",place:"United States",genre:"Finance",bio:"Author of The Psychology of Money."},
- {name:"Paulo Coelho",place:"Brazil",genre:"Fiction",bio:"Author of The Alchemist."}
+ {name:"Paulo Coelho",place:"Brazil",genre:"Fiction",bio:"Author of The Alchemist."},
+ {name:"James Clear",place:"United States",genre:"Self-Development",bio:"Author of Atomic Habits."},
+ {name:"Daniel Kahneman",place:"Israel",genre:"Psychology",bio:"Nobel laureate and author of Thinking, Fast and Slow."},
+ {name:"Frank Herbert",place:"United States",genre:"Science Fiction",bio:"Author of Dune."},
+ {name:"Patrick Rothfuss",place:"United States",genre:"Fantasy",bio:"Author of The Name of the Wind."},
+ {name:"Gabrielle Zevin",place:"United States",genre:"Fiction",bio:"Author of Tomorrow, and Tomorrow, and Tomorrow."},
+ {name:"Bonnie Garmus",place:"United States",genre:"Fiction",bio:"Author of Lessons in Chemistry."},
+ {name:"Abraham Verghese",place:"India",genre:"Literary Fiction",bio:"Author of The Covenant of Water."},
+ {name:"Barbara Kingsolver",place:"United States",genre:"Fiction",bio:"Author of Demon Copperhead."},
+ {name:"Shelby Van Pelt",place:"United States",genre:"Fiction",bio:"Author of Remarkably Bright Creatures."},
+ {name:"Taylor Jenkins Reid",place:"United States",genre:"Fiction",bio:"Author of The Seven Husbands of Evelyn Hugo."},
+ {name:"Colleen Hoover",place:"United States",genre:"Romance",bio:"Author of Verity and It Ends with Us."},
+ {name:"Alex Michaelides",place:"Cyprus",genre:"Thriller",bio:"Author of The Silent Patient."},
+ {name:"Gillian Flynn",place:"United States",genre:"Thriller",bio:"Author of Gone Girl."},
+ {name:"Stieg Larsson",place:"Sweden",genre:"Crime",bio:"Author of The Girl with the Dragon Tattoo."},
+ {name:"Jane Austen",place:"United Kingdom",genre:"Classic Fiction",bio:"Author of Pride and Prejudice."},
+ {name:"George Orwell",place:"United Kingdom",genre:"Classic Fiction",bio:"Author of 1984 and Animal Farm."},
+ {name:"Harper Lee",place:"United States",genre:"Classic Fiction",bio:"Author of To Kill a Mockingbird."},
+ {name:"F. Scott Fitzgerald",place:"United States",genre:"Classic Fiction",bio:"Author of The Great Gatsby."},
+ {name:"Michelle Obama",place:"United States",genre:"Memoir",bio:"Author of Becoming."}
 ];
 var BOOKS = [
  {title:"The Midnight Library",author:0,genre:"Fiction",synopsis:"Between life and death there is a library, and within it, every book offers a chance to live a different life."},
@@ -856,7 +875,27 @@ var BOOKS = [
  {title:"The Song of Achilles",author:4,genre:"Fiction",synopsis:"A retelling of the Iliad through the bond between Achilles and Patroclus."},
  {title:"Klara and the Sun",author:5,genre:"Literary Fiction",synopsis:"Klara, an Artificial Friend with outstanding observational qualities, watches the humans who come to browse."},
  {title:"The Psychology of Money",author:6,genre:"Finance",synopsis:"Timeless lessons on wealth, greed and happiness, and how behaviour shapes financial outcomes."},
- {title:"The Alchemist",author:7,genre:"Fiction",synopsis:"Santiago, an Andalusian shepherd, journeys in search of a worldly treasure and finds something greater."}
+ {title:"The Alchemist",author:7,genre:"Fiction",synopsis:"Santiago, an Andalusian shepherd, journeys in search of a worldly treasure and finds something greater."},
+ {title:"Atomic Habits",author:8,genre:"Self-Development",synopsis:"Tiny changes, remarkable results — a proven framework for building good habits and breaking bad ones."},
+ {title:"Thinking, Fast and Slow",author:9,genre:"Psychology",synopsis:"How the two systems that drive the way we think shape our judgments and decisions."},
+ {title:"Dune",author:10,genre:"Science Fiction",synopsis:"Paul Atreides journeys to the desert planet Arrakis, source of the most valuable substance in the universe."},
+ {title:"The Name of the Wind",author:11,genre:"Fantasy",synopsis:"Kvothe — magician, musician and legend — recounts his own story from orphan to hero."},
+ {title:"Circe",author:4,genre:"Fantasy",synopsis:"The witch Circe, banished to a deserted island, hones her craft and crosses paths with myth's great figures."},
+ {title:"Tomorrow, and Tomorrow, and Tomorrow",author:12,genre:"Fiction",synopsis:"Two friends build video games and a creative partnership across thirty years of love and rivalry."},
+ {title:"Lessons in Chemistry",author:13,genre:"Fiction",synopsis:"Chemist Elizabeth Zott becomes an unlikely television cooking star in 1960s America."},
+ {title:"The Covenant of Water",author:14,genre:"Literary Fiction",synopsis:"Three generations of a South Indian family bound by a peculiar affliction: a fear of drowning."},
+ {title:"Demon Copperhead",author:15,genre:"Fiction",synopsis:"A boy born to a teenage mother in Appalachia narrates his fight for survival."},
+ {title:"Remarkably Bright Creatures",author:16,genre:"Fiction",synopsis:"A widow and a giant Pacific octopus form an unlikely bond at a small-town aquarium."},
+ {title:"The Seven Husbands of Evelyn Hugo",author:17,genre:"Fiction",synopsis:"A reclusive Hollywood icon finally tells the truth about her glamorous, scandalous life."},
+ {title:"Verity",author:18,genre:"Thriller",synopsis:"A struggling writer uncovers a hidden manuscript with chilling confessions."},
+ {title:"The Silent Patient",author:19,genre:"Thriller",synopsis:"A famous painter shoots her husband and never speaks another word. A psychotherapist is determined to unravel why."},
+ {title:"Gone Girl",author:20,genre:"Thriller",synopsis:"On their fifth anniversary, Amy Dunne disappears — and her husband becomes the prime suspect."},
+ {title:"The Girl with the Dragon Tattoo",author:21,genre:"Crime",synopsis:"A journalist and a hacker investigate a decades-old disappearance in a powerful Swedish family."},
+ {title:"Pride and Prejudice",author:22,genre:"Classic Fiction",synopsis:"Elizabeth Bennet spars with the proud Mr Darcy in Austen's sparkling comedy of manners."},
+ {title:"1984",author:23,genre:"Classic Fiction",synopsis:"Winston Smith dares to think for himself under the watchful eye of Big Brother."},
+ {title:"To Kill a Mockingbird",author:24,genre:"Classic Fiction",synopsis:"Scout Finch comes of age as her father Atticus defends a Black man falsely accused in the Depression-era South."},
+ {title:"The Great Gatsby",author:25,genre:"Classic Fiction",synopsis:"Jay Gatsby's glittering parties mask a single, impossible dream in Jazz Age New York."},
+ {title:"Becoming",author:26,genre:"Memoir",synopsis:"Michelle Obama's journey from the South Side of Chicago to the White House."}
 ];
 var SHOWS = [
  {name:"Author Spotlight",time:"09:00",days:"Weekdays",desc:"One remarkable author, one unhurried conversation — the book, the life behind it, and your questions live."},
@@ -922,7 +961,7 @@ function initials(name){return name.split(/\s+/).map(function(w){return w[0]}).j
 
 function bookCard(b,i){
   return '<article class="book"><div class="cover-wrap"><a href="#/book/'+i+'" aria-label="View '+esc(b.title)+'">'
-   +'<div class="cover" style="background-image:url('+COVERS[i]+')" role="img" aria-label="Cover of '+esc(b.title)+'">'
+   +'<div class="cover" style="background-image:url('+COVERS[i%COVERS.length]+')" role="img" aria-label="Cover of '+esc(b.title)+'">'
    +'<div><p class="genre">'+esc(b.genre)+'</p></div>'
    +'<div><p class="ctitle">'+esc(b.title)+'</p><p class="cauthor" style="margin-top:12px">'+esc(AUTHORS[b.author].name)+'</p></div></div></a>'
    +'</div>'
@@ -1419,7 +1458,7 @@ VIEWS.book=function(i){
   var eps=EPISODES.map(function(e,idx){return {e:e,idx:idx}}).filter(function(x){return x.e.book===b.title});
   return '<div class="wrap page-hero"><p class="kicker">Book</p></div>'
   +'<section style="padding-top:16px"><div class="wrap detail">'
-  +'<div><div class="cover-wrap" style="width:295px"><div class="cover" style="background-image:url('+COVERS[i]+')" role="img" aria-label="Cover of '+esc(b.title)+'">'
+  +'<div><div class="cover-wrap" style="width:295px"><div class="cover" style="background-image:url('+COVERS[i%COVERS.length]+')" role="img" aria-label="Cover of '+esc(b.title)+'">'
   +'<div><p class="genre">'+esc(b.genre)+'</p></div><div><p class="ctitle">'+esc(b.title)+'</p><p class="cauthor" style="margin-top:12px">'+esc(a.name)+'</p></div></div>'
   +'</div></div>'
   +'<div><h1 style="font-size:clamp(36px,5vw,56px);font-weight:900;margin:16px 0 8px">'+esc(b.title)+'</h1>'
