@@ -807,7 +807,7 @@ main p.by,main span.by{color:#26364b!important;opacity:1!important;font-weight:6
 <div class="player" role="region" aria-label="Radio player">
   <div class="wrap player-inner">
     <button class="player-play" id="playerPlay" aria-label="Play or pause live radio">▶</button>
-    <div class="player-info"><b id="playerTitle">SYNERGY Global — Book Radio</b><span id="playerStatus">Live stream launching soon — not configured yet</span></div>
+    <div class="player-info"><b id="playerTitle">SYNERGY Global — Book Radio</b><span id="playerStatus">Poetry readings — press play</span></div>
     <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <label class="sr" for="volume" style="margin:0">Volume</label>
     <input type="range" id="volume" min="0" max="1" step="0.05" value="0.8" aria-label="Volume">
@@ -1218,7 +1218,7 @@ var SPOTIFY_SHOWS=[
  {id:"6svES7UUnqaR178rmE8kji",name:"The Bookish Diaries Podcast",host:"Author interviews & bookish conversations"}
 ];
 VIEWS.live = function(){
-  var s=onAirShow(), url=store.get("streamUrl","");
+  var s=onAirShow(), url=store.get("streamUrl","https://archive.org/download/childs_garden_verses_librivox/cgv_1_stevenson_64kb.mp3");
   var now=new Date();
   var upcoming=SHOWS.slice().sort(function(a,b){return a.time<b.time?-1:1}).filter(function(x){
     var p=x.time.split(":");var t=new Date(now);t.setHours(+p[0],+p[1],0,0);return t>now}).slice(0,5);
@@ -1561,7 +1561,7 @@ VIEWS.episode=function(i){
 };
 function initEpisode(){
   var b=$("#epPlay"); if(b)b.onclick=function(){
-    var u=store.get("streamUrl","");
+    var u=store.get("streamUrl","https://archive.org/download/childs_garden_verses_librivox/cgv_1_stevenson_64kb.mp3");
     if(u)playStream(u); else{$("#epNote").textContent="Episode audio is not configured yet — it launches with the network. Paste a stream URL on the Live page to test the player.";toast("Episode audio launches soon")}};
 }
 
@@ -1774,7 +1774,7 @@ function initDashboard(){
   var role=store.get("dashRole","Listener");
   var follows=store.get("follows",[]), saves=store.get("saves",[]), reminders=store.get("reminders",[]);
   var subs=store.get("submissions",[]), pending=store.get("pendingReviews",[]), approved=approvedReviews();
-  var interest=store.get("interest",[]), url=store.get("streamUrl","");
+  var interest=store.get("interest",[]), url=store.get("streamUrl","https://archive.org/download/childs_garden_verses_librivox/cgv_1_stevenson_64kb.mp3");
   var html="";
   if(role==="Listener"){
     html+='<div class="grid c3">'
@@ -1895,10 +1895,10 @@ function initSearch(){
 /* Player */
 var audio=$("#audio");
 function updatePlayer(){
-  var url=store.get("streamUrl","");
+  var url=store.get("streamUrl","https://archive.org/download/childs_garden_verses_librivox/cgv_1_stevenson_64kb.mp3");
   $("#playerTitle").textContent="SYNERGY Global — "+onAirShow().name+"";
   $("#playerStatus").textContent=audio&&!audio.paused?"Playing live stream"
-    :(url?"Stream saved on this device — press play":"Live stream launching soon — not configured yet");
+    :(url?"Stream saved on this device — press play":"Poetry readings — press play");
   $("#playerPlay").textContent=audio&&!audio.paused?"❚❚":"▶";
   $("#playerPlay").setAttribute("aria-label",audio&&!audio.paused?"Pause live radio":"Play live radio");
 }
@@ -1911,14 +1911,15 @@ function playStream(url){
 function stopStream(){audio.pause();audio.removeAttribute("src");audio.load();updatePlayer()}
 function initPlayer(){
   $("#playerPlay").onclick=function(){
-    var url=store.get("streamUrl","");
+    var url=store.get("streamUrl","https://archive.org/download/childs_garden_verses_librivox/cgv_1_stevenson_64kb.mp3");
     if(!audio.paused){audio.pause();updatePlayer();return}
     if(url)playStream(url);
-    else{toast("Live stream launching soon — not configured yet");location.hash="#/live"}};
+    else{toast("Poetry readings — press play");location.hash="#/live"}};
   $("#volume").addEventListener("input",function(){audio.volume=parseFloat(this.value)});
   audio.addEventListener("play",updatePlayer);
   audio.addEventListener("pause",updatePlayer);
-  audio.addEventListener("error",function(){if(store.get("streamUrl",""))toast("Stream error — check the URL");updatePlayer()});
+  audio.addEventListener("ended",function(){var m=(audio.src||"").match(/cgv_(\d)_stevenson/);if(m){var n=parseInt(m[1])%4+1;audio.src="https://archive.org/download/childs_garden_verses_librivox/cgv_"+n+"_stevenson_64kb.mp3";audio.play()}});
+  audio.addEventListener("error",function(){if(store.get("streamUrl","https://archive.org/download/childs_garden_verses_librivox/cgv_1_stevenson_64kb.mp3"))toast("Stream error — check the URL");updatePlayer()});
   updatePlayer();
 }
 
