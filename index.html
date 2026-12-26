@@ -1173,6 +1173,78 @@ main .hero .hero-actions .btn.ghost{background:transparent!important;color:#fff!
 main .onair .btn{background:#D5AC45!important;color:#0B1728!important}
 body main a.btn:not(.ghost):not(.dark),body main button.btn:not(.ghost):not(.dark){color:#0B1728!important}
 </style>
+<style id="simplify-light-2026-12-25">
+/* Henry 2026-12-25: headers do not need cards/bands. Light paper headers,
+   dark readable text, slimmer cards. Navy kept: header, footer, homepage
+   hero, live/video sections. */
+main .page-hero{background:transparent!important;color:#344054!important;border-radius:0!important;
+  padding:clamp(34px,5vw,52px) clamp(18px,4vw,32px) 6px!important;margin-bottom:0!important;box-shadow:none!important}
+main .page-hero h1,main .page-hero h2{color:#101D32!important;font-size:clamp(2rem,4vw,3.1rem)!important;line-height:1.12!important}
+main .page-hero p,main .page-hero .lead,main .page-hero li{color:#344054!important}
+main .page-hero .kicker,main .page-hero .eyebrow{color:#7C5F1D!important}
+main .page-hero a:not(.btn){color:#101D32!important}
+main .page-hero .btn.ghost{color:#101D32!important;border-color:#101D32!important;background:transparent!important}
+main .page-hero .btn.dark{color:#7C5F1D!important;border-color:#8A6A25!important}
+/* About intro + sign-off: plain light, no band */
+main .rz-intro{background:transparent!important;color:#344054!important;
+  padding:clamp(36px,5vw,56px) clamp(20px,6vw,80px) 10px!important;text-align:center}
+main .rz-intro h2{color:#101D32!important}
+main .rz-intro p{color:#344054!important}
+main .rz-intro .eyebrow{color:#7C5F1D!important}
+main .rz-intro a:not(.btn){color:#101D32!important}
+main .rz-sign{background:transparent!important;color:#344054!important;padding:clamp(36px,5vw,56px) 20px!important;text-align:center}
+main .rz-sign h2{color:#101D32!important}
+main .rz-sign p{color:#344054!important}
+main .rz-sign .btn.ghost{color:#101D32!important;border-color:#101D32!important}
+/* Our Story: light text panel beside real photo, no navy block */
+main .rz-split{background:transparent!important}
+main .rz-split .txt{background:transparent!important;color:#344054!important;
+  padding:clamp(32px,5vw,56px) clamp(24px,4vw,56px) clamp(32px,5vw,56px) clamp(24px,20vw,300px)!important}
+main .rz-split .txt h2{color:#101D32!important}
+main .rz-split .txt p{color:#344054!important}
+main .rz-split .eyebrow{color:#7C5F1D!important}
+main .rz-split img{min-height:340px!important;border-radius:14px!important}
+/* Section rhythm: less bulk */
+main section{padding:clamp(36px,5vw,56px) 0!important}
+main .section-head{margin:0 auto 28px!important;max-width:720px!important}
+main .section-head h2{font-size:clamp(1.7rem,3vw,2.35rem)!important}
+main .section-head h2::after{width:44px;height:2px;margin-top:12px}
+main .grid{gap:16px!important}
+/* Cards: slimmer everywhere */
+main .card,main .plan,main .form-card{padding:18px!important;border-radius:12px!important;
+  border:1px solid #E7DDC8!important;border-top:1px solid #E7DDC8!important;
+  box-shadow:0 4px 14px rgba(16,29,50,.06)!important}
+main .card:hover{transform:translateY(-2px)!important;box-shadow:0 8px 20px rgba(16,29,50,.10)!important}
+main .card h3{font-size:1.12rem!important;margin-bottom:6px!important}
+main .card p{margin-bottom:8px!important}
+main .ep-card,main .vid-card{border-radius:12px!important;border-top:1px solid #E7DDC8!important;
+  box-shadow:0 4px 14px rgba(16,29,50,.06)!important}
+main .ep-card:hover,main .vid-card:hover{transform:translateY(-2px)!important;box-shadow:0 8px 20px rgba(16,29,50,.10)!important}
+main .ep-card-body,main .vid-body{padding:16px!important}
+main .ep-card-thumb{height:140px!important}
+main .vid-thumb img{height:150px!important}
+main .ep-grid{gap:16px!important}
+main .day-card{padding:16px!important;border-radius:12px!important;border-top:1px solid #E7DDC8!important;
+  box-shadow:0 4px 14px rgba(16,29,50,.06)!important}
+main .day-card.today{border:2px solid #C69B48!important;box-shadow:0 6px 18px rgba(198,155,72,.22)!important}
+main .week-grid{gap:12px!important}
+main .schedule-row{padding:14px 16px!important;margin-bottom:10px!important;border-radius:10px!important}
+main .prog-row,main .sched-card,main .feat-book,main .new-card,main .review-card{
+  border-radius:12px!important;box-shadow:0 4px 14px rgba(16,29,50,.06)!important}
+main .team-card{border-radius:12px!important;border-top:1px solid #E7DDC8!important;
+  box-shadow:0 4px 14px rgba(16,29,50,.08)!important}
+main .rev-card,main .rate-box{padding:18px!important;border-radius:12px!important;box-shadow:none!important}
+main .trusted{padding:clamp(36px,5vw,56px) 0!important}
+main .books-grid{gap:28px 24px!important}
+main .cover{box-shadow:0 10px 24px rgba(16,29,50,.20)!important}
+main .btn{padding:11px 22px!important;box-shadow:none!important}
+main .btn.small{padding:8px 16px!important}
+@media(max-width:800px){
+  main .rz-split .txt{padding:32px 24px!important}
+  main .rz-split img{min-height:260px!important}
+  main section{padding:36px 0!important}
+}
+</style>
 </head>
 <body>
 <header>
