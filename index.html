@@ -2652,5 +2652,51 @@ render();
 <script>document.addEventListener("DOMContentLoaded",function(){var d=document.createElement("div");d.className="site-bg";d.setAttribute("aria-hidden","true");d.innerHTML=BG_BOOKS.concat(BG_BOOKS,BG_BOOKS).map(function(c){return '<img src="'+c+'" alt="">'}).join("");document.body.prepend(d)});</script><script>
 setInterval(function(){var bg=document.querySelector('.site-bg');if(!bg)return;bg.style.opacity='0.15';setTimeout(function(){var imgs=bg.querySelectorAll('img');var pool=BG_BOOKS.slice();for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t}imgs.forEach(function(im,k){im.src=pool[k%pool.length]});bg.style.opacity=''},1200)},7000);
 </script><script>document.addEventListener("click",function(e){var a=e.target.closest(".dropdown a");if(a){var it=a.closest(".nav-item");if(it){it.classList.remove("open");it.classList.add("closed");var b=it.querySelector("button.nav-top");if(b)b.setAttribute("aria-expanded","false");a.blur();it.addEventListener("mouseleave",function(){it.classList.remove("closed")},{once:true})}}});</script><script>document.addEventListener("click",function(e){var b=e.target.closest("[data-yt]");if(!b)return;var f=document.getElementById("ytPlayer");if(f){f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?rel=0&autoplay=1";document.getElementById("ytTitle").textContent=b.dataset.t;document.getElementById("ytDesc").textContent=b.dataset.d;f.scrollIntoView({behavior:"smooth",block:"center"})}});</script><script>document.addEventListener("DOMContentLoaded",function(){var f=document.querySelector("footer .footer-grid div,footer div");if(f&&!f.innerHTML.includes("info@synergygglobal"))f.insertAdjacentHTML("beforeend",'<p style="margin-top:14px">📧 <a href="mailto:info@synergygglobal.org" style="display:inline;color:#D9B380">info@synergygglobal.org</a></p>')});</script><script id="mobile-menu-js-2026-12-28">(function(){var btn=document.getElementById("menuBtn"),nav=document.getElementById("navLinks");if(!btn||!nav)return;function close(){nav.classList.remove("open");btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-label","Open menu")}btn.addEventListener("click",function(){var open=nav.classList.contains("open");btn.setAttribute("aria-label",open?"Close menu":"Open menu")});document.addEventListener("click",function(e){if(nav.classList.contains("open")&&!e.target.closest("#navLinks")&&!e.target.closest("#menuBtn"))close()});document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});nav.addEventListener("click",function(e){if(e.target.closest("a"))close()});window.addEventListener("resize",function(){if(window.innerWidth>1100)close()})})();</script>
+
+<style id="trailer-hero-logo-2026-12-28">
+.hero{position:relative!important;overflow:hidden!important;background:#06282B!important}
+.hero .hero-bg{display:grid!important;position:absolute;inset:-70px -30px;grid-template-columns:repeat(6,1fr);gap:16px;transform:rotate(-5deg);opacity:.5;z-index:0;pointer-events:none}
+.hero .hero-bg img{width:100%;height:240px;min-height:0;object-fit:cover;border-radius:6px;box-shadow:0 16px 36px rgba(0,0,0,.55);animation:heroCoverDrift 14s ease-in-out infinite alternate}
+.hero .hero-bg img:nth-child(3n){animation-duration:18s;animation-delay:-6s}
+.hero .hero-bg img:nth-child(4n){animation-duration:11s;animation-delay:-3s}
+@keyframes heroCoverDrift{from{transform:translateY(-14px)}to{transform:translateY(16px)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(6,40,43,.94) 0%,rgba(6,40,43,.82) 48%,rgba(6,40,43,.45) 100%),linear-gradient(0deg,rgba(6,40,43,.9),transparent 34%)}
+.hero-inner{position:relative;z-index:2}
+.hero canvas,.hero-shade{z-index:1}
+@media(max-width:800px){.hero .hero-bg{grid-template-columns:repeat(3,1fr);opacity:.38}.hero .hero-bg img{height:190px}.hero::before{background:linear-gradient(180deg,rgba(6,40,43,.88),rgba(6,40,43,.78))}}
+@media(prefers-reduced-motion:reduce){.hero .hero-bg img{animation:none!important}}
+.logo .word b{font-family:'Playfair Display',Georgia,serif!important;letter-spacing:.6px}
+.logo .word b i{color:#D9B380!important;font-style:italic}
+.logo .word small{color:#D9B380!important}
+.trailer-sec{background:#0C3B3E;padding:72px 0}
+.trailer-sec h2{color:#FBF6EA!important}.trailer-sec .lead{color:#F3E9D2!important}
+.trailer-frame{max-width:920px;margin:0 auto;aspect-ratio:16/9;border:3px solid #C08552;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.trailer-frame iframe{width:100%;height:100%;border:0;display:block}
+.trailer-cap{max-width:920px;margin:16px auto 0;color:#F3E9D2!important;text-align:center;font-size:15px}
+.trailer-cap a{color:#D9B380!important;font-weight:700}
+</style>
+<script id="trailer-hero-logo-js-2026-12-28">
+(function(){
+var LOGO='<svg class="mark" width="48" height="48" viewBox="0 0 72 72" role="img" aria-label="SYNERGY Global Literary Network logo"><defs><linearGradient id="sgTeal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17555A"/><stop offset="1" stop-color="#06282B"/></linearGradient></defs><circle cx="36" cy="36" r="33" fill="url(#sgTeal)" stroke="#D9B380" stroke-width="2"/><circle cx="36" cy="31" r="19" fill="none" stroke="#F3E9D2" stroke-width="2.4"/><ellipse cx="36" cy="31" rx="8.5" ry="19" fill="none" stroke="#D9B380" stroke-width="1.6"/><path d="M17 31h38M21 20.5h30M21 41.5h30" stroke="#D9B380" stroke-width="1.6" fill="none"/><path d="M32.5 23.5l13 7.5-13 7.5z" fill="#D9B380"/><path d="M15 57c7-3.6 14-3.6 21 0 7-3.6 14-3.6 21 0v-6c-7-3.6-14-3.6-21 0-7-3.6-14-3.6-21 0z" fill="#F3E9D2"/><path d="M36 51v6" stroke="#C08552" stroke-width="2"/></svg>';
+function swapLogo(){document.querySelectorAll('.logo .mark').forEach(function(m){m.outerHTML=LOGO});
+ var fav=document.querySelector('link[rel="icon"]');if(fav)fav.href='data:image/svg+xml,'+encodeURIComponent(LOGO.replace('width="48" height="48"','width="64" height="64"'));}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function heroCovers(){var bg=document.querySelector('.hero .hero-bg');if(!bg||bg.dataset.shuffled)return;bg.dataset.shuffled='1';
+ var pool=[];try{if(typeof COVERS!=='undefined')pool=pool.concat(COVERS)}catch(e){}
+ try{if(typeof BG_BOOKS!=='undefined')pool=pool.concat(BG_BOOKS)}catch(e){}
+ if(!pool.length)return;pool=shuffle(pool);
+ var imgs=bg.querySelectorAll('img');imgs.forEach(function(im,k){im.src=pool[k%pool.length];im.loading=k<6?'eager':'lazy'});}
+var TRAILER='<section class="trailer-sec" id="book-trailer"><div class="wrap"><div class="section-head"><p class="kicker" style="color:#D9B380">Book Trailers</p><h2>Stories, brought to the screen</h2><p class="lead">A cinematic trailer gives a book a shareable first impression. Watch a featured example below — then imagine your own story told this way.</p></div><div class="trailer-frame"><iframe src="https://www.youtube-nocookie.com/embed/ahxYY3yrWTY?rel=0" title="All That Is Left — Official Cinematic Book Trailer by Philip A. Oldfield" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p class="trailer-cap">Featured trailer example: <b>All That Is Left</b> by Philip A. Oldfield — official cinematic book trailer, via YouTube. <a href="https://www.youtube.com/watch?v=ahxYY3yrWTY" target="_blank" rel="noopener">Watch on YouTube</a> · <a href="#/author-services">Get a trailer for your book</a></p></div></section>';
+function addTrailer(){if(document.getElementById('book-trailer'))return;
+ var hero=document.querySelector('.hero');
+ if(hero&&(!location.hash||location.hash==='#/'||location.hash==='#')){hero.insertAdjacentHTML('afterend',TRAILER);return}
+ if(location.hash.indexOf('author-services')>-1){var app=document.getElementById('app');if(app)app.insertAdjacentHTML('beforeend',TRAILER)}}
+function run(){swapLogo();heroCovers();addTrailer()}
+document.addEventListener('DOMContentLoaded',run);
+window.addEventListener('hashchange',function(){setTimeout(run,60)});
+var obs=new MutationObserver(function(){heroCovers();addTrailer()});
+document.addEventListener('DOMContentLoaded',function(){var app=document.getElementById('app');if(app)obs.observe(app,{childList:true})});
+})();
+</script>
 </body>
 </html>
