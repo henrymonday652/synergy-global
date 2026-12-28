@@ -1276,6 +1276,18 @@ main .ep-card .cat,main .ep-meta,main .book .by,main .shelf-book .genre{color:#3
 ::placeholder{color:#475467!important}
 </style>
 <style id="rename-2026-12-28">.logo .word small{letter-spacing:.22em!important;white-space:nowrap}</style>
+<style id="author-services-3d-compact-2026-12-28">
+/* Author Services: smaller compact cards with restrained 3D depth */
+main .svc-wrap{max-width:1340px!important}
+main .svc-grid:not(.home-svc-grid){gap:12px!important;perspective:1200px}
+main .svc-grid:not(.home-svc-grid) .svc-card{padding:13px 14px 12px!important;border-radius:13px!important;background:linear-gradient(145deg,#ffffff 0%,#fffdf8 58%,#f7efdd 100%)!important;border:1px solid #e2d3ae!important;border-top:3px solid #C69B48!important;box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(198,155,72,.22),0 3px 0 rgba(198,155,72,.28),0 12px 22px rgba(16,29,50,.14),0 22px 34px rgba(16,29,50,.08)!important;transform:perspective(900px) rotateX(1.2deg) rotateY(-1.2deg);transform-style:preserve-3d;transition:transform .3s ease,box-shadow .3s ease}
+main .svc-grid:not(.home-svc-grid) .svc-card:hover,main .svc-grid:not(.home-svc-grid) .svc-card:focus-within{transform:perspective(900px) rotateX(2.5deg) rotateY(-2.5deg) translateY(-5px);box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(198,155,72,.3),0 5px 0 rgba(198,155,72,.32),0 18px 30px rgba(16,29,50,.2),0 30px 44px rgba(16,29,50,.12)!important}
+main .svc-grid:not(.home-svc-grid) .svc-icon{width:30px!important;height:30px!important;border-radius:8px!important;font-size:14px!important;box-shadow:0 4px 9px rgba(16,29,50,.28),inset 0 1px 0 rgba(255,255,255,.28)}
+main .svc-grid:not(.home-svc-grid) .svc-card h3{font-size:.99rem!important;line-height:1.22!important;margin:8px 0 5px!important}
+main .svc-grid:not(.home-svc-grid) .svc-card p{font-size:.865rem!important;line-height:1.43!important;margin:0 0 10px!important}
+main .svc-grid:not(.home-svc-grid) .svc-link{font-size:.86rem!important;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){main .svc-grid:not(.home-svc-grid) .svc-card{transform:none!important;transition:none!important}main .svc-grid:not(.home-svc-grid) .svc-card:hover,main .svc-grid:not(.home-svc-grid) .svc-card:focus-within{transform:none!important}}
+</style>
 </head>
 <body>
 <header>
@@ -2210,7 +2222,7 @@ VIEWS["author-services"]=function(){
   return '<div class="wrap page-hero"><p class="kicker">Author Services</p><h1>Your book can travel further than the page</h1>'
   +'<p class="lead">SYNERGY Global works with authors on visibility, production and promotion — helping more readers discover your book and hear the story behind it. Tell us where you are, and we will suggest the right next step.</p>'
   +'<p><a class="btn" href="#/for-authors">Start a Project</a> <a class="btn ghost" href="#/contact">Talk to Us</a></p></div>'
-  +'<section style="padding-top:24px"><div class="wrap"><div class="svc-grid">'
+  +'<section style="padding-top:24px"><div class="wrap svc-wrap"><div class="svc-grid">'
   +services.map(function(x){return '<article class="svc-card"><div class="svc-icon" aria-hidden="true">'+x[0]+'</div><h3>'+x[1]+'</h3><p>'+x[2]+'</p><a class="svc-link" href="#/contact">Start this service →</a></article>'}).join("")
   +'</div></div></section>'
   +'<section style="padding-top:8px"><div class="wrap"><div class="section-head"><p class="kicker">Know Who We Are</p><h2>We produce and promote. We do not publish books.</h2><p class="lead">SYNERGY Global is an independent literary media platform for author conversations and book discovery.</p></div><div class="svc-steps" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">'
