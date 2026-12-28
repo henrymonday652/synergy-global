@@ -1326,11 +1326,11 @@ h1 em,h2 em{font-style:italic;color:var(--sand-accent)}
 .btn,button.btn,.listen-btn{border-radius:999px!important}
 section{padding-top:72px;padding-bottom:72px}
 .card{border:0!important;box-shadow:0 10px 30px rgba(12,59,62,.08)!important;border-radius:16px!important}
-.svc-ticker{position:sticky;top:64px;z-index:290;background:var(--teal-deep);overflow:hidden;display:flex;align-items:stretch}
+.svc-ticker{position:sticky;top:64px;z-index:290;background:#06282B!important;overflow:hidden;display:flex;align-items:stretch}
 .svc-ticker .tick-label{background:var(--sand-accent);color:#fff;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;flex:none;display:flex;align-items:center;z-index:2}
 .svc-ticker .tick-track{display:flex;gap:0;white-space:nowrap;animation:tickMove 38s linear infinite;padding:10px 0}
 .svc-ticker:hover .tick-track{animation-play-state:paused}
-.svc-ticker a{color:var(--sand);text-decoration:none;font-weight:600;font-size:14px;padding:0 18px}
+.svc-ticker a{color:#F3E9D2!important;text-decoration:none;font-weight:600;font-size:14px;padding:0 18px}
 .svc-ticker a::after{content:"•";color:var(--sand-light);margin-left:36px}
 .svc-ticker a:hover{color:#fff;text-decoration:underline}
 @keyframes tickMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -2668,12 +2668,29 @@ setInterval(function(){var bg=document.querySelector('.site-bg');if(!bg)return;b
 .logo .word b{font-family:'Playfair Display',Georgia,serif!important;letter-spacing:.6px}
 .logo .word b i{color:#D9B380!important;font-style:italic}
 .logo .word small{color:#D9B380!important}
-.trailer-sec{background:#0C3B3E;padding:72px 0}
+.trailer-sec{background:#0C3B3E!important;padding:72px 0}
 .trailer-sec h2{color:#FBF6EA!important}.trailer-sec .lead{color:#F3E9D2!important}
 .trailer-frame{max-width:920px;margin:0 auto;aspect-ratio:16/9;border:3px solid #C08552;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .trailer-frame iframe{width:100%;height:100%;border:0;display:block}
 .trailer-cap{max-width:920px;margin:16px auto 0;color:#F3E9D2!important;text-align:center;font-size:15px}
 .trailer-cap a{color:#D9B380!important;font-weight:700}
+/* contrast-fix-2026-12-28: beat generic section/a/main rules */
+body .svc-ticker{background:#06282B!important}
+body .svc-ticker a{color:#F3E9D2!important;opacity:1!important}
+body .svc-ticker a:hover{color:#fff!important}
+main section.trailer-sec,body section.trailer-sec{background:#0C3B3E!important;color:#F3E9D2!important}
+main section.trailer-sec h2{color:#FBF6EA!important}
+main section.trailer-sec p,main section.trailer-sec .lead,main section.trailer-sec .trailer-cap{color:#F3E9D2!important;opacity:1!important}
+main section.trailer-sec .kicker{color:#D9B380!important}
+main section.trailer-sec a{color:#D9B380!important}
+main section.hero h1,main section.hero h2{color:#fff!important}
+main section.hero p,main section.hero .support,main section.hero .presents,main section.hero li,main section.hero span{color:#F3E9D2!important;opacity:1!important}
+main section.hero .gold,main section.hero h1 .gold{color:#D9B380!important}
+main section.trusted{background:linear-gradient(180deg,#06282B,#0C3B3E)!important}
+main section.trusted h2,main section.trusted h3{color:#fff!important}
+main section.trusted p,main section.trusted .sub{color:#F3E9D2!important}
+main section.recent-sec h1,main section.recent-sec h2{color:#fff!important}
+main section.recent-sec p,main section.recent-sec .lead{color:#F3E9D2!important}
 </style>
 <script id="trailer-hero-logo-js-2026-12-28">
 (function(){
