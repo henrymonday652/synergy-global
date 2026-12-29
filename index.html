@@ -2654,16 +2654,20 @@ setInterval(function(){var bg=document.querySelector('.site-bg');if(!bg)return;b
 </script><script>document.addEventListener("click",function(e){var a=e.target.closest(".dropdown a");if(a){var it=a.closest(".nav-item");if(it){it.classList.remove("open");it.classList.add("closed");var b=it.querySelector("button.nav-top");if(b)b.setAttribute("aria-expanded","false");a.blur();it.addEventListener("mouseleave",function(){it.classList.remove("closed")},{once:true})}}});</script><script>document.addEventListener("click",function(e){var b=e.target.closest("[data-yt]");if(!b)return;var f=document.getElementById("ytPlayer");if(f){f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.yt+"?rel=0&autoplay=1";document.getElementById("ytTitle").textContent=b.dataset.t;document.getElementById("ytDesc").textContent=b.dataset.d;f.scrollIntoView({behavior:"smooth",block:"center"})}});</script><script>document.addEventListener("DOMContentLoaded",function(){var f=document.querySelector("footer .footer-grid div,footer div");if(f&&!f.innerHTML.includes("info@synergygglobal"))f.insertAdjacentHTML("beforeend",'<p style="margin-top:14px">📧 <a href="mailto:info@synergygglobal.org" style="display:inline;color:#D9B380">info@synergygglobal.org</a></p>')});</script><script id="mobile-menu-js-2026-12-28">(function(){var btn=document.getElementById("menuBtn"),nav=document.getElementById("navLinks");if(!btn||!nav)return;function close(){nav.classList.remove("open");btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-label","Open menu")}btn.addEventListener("click",function(){var open=nav.classList.contains("open");btn.setAttribute("aria-label",open?"Close menu":"Open menu")});document.addEventListener("click",function(e){if(nav.classList.contains("open")&&!e.target.closest("#navLinks")&&!e.target.closest("#menuBtn"))close()});document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});nav.addEventListener("click",function(e){if(e.target.closest("a"))close()});window.addEventListener("resize",function(){if(window.innerWidth>1100)close()})})();</script>
 
 <style id="trailer-hero-logo-2026-12-28">
-.hero{position:relative!important;overflow:hidden!important;background:#06282B!important}
-.hero .hero-bg{display:grid!important;position:absolute;inset:-70px -30px;grid-template-columns:repeat(6,1fr);gap:16px;transform:rotate(-5deg);opacity:.5;z-index:0;pointer-events:none}
-.hero .hero-bg img{width:100%;height:240px;min-height:0;object-fit:cover;border-radius:6px;box-shadow:0 16px 36px rgba(0,0,0,.55);animation:heroCoverDrift 14s ease-in-out infinite alternate}
+/* hero-bg-fix-2026-12-28: bright visible shuffled covers matching preview */
+.hero{position:relative!important;overflow:hidden!important;background:#0C3B3E!important}
+.hero .hero-bg{display:grid!important;position:absolute;inset:-70px -30px;grid-template-columns:repeat(6,1fr);gap:16px;transform:rotate(-5deg);opacity:1!important;filter:saturate(1.15) brightness(1.08);z-index:0;pointer-events:none}
+.hero .hero-bg img{width:100%;height:240px;min-height:0;object-fit:cover;border-radius:6px;opacity:1!important;box-shadow:0 16px 36px rgba(0,0,0,.45);animation:heroCoverDrift 14s ease-in-out infinite alternate}
 .hero .hero-bg img:nth-child(3n){animation-duration:18s;animation-delay:-6s}
 .hero .hero-bg img:nth-child(4n){animation-duration:11s;animation-delay:-3s}
 @keyframes heroCoverDrift{from{transform:translateY(-14px)}to{transform:translateY(16px)}}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(6,40,43,.94) 0%,rgba(6,40,43,.82) 48%,rgba(6,40,43,.45) 100%),linear-gradient(0deg,rgba(6,40,43,.9),transparent 34%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(6,40,43,.80) 0%,rgba(6,40,43,.55) 42%,rgba(6,40,43,.12) 72%,rgba(6,40,43,.05) 100%),linear-gradient(0deg,rgba(6,40,43,.55),transparent 32%)}
+.hero::after{display:none!important}
+.hero canvas,.hero-shade{display:none!important}
+.hero-inner{text-shadow:0 2px 14px rgba(0,0,0,.55)}
 .hero-inner{position:relative;z-index:2}
 .hero canvas,.hero-shade{z-index:1}
-@media(max-width:800px){.hero .hero-bg{grid-template-columns:repeat(3,1fr);opacity:.38}.hero .hero-bg img{height:190px}.hero::before{background:linear-gradient(180deg,rgba(6,40,43,.88),rgba(6,40,43,.78))}}
+@media(max-width:800px){.hero .hero-bg{grid-template-columns:repeat(3,1fr);opacity:1!important}.hero .hero-bg img{height:190px}.hero::before{background:linear-gradient(180deg,rgba(6,40,43,.72),rgba(6,40,43,.45))}}
 @media(prefers-reduced-motion:reduce){.hero .hero-bg img{animation:none!important}}
 .logo .word b{font-family:'Playfair Display',Georgia,serif!important;letter-spacing:.6px}
 .logo .word b i{color:#D9B380!important;font-style:italic}
