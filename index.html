@@ -2886,5 +2886,15 @@ document.addEventListener("keydown",function(e){
 window.addEventListener("hashchange",function(){closeAll(null,true)});
 })();
 </script>
+<style id="dropdown-ticker-fix-2026-12-28">
+/* Dropdown must clear and sit above the sticky services ticker */
+header{position:sticky!important;top:0!important;z-index:2000!important;overflow:visible!important}
+.svc-ticker{position:sticky!important;z-index:100!important}
+#navLinks .dropdown{z-index:2100!important}
+@media(min-width:1101px){
+ #navLinks .dropdown{top:calc(100% + 54px)!important}
+ #navLinks .dropdown::before{top:-55px!important;height:55px!important}
+}
+</style>
 </body>
 </html>
