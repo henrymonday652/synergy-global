@@ -2518,7 +2518,7 @@ function searchAll(q){
 }
 function initSearch(){
   var cat="All";
-  function cats(){return '<div class="search-cats">'+["All","Book","Author","Show","Episode","Book Club","Event"].map(function(c){return '<button data-cat="'+c+'" class="'+(c===cat?"on":"")+'">'+c+"s</button>"}).join("")+"</div>"}
+  function cats(){return '<div class="search-cats">'+["All","Book","Author","Show","Episode","Book Club","Event"].map(function(c){return '<button data-cat="'+c+'" class="'+(c===cat?"on":"")+'">'+(c==="All"?c:c+"s")+"</button>"}).join("")+"</div>"}
   function bindCats(){$$("[data-cat]").forEach(function(b){b.onclick=function(){cat=b.dataset.cat;input.dispatchEvent(new Event("input"))}})}
   var overlay=$("#searchOverlay"),input=$("#searchInput"),results=$("#searchResults");
   function open(){overlay.hidden=false;input.value="";results.innerHTML=cats()+'<p class="note">Try a book, author, show or episode — spelling does not need to be perfect.</p>';bindCats();setTimeout(function(){input.focus()},30)}
@@ -2897,6 +2897,9 @@ header{position:sticky!important;top:0!important;z-index:2000!important;overflow
  #navLinks .dropdown{top:calc(100% + 66px)!important}
  #navLinks .dropdown::before{top:-67px!important;height:67px!important}
 }
+/* Bottom player Live link: ivory on midnight, gold border (2026-12-30) */
+.player a.btn.ghost{color:#FAF9F6!important;border:1px solid #D49A3A!important;background:transparent!important}
+.player a.btn.ghost:hover,.player a.btn.ghost:focus{background:#D49A3A!important;color:#121622!important}
 </style>
 </body>
 </html>
