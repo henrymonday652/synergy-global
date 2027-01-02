@@ -1658,7 +1658,7 @@ VIEWS.home = function(){
   +'<p class="presents">YOUR GLOBAL LITERARY NETWORK</p>'
   +'<h1>LITERARY NETWORK<br><span class="gold">Where Authors, Stories &amp; Readers Connect.</span></h1>'
   +'<p class="support">Listen live. Discover remarkable books. Meet inspiring authors. Experience literature through conversations and stories that connect the world.</p>'
-  +'<p role="status" aria-live="polite" aria-label="Live listeners" style="display:inline-flex;align-items:center;gap:10px;margin:16px 0 6px;padding:7px 16px 7px 7px;border-radius:10px;background:#FAF9F6;color:#1E2433!important;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.35)"><span style="background:#121622;color:#D49A3A!important;padding:5px 10px;border-radius:7px;font-size:15px">LIVE</span><span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#B83B3B;display:inline-block"></span><span style="color:#1E2433!important;font-size:17px"><span data-live-listeners>0</span> listening live</span></p>'
+  +'<p role="status" aria-live="polite" aria-label="Live listeners" style="display:inline-flex;align-items:center;gap:10px;margin:16px 0 6px;padding:7px 16px 7px 7px;border-radius:10px;background:#FAF9F6;color:#1E2433!important;font-weight:800;box-shadow:0 8px 24px rgba(0,0,0,.35)"><span style="background:#121622;color:#D49A3A!important;padding:5px 10px;border-radius:7px;font-size:15px">LIVE</span><span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#B83B3B;display:inline-block"></span><span style="color:#1E2433!important;font-size:17px"><span data-live-listeners>0</span> listening live</span><span data-live-trend aria-hidden="true" style="font-size:14px;font-weight:800;opacity:0;transition:opacity .5s ease;min-width:44px;text-align:left"></span></p>'
   +'<div class="hero-actions"><a class="btn" href="#/live">▶&nbsp; Listen Live</a>'
   +'<a class="btn ghost" href="#/books">EXPLORE SHOWS</a>'
   +'<a class="hero-textlink" href="#/for-authors">Submit your book</a></div>'
@@ -2929,12 +2929,43 @@ header{position:sticky!important;top:0!important;z-index:2000!important;overflow
     try{sessionStorage.setItem("synergyListenerSession",sessionId)}catch(e){}
   }
   var sessionRef=listenersRef.child(sessionId);
-  var playing=false, heartbeat=null, lastCount=0;
-
-  function render(count){
-    lastCount=count;
+  var playing=false, heartbeat=null, lastCount=0, prevCount=null, displayed=0, animId=null, trendText="", trendColor="#1E2433", trendUntil=0, trendTimer=null;
+  var reduceMotion=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function paintTrend(){
+    var els=document.querySelectorAll("[data-live-trend]");
+    var show=Date.now()<trendUntil;
+    for(var i=0;i<els.length;i++){
+      els[i].textContent=show?trendText:"";
+      els[i].style.color=trendColor;
+      els[i].style.opacity=show?"1":"0";
+    }
+  }
+  function paintCount(v){
     var els=document.querySelectorAll("[data-live-listeners]");
-    for(var i=0;i<els.length;i++)els[i].textContent=count.toLocaleString("en-US");
+    for(var i=0;i<els.length;i++)els[i].textContent=Math.round(v).toLocaleString("en-US");
+  }
+  function render(count){
+    if(prevCount!==null&&count!==prevCount){
+      var diff=count-prevCount;
+      trendText=(diff>0?"\u25B2 +":"\u25BC ")+diff;
+      trendColor=diff>0?"#9A6B1F":"#B83B3B";
+      trendUntil=Date.now()+4000;
+      if(trendTimer)clearTimeout(trendTimer);
+      trendTimer=setTimeout(paintTrend,4100);
+    }
+    prevCount=count; lastCount=count;
+    paintTrend();
+    if(reduceMotion||displayed===count){displayed=count;paintCount(count);return}
+    if(animId)cancelAnimationFrame(animId);
+    var from=displayed, start=null, dur=600;
+    function step(ts){
+      if(!start)start=ts;
+      var k=Math.min(1,(ts-start)/dur);
+      displayed=from+(count-from)*(1-Math.pow(1-k,3));
+      paintCount(displayed);
+      if(k<1)animId=requestAnimationFrame(step); else {displayed=count;paintCount(count);animId=null}
+    }
+    animId=requestAnimationFrame(step);
   }
   /* Live count: only sessions with a heartbeat in the last 30 seconds. */
   listenersRef.on("value",function(snap){
@@ -2949,9 +2980,10 @@ header{position:sticky!important;top:0!important;z-index:2000!important;overflow
   new MutationObserver(function(){
     var els=document.querySelectorAll("[data-live-listeners]");
     for(var i=0;i<els.length;i++){
-      var txt=lastCount.toLocaleString("en-US");
+      var txt=Math.round(displayed).toLocaleString("en-US");
       if(els[i].textContent!==txt)els[i].textContent=txt;
     }
+    paintTrend();
   }).observe(document.body,{childList:true,subtree:true});
 
   function beat(){sessionRef.set({t:Date.now()}).catch(function(){})}
